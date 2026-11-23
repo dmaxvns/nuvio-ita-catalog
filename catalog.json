@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-16T11:18:03.840Z",
+  "updatedAt": "2026-11-23T12:20:22.456Z",
   "source": "Vix Vocal + TMDB",
   "movies": [
     {
@@ -244157,6 +244157,1122 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/mani-in-alto-1953"
+    },
+    {
+      "tmdbId": 1616419,
+      "imdbId": "tt39453578",
+      "type": "movie",
+      "name": "Un buon avvocato",
+      "overview": "Finito in riabilitazione dopo un'overdose in aula, un avvocato ha una settimana di tempo per salvarsi la carriera e prepararsi al processo con l'aiuto di una tenace tirocinante.",
+      "poster": "/k84V1Y2PiohjN3ic8XzhukydEjm.jpg",
+      "year": 2026,
+      "releaseDate": "2026-09-11",
+      "rating": 6.551,
+      "popularity": 16.5932,
+      "genreKeys": [
+        "thriller",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-buon-avvocato-2026"
+    },
+    {
+      "tmdbId": 10898,
+      "imdbId": "tt0240684",
+      "type": "movie",
+      "name": "La sirenetta II - Ritorno agli abissi",
+      "overview": "Ariel ora ha una figlia, Melody, ma la gioia per il suo arrivo è turbata dalla minacce di Morgana, la vendicativa sorella di Ursula, che la costringe a nascondere alla piccola la sua parentela con le sirene. Ma il richiamo degli abissi è troppo forte per Melody: il suo sogno di diventare sirena verrà sfruttato da Morgana nel suo diabolico piano di conquista dei Sette Mari. Per ritrovare la figlia e la felicità della sua famiglia, ad Ariel non resta che lanciare un SOS a Sebastian e Flounder, i suoi amici d'infanzia.",
+      "poster": "/swI2e6OqQSgZSWiIRowIyX0baBl.jpg",
+      "year": 2000,
+      "releaseDate": "2000-01-23",
+      "rating": 6.386,
+      "popularity": 1.2665,
+      "genreKeys": [
+        "animation",
+        "adventure",
+        "family",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-sirenetta-ii-ritorno-agli-abissi-2000"
+    },
+    {
+      "tmdbId": 212795,
+      "imdbId": "tt0061822",
+      "type": "movie",
+      "name": "Io non protesto, io amo",
+      "overview": "Una maestrina ha una bella voce e se ne serve per allietare gli alunni. Un nobile dapprima tenta di boicottarla, poi, quando apprende che un parente è diventato molto ricco col commercio dei dischi, appronta un complesso per la ragazza e la fa esibire. Il successo è assicurato, ma lei preferisce l'amore.",
+      "poster": "/bf8SwY5vY1XsnznuRvQOoHndWJn.jpg",
+      "year": 1967,
+      "releaseDate": "1967-03-21",
+      "rating": 6.5,
+      "popularity": 0.5987,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/io-non-protesto-io-amo-1967"
+    },
+    {
+      "tmdbId": 107099,
+      "imdbId": "tt0057294",
+      "type": "movie",
+      "name": "Le massaggiatrici",
+      "overview": "Parodi e Manzini, due industriali milanesi, sono a Roma per concludere l'appalto per la costruzione della Casa della Giovane Traviata con il Presidente dell'Ente omonimo. Una certa Marisa, che esercita con due amiche, Milena e Iris, la professione di finta massaggiatrice, per una serie di equivoci, viene presentata al Presidente dell'Ente come moglie di Parodi; ma l'arrivo a Roma della vera signora Parodi complica la situazione.",
+      "poster": "/aBGD75aIjQGD2Y6O7lNPJeAs38V.jpg",
+      "year": 1962,
+      "releaseDate": "1962-09-20",
+      "rating": 5.1,
+      "popularity": 0.8424,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/le-massaggiatrici-1962"
+    },
+    {
+      "tmdbId": 80325,
+      "imdbId": "tt0055730",
+      "type": "movie",
+      "name": "Agostino",
+      "overview": "Agostino è un ragazzino di dieci anni legato morbosamente alla madre e resta turbato quando la donna, vedova, viene corteggiata da un giovanotto, Renzo. Cerca di distrarsi unendosi ad un gruppo di ragazzi di strada, quindi avvicina Tecla, una prostituta che, invece, lo allontana. Sconvolto dalla crudeltà mostrata dai suoi nuovi amici, fugge a cercare rifugio dalla madre, pur sentendo che qualcosa tra loro è cambiato per sempre.",
+      "poster": "/dY493VQuOjcFBSEXQgbPvB5h7rz.jpg",
+      "year": 1962,
+      "releaseDate": "1962-12-06",
+      "rating": 5.8,
+      "popularity": 0.7387,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/agostino-1962"
+    },
+    {
+      "tmdbId": 28115,
+      "imdbId": "tt0037644",
+      "type": "movie",
+      "name": "Lo sterminatore",
+      "overview": "Vita del famoso bandito Dillinger che, finito in carcere giovanissimo, intesse rapporti con la malavita, divenendone prima galoppino, poi killer ed infine capo indiscusso, ricercato dalla polizia come nemico pubblico numero uno.",
+      "poster": "/sfyjSUJVf9Ys2vbf9Z7ukGID3d7.jpg",
+      "year": 1945,
+      "releaseDate": "1945-04-25",
+      "rating": 5.9,
+      "popularity": 0.7736,
+      "genreKeys": [
+        "drama",
+        "action",
+        "thriller",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/lo-sterminatore-1945"
+    },
+    {
+      "tmdbId": 68823,
+      "imdbId": "tt0063033",
+      "type": "movie",
+      "name": "Grazie zia",
+      "overview": "L'erede di una ricca famiglia di industriali si sente soffocare all'interno dell'ambiente famigliare. Viene affidato ad una zia dottoressa: la donna viene coinvolta nelle sue ossessive nevrosi.",
+      "poster": "/hrk9MB2cGG2vVOqHjGbCkCU18pg.jpg",
+      "year": 1968,
+      "releaseDate": "1968-04-30",
+      "rating": 5.3,
+      "popularity": 0.9385,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/grazie-zia-1968"
+    },
+    {
+      "tmdbId": 18095,
+      "imdbId": "tt0142232",
+      "type": "movie",
+      "name": "Dragon Ball GT - L'ultima battaglia",
+      "overview": "Cento anni dopo l'inizio dell'ultimo Torneo di arti marziali, Pan è ancora in vita, sebbene anziana, ed ha un nipote che è identico a Goku da bambino, chiamato Goku Jr. Questi però non è appassionato di arti marziali, non ha mai sfruttato le sue potenzialità e viene deriso da altri ragazzini. Quando Pan si ammala però decide di cercare la sfera del drago posseduta in passato dalla sua famiglia, così sperando di poter esprimere il desiderio di far guarire sua nonna. Intraprende quindi il viaggio affrontandolo come un bambino normale e timoroso, inconscio delle proprie potenzialità. Lungo la strada stringe amicizia con Pack, uno dei bambini che erano soliti prendersi gioco di lui e, senza rendersene conto, trovandosi attaccato da vari mostri, riesce quasi a trasformarsi in Super Saiyan.",
+      "poster": "/aerGwHWB3cg7tdtaAraRhmIEQ2J.jpg",
+      "year": 1997,
+      "releaseDate": "1997-03-26",
+      "rating": 6.965,
+      "popularity": 3.583,
+      "genreKeys": [
+        "adventure",
+        "action",
+        "animation",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/dragon-ball-gt-l-ultima-battaglia-1997"
+    },
+    {
+      "tmdbId": 131585,
+      "imdbId": "tt0195621",
+      "type": "movie",
+      "name": "Cuore di mamma",
+      "overview": "Un'apatica figura femminile è al centro della scena, poiché di vicenda vera e propria non si può parlare. La donna subisce qualsiasi cosa, compresa la crudeltà del figlio maggiore che elimina i fratelli e una domestica, tentando di attribuire a lei la colpa. Soltanto dopo aver incontrato un gruppo di rivoluzionari, la protagonista comincia a reagire facendo saltare in aria prima il figlio, poi la fabbrica del marito.",
+      "poster": "/1TajUpYkCSMLZKkLFjaHwG47mAG.jpg",
+      "year": 1969,
+      "releaseDate": "1969-01-29",
+      "rating": 5.9,
+      "popularity": 0.7966,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/cuore-di-mamma-1969"
+    },
+    {
+      "tmdbId": 105055,
+      "imdbId": "tt0188207",
+      "type": "movie",
+      "name": "Le stagioni del nostro amore",
+      "overview": "Un maturo giornalista di sinistra, dopo il fallimento di un matrimonio e di una relazione con una giovanissima, ripercorre criticamente tutte le fasi della sua esistenza. Ritrova vecchi amici e perdute speranze, ma neppure l'incontro occasionale con un gruppo di giovani riesce a scuoterlo dal suo torpore.",
+      "poster": "/nHnRBWF82i0Kl0YZW3SmLv2EVps.jpg",
+      "year": 1966,
+      "releaseDate": "1966-03-25",
+      "rating": 5.4,
+      "popularity": 0.528,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/le-stagioni-del-nostro-amore-1966"
+    },
+    {
+      "tmdbId": 427193,
+      "imdbId": "tt0059467",
+      "type": "movie",
+      "name": "Il morbidone",
+      "overview": "Giovanni è un cosiddetto figlio di papà che rifugge da qualsiasi coinvolgimento sia sul piano dei sentimenti che su quello lavorativo. In casa si sono ormai abituati ai suoi matrimoni annunciati che svaniscono poco prima del fatidico sì. Questo non perché non gli interessino le donne, tutt'altro, ma perché da loro vuole esser coccolato come dall'anziana tata senza però dover assumere alcun impegno. Fino a quando un giorno non gli viene presentata Valeria, affascinante stilista che conosce l'importanza del lavoro.",
+      "poster": "/khKLs224JMm4K0afE0HaltzbIrD.jpg",
+      "year": 1965,
+      "releaseDate": "1965-10-01",
+      "rating": 3.7,
+      "popularity": 0.3537,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-morbidone-1965"
+    },
+    {
+      "tmdbId": 5165,
+      "imdbId": "tt0053619",
+      "type": "movie",
+      "name": "L'avventura",
+      "overview": "Durante una gita in barca, Anna scompare misteriosamente su un'isola semideserta. Il suo fidanzato, Sandro e l'amica Claudia si mettono alla sua ricerca.",
+      "poster": "/c6hdG99CsskD9V0QDyS2l6gDOJa.jpg",
+      "year": 1960,
+      "releaseDate": "1960-09-14",
+      "rating": 7.536,
+      "popularity": 2.1205,
+      "genreKeys": [
+        "drama",
+        "mystery",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/lavventura-1960"
+    },
+    {
+      "tmdbId": 335777,
+      "imdbId": "tt3486626",
+      "type": "movie",
+      "name": "Nut Job - Tutto molto divertente",
+      "overview": "Sully e i suoi amici Buddy, Angie e Precious scoprono che il sindaco di Oakton City ha intenzione di far costruire un imponente parco di divertimenti laddove loro, insieme ad altri amici animali, hanno casa. Al fine di proteggere il loro parco verde dalle mire del primo cittadino, uniranno le loro forze a quelle della figlia del sindaco e di un guardiano di animali fuori dal normale.",
+      "poster": "/3EyHONO73zdeniTANoRgWVVvshv.jpg",
+      "year": 2017,
+      "releaseDate": "2017-08-11",
+      "rating": 6.2,
+      "popularity": 4.7822,
+      "genreKeys": [
+        "animation",
+        "family",
+        "adventure",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/nut-job-tutto-molto-divertente-2017"
+    },
+    {
+      "tmdbId": 187737,
+      "imdbId": "tt0207784",
+      "type": "movie",
+      "name": "Il Terrorista",
+      "overview": "Nella Venezia del 1943, Renato Braschi, esponente del Partito d'Azione a capo dei partigiani, sceglie di continuare le sue azioni di sabotaggio contro i fascisti nonostante gli inviti dei superiori alla prudenza e alla sospensione degli attentati. Ma anche tra i compagni più fidati, possono nascondersi i traditori.",
+      "poster": "/bf1Ny7U1VZyKdZaomxWsdlYrbi5.jpg",
+      "year": 1963,
+      "releaseDate": "1963-10-25",
+      "rating": 6.571,
+      "popularity": 0.3928,
+      "genreKeys": [
+        "drama",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-terrorista-1963"
+    },
+    {
+      "tmdbId": 20007,
+      "imdbId": "tt0078915",
+      "type": "movie",
+      "name": "Super Bunny in orbita!",
+      "overview": "In questo film d'animazione completamente restaurato, digitalmente rimasterizzato, i riflettori sono puntati su Bugs e i suoi amici!  In Super Bunny in orbita è tutta questione di velocità mentre il viaggiatore dello spazio Daffy Duck sfida Marvin il Marziano nella conquista del Pianeta X. Taddeo rintraccia l'orecchiuto amicone Bugs e Willy il Coyote core dietro a Beep Beep con l'ennesimo folle piano. Creato da Chuck Jones, uno dei grandi maestri dell'animazione, Super Bunny in orbita è una scoppiettante successione di gag esplosive dei vostri adorati amici di casa Looney Tunes.",
+      "poster": "/2FbOBctSPze03QZ0WFEkkYOIUNs.jpg",
+      "year": 1979,
+      "releaseDate": "1979-09-28",
+      "rating": 7.351,
+      "popularity": 2.1137,
+      "genreKeys": [
+        "animation",
+        "comedy",
+        "family",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/super-bunny-in-orbita-1979"
+    },
+    {
+      "tmdbId": 317145,
+      "imdbId": "tt0053345",
+      "type": "movie",
+      "name": "Il terrore della maschera rossa",
+      "overview": "Italia, XVI secolo. Marco, un soldato di ventura e due suoi fidi compagni, rimasti senza lavoro, capitano nel feudo di Roccarosa governato da Astolfo, un tiranno violento e spietato. Fino a quel momento l'unico a combatterlo è stato un misterioso e valoroso cavaliere dalla maschera rossa. Marco e i suoi due amici mettono le loro armi al servizio del feudatario, ma ben presto si ricrederanno sul suo conto. Conoscono inoltre Karima, una zingara ambiziosa che non ha esitato a uccidere il suo fidanzato per poter vivere vicino ad Astolfo dividendo con lui il potere e Jolanda, la dolce e malinconica nipote del tiranno. Dopo una lunga serie di duelli, la giustizia trionferà e si scoprirà anche la vera identità del cavaliere mascherato.",
+      "poster": "/6bEb0cFoSYzIOEvFlkvkxP3kylJ.jpg",
+      "year": 1960,
+      "releaseDate": "1960-01-23",
+      "rating": 7,
+      "popularity": 0.7932,
+      "genreKeys": [
+        "romance",
+        "adventure"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-terrore-della-maschera-rossa-1960"
+    },
+    {
+      "tmdbId": 147584,
+      "imdbId": "tt0126263",
+      "type": "movie",
+      "name": "Dio perdoni la mia pistola",
+      "overview": "Il ranger Texas indaga sulla morte di un proprietario terriero, Prescott, accusato di rapina e poi condannato a morte, almeno in apparenza. Brennan si accorge di essere seguito da Clayton, ex tirapiedi di Prescott e scopre che in realtà è stato Clayton a ucciderlo.",
+      "poster": "/b2IFZk3BlmsDvYChoDNrjwg1CdV.jpg",
+      "year": 1969,
+      "releaseDate": "1969-08-07",
+      "rating": 5.7,
+      "popularity": 0.5693,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/dio-perdoni-la-mia-pistola-1969"
+    },
+    {
+      "tmdbId": 81773,
+      "imdbId": "tt0061493",
+      "type": "movie",
+      "name": "Col cuore in gola",
+      "overview": "Durante una tournée londinese, l'attore francese Bernard, camminando nella notte per la capitale inglese, si imbatte in Jane, una ragazza sconvolta davanti al cadavere di un uomo. Il defunto, da poco assassinato, è Prescott, proprietario di un night club. Bernard decide di aiutare Jane a uscire dai guai e cerca di recuperare una foto compromettente del di lei fratello, finendo per lottare con un sicario e ucciderlo. Ma la donna è davvero innocente?",
+      "poster": "/OYv2HKToOYm13V1dqOO12qOoEZ.jpg",
+      "year": 1967,
+      "releaseDate": "1967-11-16",
+      "rating": 5.432,
+      "popularity": 1.3996,
+      "genreKeys": [
+        "thriller",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/col-cuore-in-gola-1967"
+    },
+    {
+      "tmdbId": 11537,
+      "imdbId": "tt0078252",
+      "type": "movie",
+      "name": "Il serpente all'ombra dell'aquila",
+      "overview": "Alla fine della dinastia dei Ching, ossia a inizio Novecento, in Cina rimangono solo due scuole rivali di arti marziali: l’Artiglio dell’aquila e il Pugno del serpente. Il grande maestro della prima scuola, lord Sheng Kuan, sta eliminando tutti i maestri avversari e ormai gli rimane da uccidere solo Cheng-Cheh, che trova un improbabile allievo segreto nel garzone Chien Fu…",
+      "poster": "/zn5oV17UoqDDygUgV7tg9rYzIs6.jpg",
+      "year": 1978,
+      "releaseDate": "1978-03-01",
+      "rating": 7.305,
+      "popularity": 4.4991,
+      "genreKeys": [
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-serpente-all-ombra-dell-aquila-1978"
+    },
+    {
+      "tmdbId": 10044,
+      "imdbId": "tt0089177",
+      "type": "movie",
+      "name": "La gang degli svitati",
+      "overview": "Muscles e Ricky sono poliziotti sotto copertura e seguono un poliziotto corrotto in Giappone per assicurare alla giustizia lui e il gruppo di Yakuza cui si è associato. Ricky viene rapito e Muscles, temendo la corruzione della polizia di Hong Kong, chiede al suo superiore di inviare in suo aiuto i suoi problematici amici d'infanzia con cui è cresciuto (e si è scontrato) all'orfanotrofio, soprannominati Five Lucky Stars. Questi sono cresciuti come delinquenti di piccolo cabotaggio e vengono convinti a collaborare solo con la minaccia del carcere e l'avvenenza della recluta Swordflower che si unirà a loro.  Una grande battaglia a suon di colpi di arti marziali ben coreografati, nella quale ovviamente i buoni hanno ragione dei cattivi, si svolge quindi nel parco divertimenti sotto il quale si trova il nascondiglio della banda.",
+      "poster": "/gnTvqgJ8Indfl2hEdfhACNBu02O.jpg",
+      "year": 1985,
+      "releaseDate": "1985-02-10",
+      "rating": 6.6,
+      "popularity": 5.8191,
+      "genreKeys": [
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-gang-degli-svitati-1985"
+    },
+    {
+      "tmdbId": 18763,
+      "imdbId": "tt0091427",
+      "type": "movie",
+      "name": "La prima missione",
+      "overview": "Un poliziotto di Hong Kong, troppo impegnato ad occuparsi del fratello disabile mentale, finisce nella trappola di un gruppo di criminali coinvolti in un traffico di preziosi. I banditi rapiscono il fratello, e costringono lo sbirro a lavorare per loro.",
+      "poster": "/fVR4xKZuw95n7BJBlkQdKsznKAF.jpg",
+      "year": 1985,
+      "releaseDate": "1985-09-14",
+      "rating": 7,
+      "popularity": 3.1008,
+      "genreKeys": [
+        "action",
+        "comedy",
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-prima-missione-1985"
+    },
+    {
+      "tmdbId": 21521,
+      "imdbId": "tt0092501",
+      "type": "movie",
+      "name": "Project A II - Operazione  pirati 2",
+      "overview": "Hong Kong, diciannovesimo secolo. Dragon Mao è tornato dopo aver liberato i mari dal temuto Pirata Lo. Una volta a terra gli viene assegnato un posto in polizia per ripulire la corruzione e il crimine nelle periferie. Col tempo viene avvicinato da un gruppo di patrioti cinesi che cercano sostenitori per la loro causa rivoluzionaria. Il governo cinese ovviamente cerca di eliminare chi comporta un ostacolo, anche se fa parte della polizia...",
+      "poster": "/gMfQwnExjOD0hvOBjfTviDb8zd7.jpg",
+      "year": 1987,
+      "releaseDate": "1987-07-25",
+      "rating": 7.1,
+      "popularity": 4.0585,
+      "genreKeys": [
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/project-a-ii-operazione-pirati-2-1987"
+    },
+    {
+      "tmdbId": 9056,
+      "imdbId": "tt0089374",
+      "type": "movie",
+      "name": "Police Story",
+      "overview": "Kevin Chan è un poliziotto assegnato alla protezione della segretaria di un potente spacciatore di droga, diventata testimone chiave del processo contro il suo ex capo. Ma è veramente pentita o è ancora in contatto con la gang?",
+      "poster": "/1eFB0Iy1TMU4VO5hMcoCE064JAT.jpg",
+      "year": 1985,
+      "releaseDate": "1985-12-14",
+      "rating": 7.6,
+      "popularity": 6.9643,
+      "genreKeys": [
+        "action",
+        "crime",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/police-story-1985"
+    },
+    {
+      "tmdbId": 25074,
+      "imdbId": "tt0098019",
+      "type": "movie",
+      "name": "The Canton Godfather",
+      "overview": "Cheng Wah Kuo (Jackie Chan) è un ragazzo di campagna che giunto ad Hong Kong in cerca di fortuna viene derubato di tutto ciò che possedeva già il primo giorno. Tuttavia una venditrice di fiori gli regala una rosa portafortuna grazie alla quale, per una serie di strane e paradossali vicissitudini, salverà la vita di un mafioso ed entrerà in una organizzazione mafiosa nel ruolo di potente capo banda. Un poliziotto gli starà alle calcagna..",
+      "poster": "/qURymd2oeQdozElHucp2tz2X760.jpg",
+      "year": 1989,
+      "releaseDate": "1989-06-15",
+      "rating": 7.093,
+      "popularity": 4.7216,
+      "genreKeys": [
+        "crime",
+        "action",
+        "comedy",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/the-canton-godfather-1989"
+    },
+    {
+      "tmdbId": 10753,
+      "imdbId": "tt0095403",
+      "type": "movie",
+      "name": "Police Story 2",
+      "overview": "Malgrado la grande abilità nel catturare i malavitosi, l'agente Kevin Chan, a causa dei suoi metodi poco ortodossi, viene declassato a dirigere il traffico. Nel frattempo un pericoloso criminale da lui arrestato viene rilasciato di prigione e, dopo aver giurato tremenda vendetta, comincia a perseguitare Kevin e la sua ragazza. Ma non tutto il male vien per nuocere: la polizia pensa di richiamarlo per sventare la minaccia di una gang di estorsori privi di scrupoli.",
+      "poster": "/kjq1FXtHh9i2sIuM0JaoYf43FDU.jpg",
+      "year": 1988,
+      "releaseDate": "1988-08-13",
+      "rating": 7.1,
+      "popularity": 5.0321,
+      "genreKeys": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/police-story-2-1988"
+    },
+    {
+      "tmdbId": 18857,
+      "imdbId": "tt0108656",
+      "type": "movie",
+      "name": "Crime Story",
+      "overview": "L'ispettore Eddie Chan deve proteggere un costruttore di Hong Kong che teme per la sua incolumità a causa di alcuni interessi, ma la malavita organizzata riesce a sequestrare il ricco imprenditore e a chiedere un riscatto. Per salvare l'ostaggio, Chan viene affiancato dal detective Hing.",
+      "poster": "/bEyQnsr7d5DbOZHVXyYkIrzwtPm.jpg",
+      "year": 1993,
+      "releaseDate": "1993-06-24",
+      "rating": 6.764,
+      "popularity": 3.0449,
+      "genreKeys": [
+        "action",
+        "crime",
+        "thriller",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/crime-story-1993"
+    },
+    {
+      "tmdbId": 325130,
+      "imdbId": "tt0084040",
+      "type": "movie",
+      "name": "Il generale dell'armata morta",
+      "overview": "Appena conclusa la Seconda guerra mondiale un generale e un sacerdote italiano ricevono un compito delicato e gravoso: riportare in patria i corpi dei soldati caduti in Albania. Il generale decide di visitare il paese, portando con sé le spoglie dei suoi uomini: il suo sarà un vagare tra vecchi rancori, risentimenti e ricordi di orrori vissuti durante le battaglie.",
+      "poster": "/fTVa4BZNsb8iMNBhglOpZcAxgBR.jpg",
+      "year": 1983,
+      "releaseDate": "1983-10-19",
+      "rating": 6.2,
+      "popularity": 0.8484,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-generale-dell-armata-morta-1983"
+    },
+    {
+      "tmdbId": 330631,
+      "imdbId": "tt0058527",
+      "type": "movie",
+      "name": "La rivolta dei sette",
+      "overview": "Milo, re di Sparta, ha tradito la lega degli Achei, che cercano le prove per condannarlo. Keros, un giovane gladiatore, le trova ma viene arrestato dalle guardie di Milo. Evaso, il giovane si impadronisce delle prove che porta ad Atene, al capo della lega.",
+      "poster": "/aSjlVC2XteIfEvt6gYEXli21ZGf.jpg",
+      "year": 1964,
+      "releaseDate": "1964-12-28",
+      "rating": 6,
+      "popularity": 0.6073,
+      "genreKeys": [
+        "adventure"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-rivolta-dei-sette-1964"
+    },
+    {
+      "tmdbId": 85942,
+      "imdbId": "tt0064679",
+      "type": "movie",
+      "name": "L'amante perduta",
+      "overview": "George, giovane architetto impaziente di affermarsi nel lavoro, sta attraversando un periodo di crisi: è insoddisfatto della sua attività e del rapporto con la ragazza con cui convive, ed è terrorizzato dalla prospettiva di essere chiamato alle armi con destinazione Vietnam. Vagando per le strade di Los Angeles alla ricerca dei soldi per pagare la rata della sua automobile, incontra la matura Lola: incuriosito, la segue e scopre che lavora in uno studio dove si realizzano foto pornografiche. I due passeranno una notte d’amore insieme, poi...",
+      "poster": "/jQyLU2mfk69Sp6sQbEvcihNqAmu.jpg",
+      "year": 1969,
+      "releaseDate": "1969-02-11",
+      "rating": 6.481,
+      "popularity": 1.0816,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-amante-perduta-1969"
+    },
+    {
+      "tmdbId": 506596,
+      "imdbId": "tt2766104",
+      "type": "movie",
+      "name": "Ploi",
+      "overview": "Ogni anno innumerevoli uccelli migratori tornano nel loro paese dopo aver viaggiato sul mare per migliaia di chilometri. Tra di loro c'è uno stormo di pivieri guidati da Papà. Quest'anno Mamma e Papà hanno avuto un pulcino curioso e pieno di energia che hanno chiamato Ploi. Un giorno, mentre i piccoli pivieri frequentano la scuola di volo, un falco perennemente affamato cattura Ploi...",
+      "poster": "/uzRIeSPxuOcEQCiylhRhS0rBxni.jpg",
+      "year": 2018,
+      "releaseDate": "2018-03-30",
+      "rating": 6.353,
+      "popularity": 2.5323,
+      "genreKeys": [
+        "animation",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ploi-2018"
+    },
+    {
+      "tmdbId": 40394,
+      "imdbId": "tt0075163",
+      "type": "movie",
+      "name": "Salon Kitty",
+      "overview": "Kitty Schmidt è nel '39 la tenutaria di un aristocratico bordello di Berlino. Allo scoppio delle ostilità, il giovane tenente delle SS Wallemberg costringe Kitty a cambiare domicilio e ad assumere un gruppo di prostitute di rigorosa fede nazista che sono state educate a riempire di Eros il riposo dei guerrieri per ottenerne, dopo lo stordimento dei sensi, compromettenti confessioni.",
+      "poster": "/4XRMwAYNIXcXdTsg4aPLwJN6cih.jpg",
+      "year": 1976,
+      "releaseDate": "1976-03-02",
+      "rating": 5.6,
+      "popularity": 4.5902,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/salon-kitty-1976"
+    },
+    {
+      "tmdbId": 619858,
+      "imdbId": "tt0202346",
+      "type": "movie",
+      "name": "Fast Food",
+      "overview": "",
+      "poster": "/xEBEL1mjReJw77DDRYZ7qUscg8c.jpg",
+      "year": 1998,
+      "releaseDate": "1998-10-09",
+      "rating": 3.7,
+      "popularity": 0.6259,
+      "genreKeys": [
+        "action",
+        "comedy",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/home-fries-1998"
+    },
+    {
+      "tmdbId": 25676,
+      "imdbId": "tt0485976",
+      "type": "movie",
+      "name": "Rob-B-Hood - Tre rapinatori e un bebe'",
+      "overview": "Thongs è un incallito giocatore d'azzardo che si accompagna al fedele compare Octopus, fannullone, maritato e donnaiolo. Thongs e Octopus, perseguitati dai creditori, condividono lo stesso appartamento e lo stesso avido padrone di casa, che li ha iniziati al furto e allo scasso. Con la promessa di un generoso compenso, trenta milioni di dollari, vengono assoldati per rapire il bambino di una famiglia facoltosa. Superate le difficoltà della gestione dell'infante, Thongs e compagno finiscono per affezionarsene e per svezzarlo con l'aiuto di Melody, una dolce ed esperta bambinaia. Polizia e gangster reclamano il bambino, sarà l'inizio di una rocambolesca fuga che correggerà la vita dei protagonisti, ravvedendoli definitivamente. Rientrato in oriente e archiviati, almeno per il momento, Hollywood e i suoi studios, Jackie Chan interpreta a colpi di kung-fu una commedia d'azione e melò del regista omonimo Benny Chan.",
+      "poster": "/bYui28rS9a6bC8xThHjsR5tOZB7.jpg",
+      "year": 2006,
+      "releaseDate": "2006-09-28",
+      "rating": 7,
+      "popularity": 5.4237,
+      "genreKeys": [
+        "drama",
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/rob-b-hood-tre-rapinatori-e-un-bebe"
+    },
+    {
+      "tmdbId": 152635,
+      "imdbId": "tt0068233",
+      "type": "movie",
+      "name": "L'attentato",
+      "overview": "Sadiel, leader ribelle in uno stato nordafricano, si rifugia in Svizzera all'indomani di un colpo di stato. Consapevole della minaccia rappresentata da Sadiel, lo spietato colonnello Kassar contatta i servizi di sicurezza francesi per aiutare a catturare l'attivista politico. Un informatore della polizia, Darien, è costretto ad attirare Sadiel a Parigi, presumibilmente per realizzare un servizio televisivo sul Terzo mondo. Arrivato a Parigi, Sadiel viene catturato e consegnato ai suoi avversari. Disgustato dal modo in cui è stato manipolato, Mamoru cerca di tornare indietro nel tempo, senza sapere con chi ha a che fare.",
+      "poster": "/1JrxGwe7GhXJhtiZrdeuIheoXEG.jpg",
+      "year": 1972,
+      "releaseDate": "1972-10-04",
+      "rating": 6.574,
+      "popularity": 1.6638,
+      "genreKeys": [
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/lattentato-1972"
+    },
+    {
+      "tmdbId": 27349,
+      "imdbId": "tt0068661",
+      "type": "movie",
+      "name": "La banda di Jesse James",
+      "overview": "Benché la pace tra Nord e Sud sia conclusa, Jesse James continua ad accanirsi sugli \"yankees\"; progetta una rapina, ed altri banditi si uniscono a lui in seguito alla soppressione della promessa amnistia. Due sono i superstiti del sanguinoso colpo: Jesse James e il suo ex capo, che muore in prigione.",
+      "poster": "/bnwpTTLkYmjaRRqI1CCH40w56Sk.jpg",
+      "year": 1972,
+      "releaseDate": "1972-05-12",
+      "rating": 5.7,
+      "popularity": 1.2897,
+      "genreKeys": [
+        "drama",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-banda-di-jesse-james-1972"
+    },
+    {
+      "tmdbId": 313367,
+      "imdbId": "tt0059883",
+      "type": "movie",
+      "name": "Le voci bianche",
+      "overview": "Nella Roma settecentesca sono di moda i cantori evirati. Un popolano, deciso a intraprendere questa particolare carriera per sfuggire alla miseria, si finge castrato con la complicità di un chirurgo. In tal modo può entrare liberamente negli appartamenti di molte nobili dame. Ma il suo segreto non dura molto perché finisce per mettere incinta la bella moglie di un anziano principe. A questo punto deve scegliere fra la condanna a morte e la rinuncia ai suoi attributi virili. Preferirà la seconda soluzione.",
+      "poster": "/xNx4z9dvY5Bpx1f7mA4r3n1EgDa.jpg",
+      "year": 1964,
+      "releaseDate": "1964-08-12",
+      "rating": 4.8,
+      "popularity": 0.7044,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/le-voci-bianche-1964"
+    },
+    {
+      "tmdbId": 193732,
+      "imdbId": "tt0057540",
+      "type": "movie",
+      "name": "Il successo",
+      "overview": "Giulio ha una brava moglie e un vero amico, ma crede che solo con il denaro si possa essere felici. Compra un terreno con l'impegno di pagare nel giro di tre mesi. Pur di avere i soldi prostituisce la sua dignità. Nella grande villa costruita con i proventi della sua speculazione resta solo, senza la moglie e l'amico.",
+      "poster": "/wJELEdoE28Mz3oOrikVwbRDR5Cg.jpg",
+      "year": 1963,
+      "releaseDate": "1963-09-24",
+      "rating": 6.4,
+      "popularity": 0.6182,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-successo-1963"
+    },
+    {
+      "tmdbId": 43041,
+      "imdbId": "tt0053571",
+      "type": "movie",
+      "name": "Le avventure di Huck Finn",
+      "overview": "Huckleberry Finn, un ragazzo che vuol realizzare il sogno di un viaggio sul Mississippi, scappa dalla casa della sua tutrice in compagnia di uno schiavo nero, Jim, il quale vuole invece raggiungere l'Illinois, al di là del grande fiume, dove la schiavitù è stata abolita. Dopo molte peripezie in cui vengono coinvolti soprattutto da due lestofanti che incontrano sul loro cammino.",
+      "poster": "/797o9W5B77y9G0bria6IeavWYaj.jpg",
+      "year": 1960,
+      "releaseDate": "1960-07-21",
+      "rating": 5.905,
+      "popularity": 0.9115,
+      "genreKeys": [
+        "adventure",
+        "drama",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/le-avventure-di-huck-finn-1960"
+    },
+    {
+      "tmdbId": 228869,
+      "imdbId": "tt0051342",
+      "type": "movie",
+      "name": "Afrodite, dea dell'amore",
+      "overview": "Antigono, arconte di Corinto, vuole tagliare la montagna per realizzare il famoso istmo ma vuole anche costruire un grandioso tempio dedicato alla dea Afrodite. I cittadini vengono quindi oppressi da nuove e ingenti tasse. Lo scultore Demetrio per realizzare il volto della dea sceglie Diala, una schiava ambiziosa che mira a sedurre Antigono, ma si innamora di un'altra schiava, la cristiana Lerna. Con l'arrivo della peste il popolo è sempre più scontento e Antigono ha gioco facile accusando i cristiani che vengono subito arrestati e condannati a morte. Le milizie romane arrivano per ristabilire l'ordine e salvando i due innamorati Demetrio e Lerna.",
+      "poster": "/ke5DPlApuD4Wwsf4HhDeK33Pe0U.jpg",
+      "year": 1958,
+      "releaseDate": "1958-08-29",
+      "rating": 7.4,
+      "popularity": 1.0748,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/afrodite-dea-dell-amore-1958"
+    },
+    {
+      "tmdbId": 603115,
+      "imdbId": "tt0062813",
+      "type": "movie",
+      "name": "Colpo sensazionale al servizio del Sifar",
+      "overview": "il professore Antinori, è uno scienziato ideatore di un siero che rende immuni alle radiazioni, il quale cerca di essere convinto con minacce da una potenza straniera comunista che vuole il suo siero per proteggere la propria popolazione da una guerra nucleare, ad trasferirsi per continuare i suoi studi e perfezionare le sue scoperte scientifiche. Il giovane tenente Rava, richiamato dai servizi segreti, riesce a scoprire le fila del complotto. Un giorno, il tenente ed il suo sergente, mentre prendono un battello per dirigersi verso il rifugio dei malviventi, vengono presi. I malviventi, cercano di costringere il professore Antinori a rivelare la formula segreta, torturandogli la figlia. Il sergente, che si era nascosto, riesce a liberarsi e distruggere la banda di malviventi.",
+      "poster": "/88RhaX0VUmCemIE2RQ42IBqGtHx.jpg",
+      "year": 1968,
+      "releaseDate": "1968-01-01",
+      "rating": 7,
+      "popularity": 0.4604,
+      "genreKeys": [
+        "action"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/colpo-sensazionale-al-servizio-del-sifar-1968"
+    },
+    {
+      "tmdbId": 10260,
+      "imdbId": "tt0088002",
+      "type": "movie",
+      "name": "Il commissadro",
+      "overview": "Sono vent'anni che il commissario René lavora nello stesso quartiere. E sono vent'anni che si arrangia, chiede mazzette, organizza intrallazzi. Ora i suoi superiori gli hanno affiancato il giovane François, un po' arrivista, un po' inesperto, ma soprattutto intransigente moralista. René ci mette un po' a spiegargli come funziona la vita, ma alla fine riesce a convincerlo che il crimine paga.",
+      "poster": "/4vE0FHet0BTN9ILYm3IHGgOR29Y.jpg",
+      "year": 1984,
+      "releaseDate": "1984-09-19",
+      "rating": 6.7,
+      "popularity": 0.8422,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-commissadro-1984"
+    },
+    {
+      "tmdbId": 8425,
+      "imdbId": "tt0071622",
+      "type": "movie",
+      "name": "L'orologiaio di Saint-Paul",
+      "overview": "Un brav'uomo che esercita la professione d'orologiaio apprende improvvisamente che il suo amato figlio è stato accusato d'omicidio. Dopo aver superato il colpo, il padre tenta di comprendere le ragioni che hanno spinto il ragazzo a questo gesto e, a poco a poco, finisce per capirle. Il ragazzo è un rivoluzionario che ha ucciso un nemico di classe. Il giovane sarà condannato, ma avrà la consolazione d'aver appreso che suo padre si è battuto per lui.",
+      "poster": "/9PsFTkcqK68hPUbrC2Bu8mkU3Fk.jpg",
+      "year": 1974,
+      "releaseDate": "1974-01-16",
+      "rating": 6.882,
+      "popularity": 1.0334,
+      "genreKeys": [
+        "thriller",
+        "drama",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-orologiaio-di-saint-paul-1974"
+    },
+    {
+      "tmdbId": 18628,
+      "imdbId": "tt0061343",
+      "type": "movie",
+      "name": "Alexandre, un uomo felice",
+      "overview": "Angariato da una moglie autoritaria e inflessibile che lo obbliga a lavorare come una bestia nei campi, Alexandre, si sente finalmente libero quando la dolce metà perisce in un incidente automobilistico. E decide di passare il resto della vita a letto, nell'assoluta inoperosità. Adesso chi gli procura il cibo ) Gaspare, un cane di intelligenza superiore , che ogni giorno fa la spola tra il negozio di alimentari e il giaciglio del padrone. In questo modo, però, i campi vanno in rovina suscitando la rabbia di Stanghetta, gran lavoratore.",
+      "poster": "/dPLAmdWozgoCIHrt5pAChfyZIfN.jpg",
+      "year": 1968,
+      "releaseDate": "1968-02-09",
+      "rating": 6.886,
+      "popularity": 1.1482,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/alexandre-un-uomo-felice-1968"
+    },
+    {
+      "tmdbId": 11563,
+      "imdbId": "tt0081499",
+      "type": "movie",
+      "name": "Il ventaglio bianco",
+      "overview": "Il giovane maestro di arti marziali Lung è alla ricerca del fratello scomparso, quando viene scambiato per un criminale in fuga. Deve provare la sua innocenza risolvendo il caso da solo, mentre gli uomini di legge locali e gli spietati mercenari sono sulle sue tracce.",
+      "poster": "/o1XbJLs5TluvwM3NhVWSc2SuWKO.jpg",
+      "year": 1980,
+      "releaseDate": "1980-02-09",
+      "rating": 7,
+      "popularity": 4.1789,
+      "genreKeys": [
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-ventaglio-bianco-1980"
+    },
+    {
+      "tmdbId": 16407,
+      "imdbId": "tt0084266",
+      "type": "movie",
+      "name": "I due cugini",
+      "overview": "Dragon e Chin sono due cugini che si innamorano della stessa ragazza, entrando quindi in lotta tra loro per conquistare il cuore della giovane. Ma i due incappano in una banda di trafficanti di oggetti antichi intenzionati ad uccidere i due.",
+      "poster": "/aq6Wq82KQniFw9Y2yI4psCztkel.jpg",
+      "year": 1982,
+      "releaseDate": "1982-01-21",
+      "rating": 6.539,
+      "popularity": 2.7571,
+      "genreKeys": [
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-due-cugini-1982"
+    },
+    {
+      "tmdbId": 434940,
+      "imdbId": "tt0057252",
+      "type": "movie",
+      "name": "Liolà",
+      "overview": "Liolà è un personaggio un po' matto, libero da legami sentimentali e tuttavia padre di cinque figli che ha avuto da donne diverse. Ha un negozietto di elettrodomestici, gira di casa in casa e fa un po' di tutto. Cosicché quando la signora Azzara e sua figlia Tuzza, si accorgono che la pompa del loro aranceto non funziona chiamano lui per ripararla. Liolà vorrebbe rifiutare, ma accetta quando Tuzza gli rivela che è incinta, e promette di sposarla. La ragazza non vuole e per fargli un dispetto propone allo zio Simone di fingersi padre del nascituro. Il vecchio zio Simone, che ha una bella moglie, Mita, ma assieme anche il cruccio di non aver figli, accetta di buon grado. Per vendicarsi Liolà seduce Mita e allorché, di conseguenza, zio Simone si rimangia la promessa fatta a Tuzza, a questa non rimane che piangere sulla sua solitudine.",
+      "poster": "/b9llgSfiTQHv6VEcq2LXeOTQG71.jpg",
+      "year": 1964,
+      "releaseDate": "1964-01-23",
+      "rating": 8.3,
+      "popularity": 0.5026,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/liola-1963"
+    },
+    {
+      "tmdbId": 4274,
+      "imdbId": "tt0087284",
+      "type": "movie",
+      "name": "Fort Saganne",
+      "overview": "Dal romanzo di Louis Gardel. Charles Saganne sembra l'ultimo dei grandi eroi coloniali francesi. Legionario nel Sahara del 1910, si copre di gloria e viene decorato con la Legion d'Onore. Ma arriva la guerra mondiale. Saganne e i suoi soldati arabi vengono massacrati nelle trincee dal piombo tedesco",
+      "poster": "/n6eaBkvLjSzNvSlrJ15VCzKmrFB.jpg",
+      "year": 1984,
+      "releaseDate": "1984-05-11",
+      "rating": 6,
+      "popularity": 1.1656,
+      "genreKeys": [
+        "war",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/fort-saganne-1984"
+    },
+    {
+      "tmdbId": 131492,
+      "imdbId": "tt0061600",
+      "type": "movie",
+      "name": "Due Rrringos nel Texas",
+      "overview": "Durante la guerra di Secessione, Franco Caterina, a causa di un errore anagrafico, non viene chiamato alle armi, ma un giorno una pattuglia dell'esercito sudista, capeggiata dal sergente Ciccio Stevens, giunge al paese alla ricerca di volontari per l'arruolamento... personaggio fondamentale per risolvere la faccenda sarà il cavallo parlante Ciro...",
+      "poster": "/jWHmHJ96PormM9vMDQvgSxl3wrm.jpg",
+      "year": 1967,
+      "releaseDate": "1967-08-25",
+      "rating": 4.6,
+      "popularity": 0.666,
+      "genreKeys": [
+        "western",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/due-rrringos-nel-texas-1967"
+    },
+    {
+      "tmdbId": 164728,
+      "imdbId": "tt0056027",
+      "type": "movie",
+      "name": "Il gladiatore invincibile",
+      "overview": "",
+      "poster": "/bc8Hy1jtLAAiQ1n8PeiIngxUqlp.jpg",
+      "year": 1961,
+      "releaseDate": "1961-10-13",
+      "rating": 5.2,
+      "popularity": 0.7993,
+      "genreKeys": [
+        "action",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-gladiatore-invincibile-1961"
+    },
+    {
+      "tmdbId": 25539,
+      "imdbId": "tt0086605",
+      "type": "movie",
+      "name": "Winners & Sinners",
+      "overview": "Un gruppo di cinque ladruncoli, che hanno fatto amicizia durante la loro permanenza in carcere, decide di mantenersi aprendo un'impresa di pulizie. A causa di un poliziotto piuttosto sbadato in cerca di una banda di falsari, finiscono però al centro di una contesa tra due gang rivali delle triadi.",
+      "poster": "/8Fc12LspKaog7nnSa46AEjWVHoG.jpg",
+      "year": 1983,
+      "releaseDate": "1983-07-07",
+      "rating": 7,
+      "popularity": 3.3144,
+      "genreKeys": [
+        "action",
+        "adventure",
+        "comedy",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/winners-sinners-1983"
+    },
+    {
+      "tmdbId": 654028,
+      "imdbId": "tt11057644",
+      "type": "movie",
+      "name": "Qualcuno salvi il Natale 2",
+      "overview": "Kate Pierce è ormai un'adolescente cinica che ritrova inaspettatamente Babbo Natale quando un piantagrane misterioso minaccia di cancellare per sempre la festa.",
+      "poster": "/l7aUeIl6lcKnFteEuqTybyRHrKi.jpg",
+      "year": 2020,
+      "releaseDate": "2020-11-18",
+      "rating": 6.493,
+      "popularity": 7.2212,
+      "genreKeys": [
+        "family",
+        "fantasy",
+        "adventure",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/qualcuno-salvi-il-natale-2-2020"
+    },
+    {
+      "tmdbId": 344864,
+      "imdbId": "tt0109332",
+      "type": "movie",
+      "name": "Codice violato",
+      "overview": "",
+      "poster": "/uMpj9S2JHg8keR22KqqxMkbNJHB.jpg",
+      "year": 1994,
+      "releaseDate": "1994-12-01",
+      "rating": 5.5,
+      "popularity": 0.6354,
+      "genreKeys": [
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/codice-violato-1994"
+    },
+    {
+      "tmdbId": 60760,
+      "imdbId": "tt0093505",
+      "type": "movie",
+      "name": "Volto segreto",
+      "overview": "Il fratello di una ragazza scomparsa dopo l'incontro con un presentatore tv si finge biografo e ne scopre l'oscuro segreto.",
+      "poster": "/A3KfQqKIItjtxbA6ueS2cXJespY.jpg",
+      "year": 1987,
+      "releaseDate": "1987-02-11",
+      "rating": 6.7,
+      "popularity": 0.8212,
+      "genreKeys": [
+        "thriller",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/volto-segreto-1987"
+    },
+    {
+      "tmdbId": 79396,
+      "imdbId": "tt0062889",
+      "type": "movie",
+      "name": "Diario di una schizofrenica",
+      "overview": "Come nell'omonimo romanzo il film narra la storia della adolescente Anna, malata di schizofrenia. Dal ricovero in clinica fino all'incontro con Bianca, logopedista e studiosa del fenomeno. Da questo momento il rapporto fra Anna e Bianca diviene il centro della storia, in cui il confronto, la cura, la diagnosi e lo studio del caso sono le vere protagoniste dell'opera. Alla fine Anna rinascerà, forse liberata definitivamente dal suo male apparentemente incurabile. Tutta la storia è appuntata su un diario a cura di Bianca, diario che terminerà con la guarigione e la rinascita di Anna e a cui seguirà inevitabilmente il distacco fra Bianca e Anna, con i dolori per il distacco materno da un lato e la gioia di una nuova vita dall'altro.",
+      "poster": "/yV49LnEgBlkmiK8MsIqHROeEg7C.jpg",
+      "year": 1968,
+      "releaseDate": "1968-04-11",
+      "rating": 6.8,
+      "popularity": 0.4977,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/diario-di-una-schizofrenica-1968"
+    },
+    {
+      "tmdbId": 46591,
+      "imdbId": "tt0059619",
+      "type": "movie",
+      "name": "I pugni in tasca",
+      "overview": "Il maggiore di quattro fratelli, Augusto, ha la responsabilità di una famiglia di anormali; il più giovane, Leone, è epilettico e pazzo, la sorella Giulia è ferma ad uno stadio infantile, mentre il terzo, Sandro, è affetto da mania omicida, ed uccide prima la madre, poi Leone. Giulia sta per diventare sua complice, ma all'ultimo si tira indietro inorridita.",
+      "poster": "/mbVUPNlydwt39zBKCwBKdZT15BP.jpg",
+      "year": 1965,
+      "releaseDate": "1965-10-26",
+      "rating": 7.779,
+      "popularity": 1.3601,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-pugni-in-tasca-1965"
+    },
+    {
+      "tmdbId": 285431,
+      "imdbId": "tt0051463",
+      "type": "movie",
+      "name": "Il cavaliere del castello maledetto",
+      "overview": "Ugone di Collefeltro è riuscito mediante uno stratagemma ad imprigionare lo zio, conte Oliviero, legittimo signore del feudo di Valgrande, ed ora tenta di ottenere da lui un documento in cui il conte dichiari di cedergli i suoi diritti. Ma il conte rifiuta di firmare una simile dichiarazione. Allora Ugone richiama al castello la contessina Isabella, figlia di Oliviero, col proposito di sposarla, divenendo in questo modo il legittimo proprietario del feudo.",
+      "poster": "/vkR6CoBhu1IrcQEEQUObicQoUDo.jpg",
+      "year": 1959,
+      "releaseDate": "1959-03-21",
+      "rating": 9,
+      "popularity": 0.5861,
+      "genreKeys": [
+        "adventure"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-cavaliere-del-castello-maledetto-1959"
+    },
+    {
+      "tmdbId": 248314,
+      "imdbId": "tt0175845",
+      "type": "movie",
+      "name": "Leoni al sole",
+      "overview": "Positano. Un gruppo di attempati dongiovanni tenta, senza molto successo, di conquistare giovani turiste straniere.\r Alla fine della stagione estiva, con lo spopolarsi delle spiagge, ognuno torna alla propria vita, alle proprie pigrizie e alle speranze frustrate.",
+      "poster": "/zTtrhf7s5EvkVWUaVNjcJwwV53H.jpg",
+      "year": 1961,
+      "releaseDate": "1961-12-22",
+      "rating": 5.1,
+      "popularity": 0.2892,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/leoni-al-sole-1961"
+    },
+    {
+      "tmdbId": 39269,
+      "imdbId": "tt0081291",
+      "type": "movie",
+      "name": "Snack Bar Blues",
+      "overview": "Don Barnes è un camionista in carcere perché, ubriaco alla guida del suo tir, ha speronato uno scuolabus. CeBe, sua figlia, è un’adolescente ribelle ed emarginata, ossessionata da Elvis Presley e dai Sex Pistols. La madre Kathy, cameriera, è una tossicodipendente che cerca rifugio tra le braccia di altri uomini, compreso Charlie, il miglior amico del marito. CeBe scappa di casa per raggiungere la scena punk di Vancouver: finisce in libertà vigilata minorile, sotto la sorveglianza del benevolo psichiatra Dr. Brean. Dopo la scarcerazione di Don, la famiglia tenta di tornare a essere unita e ricominciare da capo, ma la scoperta di oscuri segreti porta a una conclusione straziante e violenta. Il leggendario critico cinematografico Roger Ebert ha detto del film: “Pollici su! Un amaro, indimenticabile poema sull’alienazione. Uno dei tesori ignorati tra gli ultimi film indipendenti.”",
+      "poster": "/owGsNLQWsd33uJGRZTUcpsOxmse.jpg",
+      "year": 1981,
+      "releaseDate": "1981-04-29",
+      "rating": 6.981,
+      "popularity": 1.7399,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/snack-bar-blues-1981"
+    },
+    {
+      "tmdbId": 1413,
+      "imdbId": "tt0107468",
+      "type": "movie",
+      "name": "M. Butterfly",
+      "overview": "Nella Cina degli anni '60, il diplomatico francese Rene Gallimard si innamora di un cantante d'opera, Song Liling, ma Song non è affatto quello che pensa Gallimard.",
+      "poster": "/6bmO9zY8UdTWNMp4RgJFnm63WEN.jpg",
+      "year": 1993,
+      "releaseDate": "1993-10-01",
+      "rating": 6.6,
+      "popularity": 1.8897,
+      "genreKeys": [
+        "romance",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/m-butterfly"
+    },
+    {
+      "tmdbId": 32352,
+      "imdbId": "tt0063751",
+      "type": "movie",
+      "name": "L'urlo",
+      "overview": "Avventurose peregrinazioni di una ragazza che respinge il fidanzato borghese e il mondo che rappresenta, fuggendo, prima delle nozze, per un viaggio stravagante attraverso le istituzioni della società. Ovvero quando Brass faceva ancora della sana sperimentazione, sconvolgendo la struttura narrativa e del linguaggio cinematografico, con gusto acceso della provocazione, estro satirico, aggressività orgiastica. È un film del ’68 (dissequestrato nel ’74). La voce di T. Aumont è quella di Mariangela Melato.",
+      "poster": "/zJl75mD8IliG06Me31Cwa4JgrJQ.jpg",
+      "year": 1970,
+      "releaseDate": "1970-05-01",
+      "rating": 5,
+      "popularity": 1.2503,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-urlo-1968"
+    },
+    {
+      "tmdbId": 56340,
+      "imdbId": "tt0131097",
+      "type": "movie",
+      "name": "Il vedovo",
+      "overview": "Un industriale romano organizza il \"delitto perfetto\" per uccidere la ricca moglie milanese ed assicurarsene la cospicua eredità, al fine di riparare ai propri disastri finanziari.",
+      "poster": "/sK8NVHo9jtUDBU3JEJiaKXaiHbx.jpg",
+      "year": 1959,
+      "releaseDate": "1959-11-20",
+      "rating": 7.405,
+      "popularity": 0.8435,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-vedovo-1959"
+    },
+    {
+      "tmdbId": 60046,
+      "imdbId": "tt0054442",
+      "type": "movie",
+      "name": "Il vigile",
+      "overview": "Otello Celletti, dopo molte insistenze ed un accidente fortunoso, riesce a farsi assumere nel corpo dei vigili motorizzati del suo Comune.",
+      "poster": "/wGj1SrP46McKydvcWQZv9kIGaAQ.jpg",
+      "year": 1960,
+      "releaseDate": "1960-11-16",
+      "rating": 7.347,
+      "popularity": 0.8923,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-vigile-1960"
     }
   ],
   "series": [
@@ -296233,6 +297349,81 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/how-to-make-it-in-america-2010"
+    },
+    {
+      "tmdbId": 293629,
+      "imdbId": "tt37532599",
+      "type": "series",
+      "name": "Samurai Troopers - I cinque samurai: La nuova leggenda delle armature",
+      "overview": "Sono trascorsi 35 anni da quando l'imperatore del male Arago è stato sconfitto dai cinque Samurai Trooper, ma all'improvviso il sigillo si indebolisce e i demoni prendono di nuovo d'assalto Tokyo sterminando la popolazione. Tuttavia, stavolta il Governo è pronto a rispondere grazie alla nuova generazione di samurai della Task-Force di Difesa Speciale.",
+      "poster": "/fNrN3IjXh2L2AuVAeNS823LKkZT.jpg",
+      "year": 2026,
+      "releaseDate": "2026-01-06",
+      "rating": 7.5,
+      "popularity": 9.7455,
+      "genreKeys": [
+        "animation",
+        "action",
+        "scifi"
+      ],
+      "extraGenreKeys": [
+        "supernatural"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/samurai-troopers-i-cinque-samurai-la-nuova-leggenda-delle-armature-2026"
+    },
+    {
+      "tmdbId": 224054,
+      "imdbId": "tt22728026",
+      "type": "series",
+      "name": "La rosa della vendetta",
+      "overview": "La storia ruota attorno all'amore che nasce dall'odio tra Gülcemal (Murat Ünalmış), che la madre ha abbandonato e trasformato in un mostro oscuro quando era giovane, e la bella Deva (Melis Sezen), che viene travolta da un turbine di fuoco, passione e tempesta. Nella battaglia di Gülcemal con la madre, prevarrà un amore inaspettato o gli anni di odio che ha covato? Gülcemal, in questa strada piena di sacrifici, si trasformerà da crudele cacciatore a preda allo scoperto? E Deva? Quando finalmente si arrenderà, capirà che questo amore è impossibile?",
+      "poster": "/fDvH5aeccJ8ZkKLvRErSiHfJlM0.jpg",
+      "year": 2023,
+      "releaseDate": "2023-04-06",
+      "rating": 8.221,
+      "popularity": 3.0081,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-rosa-della-vendetta"
+    },
+    {
+      "tmdbId": 9899,
+      "imdbId": "tt0830900",
+      "type": "series",
+      "name": "Saving Grace",
+      "overview": "Grace Hanadarko è una tormentata e veloce detective della polizia di Oklahoma City che, nonostante abbia un'eccellente carriera nella risoluzione dei crimini, porta l'autodistruzione a nuovi livelli.  Dopo aver assistito a una tremenda tragedia, sia professionale che personale, una notte Grace raggiunge un punto di svolta e incontra un angelo rozzo con un passato simile che vuole aiutarla a riportarla sulla retta via.",
+      "poster": "/kxasURRX1FHh1el6XYpSM2LGSVR.jpg",
+      "year": 2007,
+      "releaseDate": "2007-07-23",
+      "rating": 7.4,
+      "popularity": 17.2108,
+      "genreKeys": [
+        "scifi",
+        "drama"
+      ],
+      "extraGenreKeys": [
+        "crime_investigation"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/saving-grace-2007"
+    },
+    {
+      "tmdbId": 2279,
+      "imdbId": "tt0115332",
+      "type": "series",
+      "name": "Relativity",
+      "overview": "",
+      "poster": "/yV1hxmN7fpNmAfR1SR3p3drW9d2.jpg",
+      "year": 1996,
+      "releaseDate": "1996-09-24",
+      "rating": 5.2,
+      "popularity": 5.2388,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/relativity-1996"
     }
   ]
 }
