@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-23T12:20:22.456Z",
+  "updatedAt": "2026-11-30T13:35:55.489Z",
   "source": "Vix Vocal + TMDB",
   "movies": [
     {
@@ -245273,6 +245273,195 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/il-vigile-1960"
+    },
+    {
+      "tmdbId": 1400336,
+      "imdbId": "tt34966140",
+      "type": "movie",
+      "name": "Ti presento i Fotter",
+      "overview": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
+      "poster": "/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "rating": 7.181,
+      "popularity": 69.2353,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ti-presento-i-fotter-2026"
+    },
+    {
+      "tmdbId": 1244523,
+      "imdbId": "tt10377864",
+      "type": "movie",
+      "name": "Il risveglio di Boiúna",
+      "overview": "Un gruppo di giovani medici impegnato a portare assistenza sanitaria nei villaggi più remoti dell’Amazzonia è costretto a fuggire nella giungla dopo un violento scontro con alcuni uomini coinvolti nella costruzione di una strada. Ma nelle profondità della foresta li attende una minaccia ancora più terrificante: Boiúna, un gigantesco serpente leggendario che sembra essere molto più di una semplice creatura del folklore. Braccati in un ambiente estremo e implacabile, i protagonisti dovranno lottare per sopravvivere contro un predatore che domina la giungla da milioni di anni.",
+      "poster": "/mBvXcLHu1v7U8JiooBizBNbQPRy.jpg",
+      "year": 2026,
+      "releaseDate": "2026-10-01",
+      "rating": 5.949,
+      "popularity": 85.7833,
+      "genreKeys": [
+        "adventure",
+        "horror",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-risveglio-di-boiuna-2026"
+    },
+    {
+      "tmdbId": 32261,
+      "imdbId": "tt0098260",
+      "type": "movie",
+      "name": "Scandal - Il caso Profumo",
+      "overview": "Londra, 1959: il dottor Stephen Ward scopre in un locale di terz'ordine l'affascinante diciassettenne Christine Keeler. Guidata da Ward, Christine stringe amicizie e relazioni nell'alta società: soprattutto Ivanov, diplomatico sovietico, e John Profumo, ministro della guerra, si mostrano assai sensibili alle sue grazie. Arrestata, la ragazza spiffera piccanti rivelazioni: Profumo deve abbandonare il ministero e il governo dare e dimissioni.",
+      "poster": "/pV8e033wi9Fvf3be8Ku1R3gJ2L7.jpg",
+      "year": 1989,
+      "releaseDate": "1989-03-03",
+      "rating": 6,
+      "popularity": 2.5452,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/scandalilcasoprofumo89"
+    },
+    {
+      "tmdbId": 68825,
+      "imdbId": "tt0082567",
+      "type": "movie",
+      "name": "Io e Caterina",
+      "overview": "Un ricco signore dell'alta borghesia acquista un robot con fattezze femminili e liquida le donne della sua vita, senza fare i conti con le esigenze della macchina.",
+      "poster": "/rpCZd5Mmfvgd4s0TRvzytBDeYFd.jpg",
+      "year": 1980,
+      "releaseDate": "1980-12-19",
+      "rating": 5.3,
+      "popularity": 0.9773,
+      "genreKeys": [
+        "comedy",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/io-e-caterina-1980"
+    },
+    {
+      "tmdbId": 379149,
+      "imdbId": "tt1615160",
+      "type": "movie",
+      "name": "The Foreigner",
+      "overview": "Il proprietario di un ristorante cinese di Londra è devastato da un attacco orchestrato dai terroristi irlandesi dell'IRA. Senza poter contare sull'aiuto delle autorità, decide di rintracciare da solo i colpevoli della morte della figlia facendo leva sul suo letale passato mai dimenticato.",
+      "poster": "/5w5jyiFDIgtgniX1SqSs9KMBDk7.jpg",
+      "year": 2017,
+      "releaseDate": "2017-09-28",
+      "rating": 6.981,
+      "popularity": 6.7965,
+      "genreKeys": [
+        "action",
+        "thriller",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/the-foreigner-2017"
+    },
+    {
+      "tmdbId": 19176,
+      "imdbId": "tt0109493",
+      "type": "movie",
+      "name": "Sonny & Pepper - Due irresistibili cowboy",
+      "overview": "Sonny è il più serio, Pepper il più pazzerellone. Un tempo i due facevano il circuito dei rodei. Oggi si trovano a New York alla ricerca di un amico scomparso mentre stava cercando sua figlia Teresa, scomparsa pure lei. Per quanto non si trovino a loro agio in città, i nostri due cowboy non ci mettono molto a scoprire chi è il responsabile dell'intera vicenda.",
+      "poster": "/e0vCPgcinblth3Zr9OtdRJRkdPU.jpg",
+      "year": 1994,
+      "releaseDate": "1994-06-03",
+      "rating": 5.693,
+      "popularity": 2.0308,
+      "genreKeys": [
+        "action",
+        "comedy",
+        "crime",
+        "drama",
+        "thriller",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/sonny-pepper-due-irresistibili-cowboy-1994"
+    },
+    {
+      "tmdbId": 243543,
+      "imdbId": "tt2796792",
+      "type": "movie",
+      "name": "Il cammino dei ricordi",
+      "overview": "Trey Cole, famoso musicista country, torna nella città natale lasciata anni prima con il desiderio di rincontrare Charlie Shuffleton, il barbiere che lo prese sotto la sua ala quando egli era poco più che un bambino. Rendendosi conto di essere arrivato troppo tardi, Trey deve ricucire i legami con la cognata Norma e con l'estraniato padre per rendere omaggio a colui che gli ha insegnato quanto sia importante ritornare a  casa.",
+      "poster": "/wO5H2z94H0GJqZCvjEEBvUdss9F.jpg",
+      "year": 2013,
+      "releaseDate": "2013-06-01",
+      "rating": 5.2,
+      "popularity": 0.6462,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-cammino-dei-ricordi-2013"
+    },
+    {
+      "tmdbId": 17009,
+      "imdbId": "tt0099878",
+      "type": "movie",
+      "name": "I pronipoti - Il film",
+      "overview": "Alla fine del ventunesimo secolo, la Spacely Ingranaggi Perfetti ha aperto su un asteroide un nuovo impianto di estrazione mineraria e relativa produzione di ruote dentate, interamente automatizzato e in grado di produrle a un decimo dei costi sulla Terra. Esso, tuttavia è oggetto di continui sabotaggi e l’ennesimo vicepresidente che lo gestisce, Alexander Throttlebottom, lascia l'incarico. Il titolare, signor Spacely, nomina allora George Jetson nuovo vicepresidente e lo trasferisce all'impianto. Questi va ad abitare con la famiglia nella comunità adiacente l’asteroide. A Jane, Judy ed Elroy non rimane che adattarsi a questa novità.",
+      "poster": "/u7MciwvfyYrvZEua22wz48Puu7O.jpg",
+      "year": 1990,
+      "releaseDate": "1990-06-06",
+      "rating": 6.2,
+      "popularity": 2.6522,
+      "genreKeys": [
+        "animation",
+        "comedy",
+        "family",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-pronipoti-il-film-1990"
+    },
+    {
+      "tmdbId": 417320,
+      "imdbId": "tt5117876",
+      "type": "movie",
+      "name": "Descendants 2",
+      "overview": "Sotto pressione per divenire una perfetta principessa, Mal decide di ritornare sull'isola degli Sperduti, dove l'arcinemica Uma, la figlia di Ursula, ha preso il suo posto autoproclamandosi regina. Ancora risentita per non essere stata scelta da Ben per andare ad Auradon con i figli degli altri cattivi, Uma forma una banda di pirati di cui fanno parte anche Harry, il figlio di Capitan Uncino, e Gil, il figlio di Gaston, con l'obiettivo di rompere la barriera che separa l'Isola degli Sperduti da Auradon e liberare tutti i cattivi lì imprigionati.",
+      "poster": "/cTVpG1JnzyKazgHTZ7Pn6wTaGzC.jpg",
+      "year": 2017,
+      "releaseDate": "2017-07-21",
+      "rating": 7.369,
+      "popularity": 4.8021,
+      "genreKeys": [
+        "family",
+        "fantasy",
+        "adventure"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/descendants-2"
+    },
+    {
+      "tmdbId": 506574,
+      "imdbId": "tt8022928",
+      "type": "movie",
+      "name": "Descendants 3",
+      "overview": "Mal, Evie, Carlos e Jay, i figli adolescenti dei cattivi Disney più famosi, ritornano sull’Isola degli Sperduti per reclutare un nuovo gruppo di discendenti che si uniscano a loro ad Auradon Prep. Quando una violazione della barriera mette a repentaglio la sicurezza di Auradon durante la loro partenza dall'Isola, Mal decide di chiuderla definitivamente per evitare che i nemici Uma e Hades si vendichino sul regno. Nonostante la sua decisione, una misteriosa forza oscura minaccerà la popolazione di Auradon e toccherà a Mal e ai suoi amici salvare tutti nella più epica delle loro battaglie.",
+      "poster": "/7IRy0iHdaS0JI3ng4ZYlk5gLSFn.jpg",
+      "year": 2019,
+      "releaseDate": "2019-08-02",
+      "rating": 7.676,
+      "popularity": 6.1675,
+      "genreKeys": [
+        "family",
+        "adventure",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/descendants-3"
     }
   ],
   "series": [
@@ -297424,6 +297613,116 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/relativity-1996"
+    },
+    {
+      "tmdbId": 23652,
+      "imdbId": "tt0062543",
+      "type": "series",
+      "name": "Lo show dei Banana Splits",
+      "overview": "Lo show dei Banana Splits è un programma televisivo statunitense del 1968, creato da Hanna-Barbera.\n\nLa serie presentava sia scene dal vero che segmenti a cartoni animati ed è stata la prima nella quale la Hanna-Barbera mischiò live action e animazione. Il programma durava un'ora ed era incentrato sul gruppo dei Banana Splits, una rock band composta da quattro personaggi: Fleegle (chitarra, voce), Bingo (batteria, voce), Drooper (basso, voce) e Snorky (tastiere, effetti)",
+      "poster": "/erXApEwZ00cRcHY1B848F3m1Dtf.jpg",
+      "year": 1968,
+      "releaseDate": "1968-09-07",
+      "rating": 7.3,
+      "popularity": 5.4544,
+      "genreKeys": [
+        "family",
+        "animation"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/lo-show-dei-banana-splits"
+    },
+    {
+      "tmdbId": 10475,
+      "imdbId": "tt0069595",
+      "type": "series",
+      "name": "Inch High, l'occhio privato",
+      "overview": "Inch High l'occhio privato è un minuscolo detective che aiuta molto spesso la sua nipotina Lori, il suo amico Gator e il loro cane Cuordileone, a risolvere i misteri. Il loro mezzo di trasporto è la Hushmobile, un'automobile in grado di non fare nessun tipo di rumore. Questo la rende particolarmente adatta per l'inseguimento dei criminali. Inch lavora per l'agenzia Finkerton Detective.",
+      "poster": "/jUBXNhiXhfXE0zsdyNhTEP32tG5.jpg",
+      "year": 1973,
+      "releaseDate": "1973-09-08",
+      "rating": 6.5,
+      "popularity": 2.7958,
+      "genreKeys": [
+        "animation"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/inch-high-l-occhio-privato"
+    },
+    {
+      "tmdbId": 3578,
+      "imdbId": "tt0061262",
+      "type": "series",
+      "name": "Gli Erculoidi",
+      "overview": "Gli Erculoidi (The Herculoids) è una serie animata prodotta da Hanna-Barbera creata graficamente da Alex Toth per CBS.. La prima serie di 36 episodi risale al 1967, a cui seguirono 11 nuovi episodi del 1981, all'interno del contenitore Space Stars Show, assieme alle storie di Space Ghost in cui fanno brevi apparizioni. Space Ghost ricambia il cross-over apparendo anche nell'episodio 3 degli Erculoidi intitolato Gli invisibili.",
+      "poster": "/uoNk7Lkt44lIaosI2clzQZMAqgY.jpg",
+      "year": 1967,
+      "releaseDate": "1967-09-09",
+      "rating": 7.4,
+      "popularity": 6.3164,
+      "genreKeys": [
+        "animation",
+        "action",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/gli-erculoidi-1967"
+    },
+    {
+      "tmdbId": 132016,
+      "imdbId": "tt15303234",
+      "type": "series",
+      "name": "Full Circle",
+      "overview": "Un'indagine su un rapimento fallito svela segreti di lunga data che collegano diversi personaggi e culture nell'attuale New York City.",
+      "poster": "/mXjyayWXwALW9hRiJj4TLzlilaZ.jpg",
+      "year": 2023,
+      "releaseDate": "2023-07-13",
+      "rating": 6.364,
+      "popularity": 8.6026,
+      "genreKeys": [
+        "crime",
+        "drama"
+      ],
+      "extraGenreKeys": [
+        "thriller"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/full-circle-2023"
+    },
+    {
+      "tmdbId": 68035,
+      "imdbId": "tt5292622",
+      "type": "series",
+      "name": "When We Rise",
+      "overview": "Dramma che racconta la cronaca delle lotte per i diritti gay negli Stati Uniti a partire dalle rivolte di Stonewall nel 1969.",
+      "poster": "/3Y63jQ8LQIF18fOmg6e0ziI1rEV.jpg",
+      "year": 2017,
+      "releaseDate": "2017-02-27",
+      "rating": 6.3,
+      "popularity": 6.2576,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/when-we-rise-2017"
+    },
+    {
+      "tmdbId": 45150,
+      "imdbId": "tt13597412",
+      "type": "series",
+      "name": "Shin Hakkenden",
+      "overview": "In un futuro prossimo, l'umanità è costretta a fuggire dalla Terra, prima dell'impatto di un'enorme cometa contro di essa. I terrestri vagano per molti anni nello spazio fino a quando non arrivano su un pianeta chiamato Heaven, governato dalla centesima regina Fuse, che aveva predetto la catastrofe consentendo la fuga agli abitanti della Terra. Il genere umano si divide e va ad abitare sulle 8 lune del pianeta. Fuse dichiara il centro di Heaven nuova casa dell'umanità, ma questo non fa che deteriorare i rapporti con gli esseri umani: Fuse viene criticata e spedita in esilio sull'ottava luna di Heaven. Fuse detiene un grande potere grazie a diverse pietre di straordinaria proprietà. Su Heaven la tecnologia è molto avanzata, ma nonostante questo notevole livello qualitativo della vita, la pace sul pianeta è minacciata dalle mire espansionistiche dei signori del male, costituiti dall'unione delle famiglie Yuara, Ned e Migi, che provano a conquistare tutto lo spazio circostante.\n\nKori (Kou in originale), un ragazzo quattordicenne, protagonista della serie, riceve da Kou Yagami la mitica spada Murasame, forgiata da suo padre prima di venire ucciso. Tale spada ha una gemma rossa incastonata nell'elsa, che permette a Kori di trasformarsi in un guerriero invincibile, facendogli però perdere l'uso della ragione, infatti, quando riprende conoscenza vedendo gli uomini da lui uccisi, ha profondi sensi di colpa e conflitti di coscienza, data la generosità e gentilezza del suo animo. Kori incontrerà Kujo, un cane-cyborg parlante, anche lui in possesso di una pietra incastrata in un dente. Diverrà così un fedele e prezioso amico di Kori, grazie al quale riuscirà a superare diverse difficoltà. Durante il viaggio fra le otto lune, in cui è alla ricerca della madre, che gli consentirebbe anche di capire il segreto della spada e della gemma rossa, incontrerà diversi personaggi, si unirà alla lotta dei guerriglieri e farà la conoscenza di Nola, ragazza cinica e fredda. Da quando è stata costretta, sin dall'età di 13 anni, ad uccidere, la sua vita le ha insegnato a vedere solo violenza, ma Kori ha un animo buono, e cercherà di farle comprendere il valore della lealtà.",
+      "poster": "/qXyUyvMk4feK2PRhiwfmRZFnOWP.jpg",
+      "year": 1999,
+      "releaseDate": "1999-04-03",
+      "rating": 6.5,
+      "popularity": 7.1514,
+      "genreKeys": [
+        "animation",
+        "action",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/shin-hakkenden"
     }
   ]
 }
