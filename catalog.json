@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T13:35:55.489Z",
+  "updatedAt": "2026-12-07T13:18:48.378Z",
   "source": "Vix Vocal + TMDB",
   "movies": [
     {
@@ -245462,6 +245462,941 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/descendants-3"
+    },
+    {
+      "tmdbId": 1157869,
+      "imdbId": "tt36646880",
+      "type": "movie",
+      "name": "Storie parallele",
+      "overview": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
+      "poster": "/sKa694GSjSMACf4VkW5364qUQPv.jpg",
+      "year": 2026,
+      "releaseDate": "2026-05-14",
+      "rating": 5.818,
+      "popularity": 4.4032,
+      "genreKeys": [
+        "drama",
+        "thriller",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/storie-parallele-2026"
+    },
+    {
+      "tmdbId": 474214,
+      "imdbId": "tt7052494",
+      "type": "movie",
+      "name": "Trading Paint - Oltre la leggenda",
+      "overview": "Sam Munroe, una leggenda nel mondo dell'automobilismo, vede suo figlio, promettente aspirante pilota, schierarsi con la squadra concorrente. Ha inizio così una intensa e pericolosa concorrenza tra padre e figlio.",
+      "poster": "/zeC094kZilrC1eKv90DZkR2zgFQ.jpg",
+      "year": 2019,
+      "releaseDate": "2019-02-22",
+      "rating": 5.305,
+      "popularity": 1.9752,
+      "genreKeys": [
+        "action",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/trading-paint-oltre-la-leggenda-2019"
+    },
+    {
+      "tmdbId": 260514,
+      "imdbId": "tt3606752",
+      "type": "movie",
+      "name": "Cars 3",
+      "overview": "Saetta McQueen, ora un'auto da corsa veterana, è costretto a ritirarsi dopo un disastroso incidente. Saetta chiede alla giovane Cruz Ramirez, esperta di auto da corsa, e sua grande fan, di aiutarlo a tornare in pista per battere il suo avversario: Jackson Storm.",
+      "poster": "/hRljKppnphFWanDdvaEFCX0NgoN.jpg",
+      "year": 2017,
+      "releaseDate": "2017-06-15",
+      "rating": 6.865,
+      "popularity": 19.9193,
+      "genreKeys": [
+        "animation",
+        "drama",
+        "family",
+        "adventure",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/cars-3-2017"
+    },
+    {
+      "tmdbId": 1538497,
+      "imdbId": "tt38077943",
+      "type": "movie",
+      "name": "Hexe - Il regno delle streghe",
+      "overview": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+      "poster": "/5VAYHj5c4XB3D5o9EP4QUuJbaAi.jpg",
+      "year": 2026,
+      "releaseDate": "2026-11-25",
+      "rating": 6.5,
+      "popularity": 75.3239,
+      "genreKeys": [
+        "animation",
+        "adventure",
+        "fantasy",
+        "family",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/hexe-il-regno-delle-streghe-2026"
+    },
+    {
+      "tmdbId": 1137888,
+      "imdbId": "tt16995302",
+      "type": "movie",
+      "name": "Missione: salvare il Natale",
+      "overview": "Quando l'iconico sacco rosso di Babbo Natale viene rubato da un elfo disonesto e rancoroso, il Natale è a rischio. Con la serata più importante dell'anno alle porte, Babbo Natale assolda un ladro dalla sua \"lista dei cattivi\", che in poco tempo riunisce una squadra di disadattati del crimine con cui organizzerà, con l'aiuto di elfi e renne, uno dei colpi più inaspettati della loro vita.",
+      "poster": "/q7nc1JaoQTVAalPHcjS0nYNkYKZ.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "rating": 6.579,
+      "popularity": 212.1767,
+      "genreKeys": [
+        "family",
+        "comedy",
+        "action",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/missione-salvare-il-natale-2026"
+    },
+    {
+      "tmdbId": 36194,
+      "imdbId": "tt0067144",
+      "type": "movie",
+      "name": "Messaggero d'amore",
+      "overview": "Inghilterra, estate del 1900. Leo, un bambino di tredici anni, trascorre le vacanze nella tenuta di campagna di un amico. Qui l'aristocratica Marian ha una storia d'amore con il fattore Ted e i due amanti si servono di lui per scambiarsi appuntamenti e lettere appassionate. Il conformismo e l'ipocrisia della società avranno però il sopravvento e anche la personalità di Leo ne verrà segnata irrimediabilmente.",
+      "poster": "/fLWQtohFE7uSjpmBhm6MihkTA8.jpg",
+      "year": 1971,
+      "releaseDate": "1971-06-16",
+      "rating": 6.827,
+      "popularity": 2.2629,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/messaggero-d-amore-1971"
+    },
+    {
+      "tmdbId": 1144443,
+      "imdbId": "tt23899310",
+      "type": "movie",
+      "name": "Segui la mia voce",
+      "overview": "Dopo un problema di salute che l'ha tenuta chiusa in casa per 76 giorni consecutivi, l'unica cosa che Klara ascolta è il suo programma radiofonico preferito. \"Segui la mia voce\". Tuttavia, un giorno, si chiede: è possibile innamorarsi di qualcuno che ha sentito alla radio ma che non ha mai incontrato di persona? Potrebbe davvero provare qualcosa per Kang, lo speaker del programma radiofonico?",
+      "poster": "/abp7UjNegChUiciPgSBRC2acBCc.jpg",
+      "year": 2025,
+      "releaseDate": "2025-09-12",
+      "rating": 7.3,
+      "popularity": 2.5399,
+      "genreKeys": [
+        "romance",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/segui-la-mia-voce"
+    },
+    {
+      "tmdbId": 630916,
+      "imdbId": "tt10921042",
+      "type": "movie",
+      "name": "Natale al Plaza",
+      "overview": "Jessica, esperta di storia, viene ingaggiata per occuparsi del Natale del prestigioso Plaza Hotel. Si ritrova così a far squadra con il bel decoratore Nick e a riscoprire, oltre allo spirito delle feste, il vero significato della parola \"amore\".",
+      "poster": "/o94uiYVMIrdUSMawgjpmA6rP4jA.jpg",
+      "year": 2019,
+      "releaseDate": "2019-11-28",
+      "rating": 6.409,
+      "popularity": 2.0066,
+      "genreKeys": [
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/natale-al-plaza"
+    },
+    {
+      "tmdbId": 85648,
+      "imdbId": "tt0070687",
+      "type": "movie",
+      "name": "A viso aperto",
+      "overview": "Billy e Chuck, due amici innamorati dell stessa donna, scelgono vite diverse: uno ladro, l'altro sceriffo. Ma nel momento del bisogno la solidarietà tra i due non viene meno.",
+      "poster": "/622bvNUUOCeFnCFIjLwHcuyfFcC.jpg",
+      "year": 1973,
+      "releaseDate": "1973-06-20",
+      "rating": 6.1,
+      "popularity": 1.0574,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/a-viso-aperto-1973"
+    },
+    {
+      "tmdbId": 33729,
+      "imdbId": "tt0056940",
+      "type": "movie",
+      "name": "Alle donne ci penso io",
+      "overview": "",
+      "poster": "/b5YVP5Kncb6colRZoMwe5EtnT2t.jpg",
+      "year": 1963,
+      "releaseDate": "1963-06-05",
+      "rating": 5.1,
+      "popularity": 1.3959,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/alle-donne-ci-penso-io-1963"
+    },
+    {
+      "tmdbId": 149482,
+      "imdbId": "tt0057682",
+      "type": "movie",
+      "name": "Le 5 mogli dello scapolo",
+      "overview": "",
+      "poster": "/pKMfyiQcawiFdr58fDahC0Et36C.jpg",
+      "year": 1963,
+      "releaseDate": "1963-12-25",
+      "rating": 5.9,
+      "popularity": 1.3504,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/le-5-mogli-dello-scapolo-1963"
+    },
+    {
+      "tmdbId": 85929,
+      "imdbId": "tt0056691",
+      "type": "movie",
+      "name": "Come ingannare mio marito",
+      "overview": "L'avvocato Steve Flood, nonostante perda continuamente, è un accanito scommettitore sulle corse dei cavalli. Per salvare il loro matrimonio, la moglie diventa la sua allibratrice. Tuttavia, il suo piano fallisce quando il marito comincia a vincere.",
+      "poster": "/rNhFieBIEqi7O7UGtIHEmqw9fQ9.jpg",
+      "year": 1962,
+      "releaseDate": "1962-12-25",
+      "rating": 5.2,
+      "popularity": 1.1457,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/come-ingannare-mio-marito-1962"
+    },
+    {
+      "tmdbId": 88930,
+      "imdbId": "tt0054615",
+      "type": "movie",
+      "name": "Una notte movimentata",
+      "overview": "L'erede di un'azienda editoriale teme il gioco sporco quando suo zio viene trovato morto dopo aver passato la notte con una donna misteriosa. Le cose peggiorano quando il giovane si innamora della sconosciuta.",
+      "poster": "/kkpkKgzahhbpqtGZXfA1guZYmL5.jpg",
+      "year": 1961,
+      "releaseDate": "1961-03-15",
+      "rating": 5.9,
+      "popularity": 1.4557,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/una-notte-movimentata-1961"
+    },
+    {
+      "tmdbId": 118998,
+      "imdbId": "tt0054601",
+      "type": "movie",
+      "name": "Ada Dallas",
+      "overview": "Bo Gillis è un politico che aspira alla carica di Governatore. Steve è l'uomo che scrive i discorsi, Sylvester è quello che cura la campagna elettorale. Un giorno Bo conosce e s'innamora di Ada, una donna con un passato pesante. Nonostante tutto decide di sposarla, contro il parere dei suoi copllaboratori. Dopo l'elezione di Bo a Governatore, Ada, che si ritrova con un nuovo passato costruito ad arte, si dimostra all'altezza della situazione....",
+      "poster": "/1STx5q5RFaZ43Y9Chkn851P0y7j.jpg",
+      "year": 1961,
+      "releaseDate": "1961-08-25",
+      "rating": 6.5,
+      "popularity": 0.8746,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ada-dallas-1961"
+    },
+    {
+      "tmdbId": 105406,
+      "imdbId": "tt0054473",
+      "type": "movie",
+      "name": "Chi era quella signora?",
+      "overview": "Sorpreso dalla consorte in un esperimento coniugalmente discutibile, assistente di chimica della Columbia University di New York ricorre a un vecchio amico perché lo aiuti a placare la gelosia della moglie furiosa.",
+      "poster": "/qacHvzW6UbDBwv88Z97XrbZHnFr.jpg",
+      "year": 1960,
+      "releaseDate": "1960-04-08",
+      "rating": 6.4,
+      "popularity": 1.5663,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/chi-era-quella-signora-1960"
+    },
+    {
+      "tmdbId": 43029,
+      "imdbId": "tt0053645",
+      "type": "movie",
+      "name": "Susanna agenzia squillo",
+      "overview": "Ella Peterson lavora nell'ufficio seminterrato di Susanswerphone, un servizio di segreteria telefonica. Ascolta la vita degli altri e aggiunge un po' di interesse alla sua monotona esistenza adottando identità diverse per i suoi clienti. Includono un attore di Method disoccupato, un dentista con desideri musicali, e in particolare il drammaturgo Jeffrey Moss, che soffre di blocco dello scrittore e ha un disperato bisogno di una musa.",
+      "poster": "/4TcfmhJg03Lv4JElj0O0AvUgKdl.jpg",
+      "year": 1960,
+      "releaseDate": "1960-06-23",
+      "rating": 6.517,
+      "popularity": 1.1851,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/susanna-agenzia-squillo-1960"
+    },
+    {
+      "tmdbId": 22390,
+      "imdbId": "tt0049593",
+      "type": "movie",
+      "name": "Mezzogiorno... di fifa",
+      "overview": "Figlio di un cowboy, ma cresciuto a New York, Walter (Jerry Lewis), torna nella prateria dove, con l'amico Slim, un autentico e rude uomo della Frontiera, deve vedersela con pericolosi fuorilegge. Nominato sceriffo proprio per la sua incapacità, al momento buovo Walter, sempre spalleggiato da Slim, mostra doti insospettate e salva un ranch dall'assalto dei malviventi.",
+      "poster": "/pFYrnxgjuVpm43pBC0e9lRxGSc1.jpg",
+      "year": 1956,
+      "releaseDate": "1956-08-01",
+      "rating": 6.72,
+      "popularity": 1.4853,
+      "genreKeys": [
+        "comedy",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/mezzogiorno-di-fifa-1956"
+    },
+    {
+      "tmdbId": 43259,
+      "imdbId": "tt0049322",
+      "type": "movie",
+      "name": "Hollywood o morte!",
+      "overview": "Grazie a una macchina vinta a una lotteria un commesso patito di cinema e un po' imbranato e un piccolo imbroglione partono per Hollywood, per andare a conoscere Anita Ekberg. Ultimo film della coppia Lewis-Martin, con alcuni numeri esilaranti.",
+      "poster": "/iVMePMGzCpq3qyd6nqFSLH9OvPx.jpg",
+      "year": 1956,
+      "releaseDate": "1956-12-06",
+      "rating": 6.171,
+      "popularity": 1.7154,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/hollywood-o-morte-1956"
+    },
+    {
+      "tmdbId": 39016,
+      "imdbId": "tt0047184",
+      "type": "movie",
+      "name": "Più vivo che morto",
+      "overview": "Pretty Wally Cooper, una giornalista del New York Chronicle, convince il suo editore a farle fare una serie di articoli su Homer Flagg, un grezzo capostazione del Nuovo Messico creduto moribondo per un avvelenamento radioattivo. Homer scopre grazie al suo dottore però che la sua diagnosi era sbagliata e che è in perfetta salute. Ciò non impedisce loro di accettare da Wally un viaggio tutto pagato a New York. Tutti a New York provano compassione per Homer. Questo ed il dottore intanto tentano di portare avanti la messinscena e di non far scoprire la verità.",
+      "poster": "/d5twAM7bEa5G3rFI120mP3QOIAu.jpg",
+      "year": 1954,
+      "releaseDate": "1954-08-04",
+      "rating": 6.528,
+      "popularity": 1.4886,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/piu-vivo-che-morto-1954"
+    },
+    {
+      "tmdbId": 62396,
+      "imdbId": "tt0047582",
+      "type": "movie",
+      "name": "Il circo a tre piste",
+      "overview": "Due amici, che hanno cominciato a lavorare in un circo quasi per gioco, fanno carriera e uno di loro, Pete, diventa direttore. Pete, che subisce l'influenza di una donna affascinante e crudele, diventa prepotente ed egoista, si scontra con l'amico e con tutti i lavoratori del circo. Liberatosi della perfida donna si rende conto dei propri errori e, insieme all'amicizia, ritrova l'amore vero.",
+      "poster": "/56N22m7H7gBrUAqEEimO0GSOYOs.jpg",
+      "year": 1954,
+      "releaseDate": "1954-12-22",
+      "rating": 5.6,
+      "popularity": 1.2487,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-circo-a-tre-piste-1954"
+    },
+    {
+      "tmdbId": 53581,
+      "imdbId": "tt0046087",
+      "type": "movie",
+      "name": "I figli del secolo",
+      "overview": "Herman, cantante ricattato da un gangster, deve fare in modo che un certo cavallo non partecipi a una certa corsa. Si affida pertanto a suo cugino Virgil, il quale dovrà montare il cavallo in questione al posto del vero fantino. Il cavallo vince e l'allibratore, debitamente ravveduto, ne sposa la bella proprietaria.",
+      "poster": "/xb829j0FMvgPzxSuaqdiVVrOLVU.jpg",
+      "year": 1953,
+      "releaseDate": "1953-12-31",
+      "rating": 6.032,
+      "popularity": 1.4633,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-figli-del-secolo-1953"
+    },
+    {
+      "tmdbId": 44747,
+      "imdbId": "tt0045589",
+      "type": "movie",
+      "name": "Occhio alla palla",
+      "overview": "Due disoccupati in cerca di lavoro decidono di iscriversi a un torneo di golf. Dopo la vittoria, danno una festa e combinano una serie di guai. Nonostante perdano l'incontro successivo, un impresario li scrittura come comici.",
+      "poster": "/uJ2IDrOsSbjukYlM7JicUbLul72.jpg",
+      "year": 1953,
+      "releaseDate": "1953-08-10",
+      "rating": 6.394,
+      "popularity": 1.3141,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/occhio-alla-palla-1953"
+    },
+    {
+      "tmdbId": 39015,
+      "imdbId": "tt0043989",
+      "type": "movie",
+      "name": "Attente ai marinai!",
+      "overview": "Melvin e Al sono due reclute in marina. Amici inseparabili, ne combinano di tutti i colori e sono la persecuzione di tutte le ragazze che incontrano. Riusciranno a mettere la testa a posto?",
+      "poster": "/ffn1BMpFGNJlIe2j8lY5qOA7tdD.jpg",
+      "year": 1952,
+      "releaseDate": "1952-02-08",
+      "rating": 6.171,
+      "popularity": 1.2922,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/attente-ai-marinai-1952"
+    },
+    {
+      "tmdbId": 43359,
+      "imdbId": "tt0044774",
+      "type": "movie",
+      "name": "Il caporale Sam",
+      "overview": "Il suo amico Jack (Martin) sta facendo il militare in un campo di paracadutisti, e Sam (Lewis), per aiutarlo nell'allestimento di uno spettacolo di rivista, si intrufola fra i soldati. Ne combinerà di tutti i colori, e sarà anche costretto a lanciarsi col paracadute. Ma, malgrado la sua goffaggine, sarà proprio il suo reparto, sotto il suo comando, a vincere le manovre militari. Uno dei migliori esiti di Jerry Lewis, nella quindicina di film che ha interpretato facendo coppia fissa con Dean Martin. La cornice delle forze armate è un \"classico\" della comicità fracassona, e anche qui l'espediente funziona.",
+      "poster": "/8UIf1W0Pv85Fk0h3scsJ9bLEt0.jpg",
+      "year": 1952,
+      "releaseDate": "1952-06-11",
+      "rating": 6.516,
+      "popularity": 0.8811,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-caporale-sam-1952"
+    },
+    {
+      "tmdbId": 34082,
+      "imdbId": "tt0045094",
+      "type": "movie",
+      "name": "La principessa di Bali",
+      "overview": "Dovendo lasciare di tutta fretta l'Australia, inseguiti da fanciulle che si aspettano di veder coronare il loro sogno d'amore davanti a un altare, George Cochran e Harold Gridley, due cantanti ballerini si rifugiano nell'incanto dell'isola di Bali, dove trovano un lavoro. Qui, incontrano i favori della principessa Lalah, ma devono vedersela anche con il rancoroso principe Arok che cerca di farli fuori. Affronteranno i pericoli della jungla e quelli di una piovra gigante, contendendosi la bella principessa.",
+      "poster": "/r1S5w8P9qbyts0STnRhm6eyW71h.jpg",
+      "year": 1952,
+      "releaseDate": "1952-12-05",
+      "rating": 6.182,
+      "popularity": 1.6044,
+      "genreKeys": [
+        "comedy",
+        "adventure",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-principessa-di-bali-1952"
+    },
+    {
+      "tmdbId": 53718,
+      "imdbId": "tt0044119",
+      "type": "movie",
+      "name": "Quel fenomeno di mio figlio",
+      "overview": "Jack Jackson, il più grande giocatore di football nella storia del Ridgefield College, è deluso dal fatto che il suo unico figlio Junior sia un topo di biblioteca scoordinato e allergico. Usa la sua reputazione atletica e la sua posizione di collaboratore numero uno alunni per fare pressione sull'allenatore affinché porti Junior nella squadra. Inoltre, paga la retta del compagno di classe finanziariamente bisognoso di Junior Bill Baker, un potenziale tutto americano, con la consapevolezza che andrà in stanza con Junior e lo farà da mentore atleticamente e socialmente. Gli sforzi iniziali di Junior come quarterback si rivelano disastrosi e ulteriori complicazioni sorgono quando i compagni di stanza si innamorano entrambi della stessa studentessa.",
+      "poster": "/9xijiSkqVOFFc5kAE9Mg25z0t3n.jpg",
+      "year": 1951,
+      "releaseDate": "1951-05-31",
+      "rating": 5.875,
+      "popularity": 1.7441,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/quel-fenomeno-di-mio-figlio-1951"
+    },
+    {
+      "tmdbId": 58182,
+      "imdbId": "tt0045192",
+      "type": "movie",
+      "name": "Il cantante matto",
+      "overview": "Bill (Martin), artista di varietà, ha trovato una nuova spalla. Il giovane Ted (Lewis) è ingenuo e pasticcione, ma si rivela molto efficace sulla scena. Presuntuoso e ingelosito, Bill non riconosce i meriti di Ted, non gli lascia spazio. A un certo punto lo caccia addirittura e si presenta al pubblico da solo. Ted, che gli vuole bene, interviene inatteso salvandolo dal fiasco e da se stesso. Agli esordi, Jerry Lewis ha girato sedici film con Dean Martin. In molti di essi, come in questo che adombra la parabola reale della coppia, la sua straordinaria vis comica fu ingabbiata dai frequenti intermezzi sentimentali e canori a misura del partner.",
+      "poster": "/3wm7Dodlk6rMNUq6CRZCGAw8f6P.jpg",
+      "year": 1951,
+      "releaseDate": "1951-11-15",
+      "rating": 6.622,
+      "popularity": 1.3246,
+      "genreKeys": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-cantante-matto-1951"
+    },
+    {
+      "tmdbId": 96433,
+      "imdbId": "tt0042769",
+      "type": "movie",
+      "name": "Irma va a Hollywood",
+      "overview": "Irma e Jane, amiche inseparabili, sono fidanzate, rispettivamente ad Al e a Steve. Al è un impresario, pieno di idee che non riesce a realizzare. Steve è un barista dotato d'una bella voce baritonale che sogna di diventare un cantante della televisione. Con l'aiuto di Al, Steve debutta con successo, ma il compenso che gli viene proposto è così basso che tutti ne sono irritati. A questo punto si presenta un certo Sandors, che si dichiara produttore di Hollywood, che offre un contratto a Steve. Provvederà lui ad ospitare Steve e i suoi amici. La brigata si mette in moto ma durante il viaggio si scopre che il signor Sandors è un pazzo fuggito dal manicomio.",
+      "poster": "/mDcw1B6VtQy4BPbhs0nY0KTqb18.jpg",
+      "year": 1950,
+      "releaseDate": "1950-06-25",
+      "rating": 6.333,
+      "popularity": 1.5437,
+      "genreKeys": [
+        "comedy",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/irma-va-a-hollywood-1950"
+    },
+    {
+      "tmdbId": 23325,
+      "imdbId": "tt0042209",
+      "type": "movie",
+      "name": "Il sergente di legno",
+      "overview": "Un sergente donnaiolo e un soldato imbranato, amici per la pelle, ne combinano di tutti i colori in caserma. Il primo, infatti, si serve del secondo per scansare il lavoro e spassarsela.",
+      "poster": "/epQ8lSAUsdXn3x6ujmOay5niprA.jpg",
+      "year": 1950,
+      "releaseDate": "1950-12-31",
+      "rating": 5.4,
+      "popularity": 1.1582,
+      "genreKeys": [
+        "comedy",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-sergente-di-legno-1950"
+    },
+    {
+      "tmdbId": 96432,
+      "imdbId": "tt0041673",
+      "type": "movie",
+      "name": "La mia amica Irma",
+      "overview": "Irma è una segretaria d'ufficio, la sua amica Jane diventa segretaria di un giovane milionario, che si innamora di lei. Irma è promessa a un simpatico fannullone che ha scoperto due dotati aspiranti cantanti, (Martin e Lewis); del primo si innamora Jane per cui il giovane milionario dovrà rinunciare a lei. Tratto da una trasmissione radiofonica di successo, il film doveva lanciare in origine la bionda Marie Wilson, ma in realtà impose la coppia Martin- Lewis, che debuttò proprio qui. Jerry è ancora la spalla di Martin, ma ha modo di infilare alcune gag comiche decisamente notevoli.",
+      "poster": "/kgmoX0rHqfIxmjWYzwA2VDVM2G0.jpg",
+      "year": 1949,
+      "releaseDate": "1949-10-14",
+      "rating": 6.889,
+      "popularity": 1.1016,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-mia-amica-irma-1949"
+    },
+    {
+      "tmdbId": 52360,
+      "imdbId": "tt0032612",
+      "type": "movie",
+      "name": "Quelli della Virginia",
+      "overview": "La bella giovane Virginiana Jane si sposa con Matt Howard, a lei socialmente inferiore. Matt si unisce le forze coloniali nella loro lotta per la libertà contro l'Inghilterra. Matt incontrerà il padre di Jane sul campo di battaglia.",
+      "poster": "/2HYb4b4xiaT7rPU9f31bCb9LeUL.jpg",
+      "year": 1940,
+      "releaseDate": "1940-09-19",
+      "rating": 6.6,
+      "popularity": 1.3851,
+      "genreKeys": [
+        "drama",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/quelli-della-virginia-1940"
+    },
+    {
+      "tmdbId": 35810,
+      "imdbId": "tt0027286",
+      "type": "movie",
+      "name": "L'avventura di Mr. Bliss",
+      "overview": "Un miliardario annoiato scommette col suo medico che può mantenersi con il lavoro di operaio per un anno senza toccare la sua eredità.",
+      "poster": "/rR6G2EWvt5ykKzb7mSuc17GnFAk.jpg",
+      "year": 1936,
+      "releaseDate": "1936-07-28",
+      "rating": 6.8,
+      "popularity": 1.1641,
+      "genreKeys": [
+        "romance",
+        "drama",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-avventura-di-mr-bliss-1936"
+    },
+    {
+      "tmdbId": 1078446,
+      "imdbId": "tt32432428",
+      "type": "movie",
+      "name": "Un'altra notte violenta e silenziosa",
+      "overview": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell'unica alleata che nessun malvivente vorrebbe mai affrontare: Mamma Natale,",
+      "poster": "/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "rating": 6.771,
+      "popularity": 57.564,
+      "genreKeys": [
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-altra-notte-violenta-e-silenziosa-2026"
+    },
+    {
+      "tmdbId": 84285,
+      "imdbId": "tt0067658",
+      "type": "movie",
+      "name": "Il barone rosso",
+      "overview": "Nel 1916, sui cieli della Francia, come antichi cavalieri, duellano l'asso dell'aviazione tedesca, il barone von Richtofen, e il suo rivale canadese Roy Brown. Brown distrugge la base nemica e allora il barone compie un'azione di rappresaglia sul suolo avversario. La guerra volge al peggio per la Germania, ma von Richtofen rifiuta l'ordine di rientro e trova la morte in un epico duello con il rivale.",
+      "poster": "/6Nm7DJ3calXl3qeLK9XWQoL5zuA.jpg",
+      "year": 1971,
+      "releaseDate": "1971-06-30",
+      "rating": 6.2,
+      "popularity": 1.688,
+      "genreKeys": [
+        "war",
+        "drama",
+        "action"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-barone-rosso-1971"
+    },
+    {
+      "tmdbId": 1401459,
+      "imdbId": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
+      "poster": "/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
+      "year": 2026,
+      "releaseDate": "2026-06-13",
+      "rating": 7.332,
+      "popularity": 19.2058,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/fjord-2026"
+    },
+    {
+      "tmdbId": 1457866,
+      "imdbId": "tt36408401",
+      "type": "movie",
+      "name": "Le nuove disavventure di Cliff Booth",
+      "overview": "Otto anni dopo gli eventi di C'era una volta a... Hollywood, Cliff Booth torna in una Los Angeles in trasformazione. Ora lavora come risolutore di problemi nell'ombra del sistema degli studi di Hollywood e si ritrova invischiato in una pericolosa rete di segreti, crimini e tradimenti che metterà alla prova tutto ciò che sa sulla lealtà e sulla sopravvivenza.",
+      "poster": "/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
+      "year": 2026,
+      "releaseDate": "2026-11-25",
+      "rating": 7.8,
+      "popularity": 42.5808,
+      "genreKeys": [
+        "thriller",
+        "crime",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/le-nuove-disavventure-di-cliff-booth-2026"
+    },
+    {
+      "tmdbId": 49013,
+      "imdbId": "tt1216475",
+      "type": "movie",
+      "name": "Cars 2",
+      "overview": "La star delle corse automobilistiche Saetta McQueen e il suo amico Cricchetto partono per l'estero per competere nel Gran Premio Mondiale. Ma la strada verso il campionato si fa irta di ostacoli quando Cricchetto si ritrova coinvolto in un'intrigante avventura: lo spionaggio internazionale.",
+      "poster": "/l9yI19EDsGwQ0LapjQzXelzShgX.jpg",
+      "year": 2011,
+      "releaseDate": "2011-06-11",
+      "rating": 6.203,
+      "popularity": 19.9716,
+      "genreKeys": [
+        "animation",
+        "family",
+        "adventure",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/cars-2-2011"
+    },
+    {
+      "tmdbId": 255157,
+      "imdbId": "tt2376218",
+      "type": "movie",
+      "name": "The Forger - Il falsario",
+      "overview": "Ray Cutter (John Travolta), ex bambino prodigio del mondo dell'arte e ladruncolo di seconda generazione, ottiene di uscire dal carcere per trascorrere più tempo con il figlio malato. Si ritroverà però costretto a rivedere i suoi piani e a commettere insieme al padre un ultimo grande lavoro per l'associazione criminale che ha finanziato la sua libertà anticipata.",
+      "poster": "/rH0NJQNMcdKjdpBSt2ibpDhctIX.jpg",
+      "year": 2014,
+      "releaseDate": "2014-09-10",
+      "rating": 5.815,
+      "popularity": 2.4645,
+      "genreKeys": [
+        "thriller",
+        "crime",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/the-forger-il-falsario-2024"
+    },
+    {
+      "tmdbId": 1300968,
+      "imdbId": "tt32558705",
+      "type": "movie",
+      "name": "Hunger Games - L'alba sulla mietitura",
+      "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+      "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
+      "year": 2026,
+      "releaseDate": "2026-11-18",
+      "rating": 7.6,
+      "popularity": 237.7227,
+      "genreKeys": [
+        "scifi",
+        "action",
+        "adventure"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/hunger-games-l-alba-sulla-mietitura-2026"
+    },
+    {
+      "tmdbId": 17990,
+      "imdbId": "tt0102103",
+      "type": "movie",
+      "name": "Chopin amore mio",
+      "overview": "Nel 1836 George Sand vive con i figli Maurice e Solange ed è arrivata al culmine della sua carriera di scrittrice. A Parigi, o nella sua tenuta di famiglia di Nohant, non si fa altro che parlare dei suoi atteggiamenti scandalosamente anticonformisti e dei suoi molti amanti. George, che sfugge con insistenza la corte di Alfred De Musset con il quale ha avuto una tempestosa relazione amorosa, vuole rompere col rozzo e violento Mallefille. La scrittrice è anche molto amica di Franz Liszt e sarà in casa sua che un giorno inconterà Chopin...",
+      "poster": "/gSTw7jD28q2y3l523oVq4ySjooo.jpg",
+      "year": 1991,
+      "releaseDate": "1991-04-12",
+      "rating": 6.137,
+      "popularity": 2.3392,
+      "genreKeys": [
+        "drama",
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/chopin-amore-mio-1991"
+    },
+    {
+      "tmdbId": 42683,
+      "imdbId": "tt0027367",
+      "type": "movie",
+      "name": "Legione nera",
+      "overview": "Dramma sociale a tinte forti con denuncia nei confronti di organizzazioni xenofobe come il Klu Klux Klan. Frank Taylor, un operaio interpretato da Humphrey Bogart, vede sfumata una promozione a causa di un immigrato polacco, Dombrowsy, che viene preferito a Frank per la sua maggiore capacità lavorativa. Frank allora si unisce all'organizzazione xenofoba \"Black Legion\" che combatte gli immigrati e le minoranze razziali con metodi violenti. Incappucciati in un saio nero, gli adepti del clan costringono Dombrowsy ad abbandonare la fabbrica. Jack ottiene il suo posto. Ma il crescente coinvolgimento di Jack nell'organizzazione xenofoba spinge la moglie ad abbandonarlo. Frank inizia a bere e diventa sempre più violento e dissoluto fino al punto di denunciare all'organizzazione il suo migliore amico, Ed, a cui aveva confessato le sue attività poco pulite. L'organizzazione decide la condanna a morte di Ed.",
+      "poster": "/jmPAMl5OVrVvLWy0CimbAHw7pH2.jpg",
+      "year": 1937,
+      "releaseDate": "1937-01-30",
+      "rating": 6.557,
+      "popularity": 1.1165,
+      "genreKeys": [
+        "crime",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/legione-nera-1937"
+    },
+    {
+      "tmdbId": 13633,
+      "imdbId": "tt0085210",
+      "type": "movie",
+      "name": "Bad Boys",
+      "overview": "Mike O'Brien e Paco Moreno sono due giovanissimi criminali che vivono, in bande rivali, di rapine e spaccio a Chicago. Dopo un tentativo di rapina finita con la morte del fratellino di Paco, Mike viene rinchiuso in un carcere minorile, dove vige un clima di violenza e sopraffazione. Paco, per vendicare la morte del fratellino, violenta e tenta di uccidere CJ, la fidanzata di Mike e, arrestato, finisce nello stesso carcere di Mike.",
+      "poster": "/cP7gtfFfwNSRHgfSIwK0GgqtHD4.jpg",
+      "year": 1983,
+      "releaseDate": "1983-03-25",
+      "rating": 6.988,
+      "popularity": 3.1969,
+      "genreKeys": [
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/bad-boys"
+    },
+    {
+      "tmdbId": 4993,
+      "imdbId": "tt0062626",
+      "type": "movie",
+      "name": "Poker di sangue",
+      "overview": "Alcuni giocatori di poker, scoperto un baro tra di loro, non esitano ad impiccarlo. Qualche tempo dopo arriva in paese il fratello della vittima che comincia la sua vendetta facendo strage dei partecipanti alla fatidica partita. Uno di loro, Van, è innocente, ma è difficile spiegarlo al giustiziere: Van è costretto quindi ad eliminarlo per salvare la propria pelle.",
+      "poster": "/ul1ydEOyXKBnl9A3NYKITYMJ2RK.jpg",
+      "year": 1968,
+      "releaseDate": "1968-07-28",
+      "rating": 6.242,
+      "popularity": 2.1192,
+      "genreKeys": [
+        "western",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/poker-di-sangue-1968"
+    },
+    {
+      "tmdbId": 42110,
+      "imdbId": "tt0085666",
+      "type": "movie",
+      "name": "Lucida follia",
+      "overview": "In Provenza, ospiti di comuni amici, si conoscono due coppie: Olga, donna indipendente e realizzata che vive con un musicista, e Ruth - creatura psicologicamente fragile e visionaria che dipinge solo in bianco e nero - sposata con Franz. Dopo un tentativo di suicidio di Ruth, Olga la conforta, la induce a dipingere a colori, le allestisce una mostra. Ma a quel punto Franz, geloso, le impone di allontanarsi da Olga. Ruth tenta nuovamente il suicidio e le due donne riunite fanno insieme un viaggio in Egitto. Film inquietante e sottilmente angoscioso, al confine tra amicizia femminile e omosessualità, di netto stampo femminista, teso a dimostrare la superiorità spirituale della donna.",
+      "poster": "/d8NbyZJvjrFaCU627JWrcHtvahS.jpg",
+      "year": 1983,
+      "releaseDate": "1983-02-25",
+      "rating": 6.955,
+      "popularity": 0.8749,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/lucida-follia-1983"
+    },
+    {
+      "tmdbId": 42142,
+      "imdbId": "tt0082081",
+      "type": "movie",
+      "name": "Anni di piombo",
+      "overview": "Il difficile rapporto tra due sorelle, Juliane e Marianne, data dalla loro adolescenza. Una è giornalista, l'altra è in un carcere di massima sicurezza perché terrorista. Le rispettive scelte hanno radici lontane e mescolano questioni private (il rapporto con la famiglia e il severo padre, un pastore protestante) e pubbliche (il passato nazista della Germania). Alla notizia del suicidio in carcere della sorella, la cronista non si accontenta della versione ufficiale, ma la prova dell'omicidio politico non interessa più un'opinione pubblica distratta e desiderosa solo di dimenticare.",
+      "poster": "/dilqrWubidL7cHAeWG4Q2BYOjUZ.jpg",
+      "year": 1981,
+      "releaseDate": "1981-09-04",
+      "rating": 7,
+      "popularity": 0.7652,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/anni-di-piombo-1981"
+    },
+    {
+      "tmdbId": 27771,
+      "imdbId": "tt0171768",
+      "type": "movie",
+      "name": "Stazione Erebus",
+      "overview": "In una baracca radiofonica del circolo polare artico, un antico male si nasconde, pronto a colpire uno psicologo, un militare e le loro forze collettive.",
+      "poster": "/rQNVWiT6yoEZ2SNa29pXGdh3mK2.jpg",
+      "year": 1998,
+      "releaseDate": "1998-11-01",
+      "rating": 4.3,
+      "popularity": 1.3975,
+      "genreKeys": [
+        "horror"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/stazione-erebus"
+    },
+    {
+      "tmdbId": 204686,
+      "imdbId": "tt0051066",
+      "type": "movie",
+      "name": "10.000 camere da letto",
+      "overview": "",
+      "poster": "/qR5XC2z1wEpXcMYgY4g6SKPTYRG.jpg",
+      "year": 1957,
+      "releaseDate": "1957-04-03",
+      "rating": 5.6,
+      "popularity": 0.9384,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/10-000-camere-da-letto-1957"
+    },
+    {
+      "tmdbId": 71623,
+      "imdbId": "tt0100440",
+      "type": "movie",
+      "name": "La puttana del re",
+      "overview": "Parigi, fine del XVII secolo. Jeanne è la figlia più giovane del duca di Luynes. Senza dote e senza protezioni sembra destinata al convento, ma la luce entra improvvisamente nella sua vita quando il giovane conte di Verrua chiede la sua mano. Gli sposi iniziano la loro vita a Torino, dove il conte è ciambellano di Re Vittorio Amedeo II di Savoia. Appena il Re vede Jeanne se ne innamora perdutamente. Nasce un rapporto turbinoso e profondo che influirà non solo sulla sorte dei protagonisti, ma anche sulla storia del regno.",
+      "poster": "/N1Kv5S973gREo5ibKVAhmI8Zop.jpg",
+      "year": 1990,
+      "releaseDate": "1990-11-14",
+      "rating": 4.8,
+      "popularity": 1.0925,
+      "genreKeys": [
+        "romance",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-puttana-del-re"
+    },
+    {
+      "tmdbId": 31611,
+      "imdbId": "tt0114928",
+      "type": "movie",
+      "name": "Il rovescio della medaglia",
+      "overview": "Il quarantenne Louis Pinnock, bianco, sposato con due figli, è operaio in una fabbrica di dolci e fa di tutto per ingraziarsi il caporeparto, il nero Lionel, per diventare caposquadra. Consegnando per lui un pacco alla villa del proprietario della fabbrica, il nero sessantenne Thaddeus Thomas, scorge Megan, la moglie di questi, discinta. Thaddeus chiede a Lionel di mandare un altro fattorino: ciò basta a costui per licenziare in tronco Louis, che invano chiede udienza a Thaddeus per chiarire l'equivoco. Dopo inutili file negli uffici di collocamento, fermato per errore e malmenato da poliziotti neri, sfrattato dal padrone di casa, Pinnock porta la famiglia dalla suocera e rapisce Thaddeus, cui chiede una modesta somma di risarcimento. Ma la banca è chiusa ed il cassiere irremovibile. Inizia così l'odissea dei due uomini che non riescono a spiegarsi in una società rovesciata dove i ghetti sono pieni di poveri bianchi ed i neri la classe dominante.",
+      "poster": "/5836YnNOXF5UCV82yu9kGImpH4J.jpg",
+      "year": 1995,
+      "releaseDate": "1995-12-01",
+      "rating": 5.089,
+      "popularity": 1.7835,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-rovescio-della-medaglia-1995"
+    },
+    {
+      "tmdbId": 27770,
+      "imdbId": "tt0117692",
+      "type": "movie",
+      "name": "A volte ritornano... ancora",
+      "overview": "Jon Porter e sua figlia decidono di tornare nella loro città natia, ma al loro arrivo, la casa è infestata da presenze demoniache che li terrorizzano.",
+      "poster": "/2HYkFcf0yxCJiGMckVsfVtDt7n3.jpg",
+      "year": 1996,
+      "releaseDate": "1996-09-03",
+      "rating": 4.7,
+      "popularity": 2.0496,
+      "genreKeys": [
+        "horror"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/a-volte-ritornano-ancora-1996"
+    },
+    {
+      "tmdbId": 78598,
+      "imdbId": "tt0027445",
+      "type": "movie",
+      "name": "Ali sulla Cina",
+      "overview": "",
+      "poster": "/ror6YJqekDOkByfCGPuNRlsEOEY.jpg",
+      "year": 1936,
+      "releaseDate": "1936-08-11",
+      "rating": 5.8,
+      "popularity": 1.6531,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ali-sulla-cina-1936"
+    },
+    {
+      "tmdbId": 121848,
+      "imdbId": "tt0027805",
+      "type": "movie",
+      "name": "L'isola della furia",
+      "overview": "",
+      "poster": "/lzUhoEjUya4imvpy6kiio81oRbJ.jpg",
+      "year": 1936,
+      "releaseDate": "1936-10-10",
+      "rating": 5.4,
+      "popularity": 0.8327,
+      "genreKeys": [
+        "adventure",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-isola-della-furia-1936"
     }
   ],
   "series": [
@@ -297723,6 +298658,42 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/shin-hakkenden"
+    },
+    {
+      "tmdbId": 252105,
+      "imdbId": "tt32149571",
+      "type": "series",
+      "name": "Golden Axe",
+      "overview": "Il classico gioco arcade Sega prende vita in una nuova serie animata originale. Ax Battler, Gilius Thunderhead e Tyris Flare tornano per un'avventura epica tra magia, mostri e battaglie leggendarie.",
+      "poster": "/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg",
+      "year": 2026,
+      "releaseDate": "2026-09-16",
+      "rating": 7.793,
+      "popularity": 4.3842,
+      "genreKeys": [
+        "animation",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/golden-axe-2026"
+    },
+    {
+      "tmdbId": 276117,
+      "imdbId": "tt34437972",
+      "type": "series",
+      "name": "L'artista",
+      "overview": "Al crepuscolo dell'Età Dorata, un eccentrico magnate in declino e la sua brillante moglie ospitano un gruppo di alcune delle più grandi celebrità dell'epoca, tra cui Thomas Edison, Edgar Degas ed Evelyn Nesbit. La convivenza degenera in tragedia.",
+      "poster": "/3brpSprpAAvGxxjfLiX1YZZNWqM.jpg",
+      "year": 2025,
+      "releaseDate": "2025-11-27",
+      "rating": 6.2,
+      "popularity": 4.1848,
+      "genreKeys": [
+        "crime",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-artista-2025"
     }
   ]
 }
