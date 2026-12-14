@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:18:48.378Z",
+  "updatedAt": "2026-12-14T19:13:10.628Z",
   "source": "Vix Vocal + TMDB",
   "movies": [
     {
@@ -246397,6 +246397,1420 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/l-isola-della-furia-1936"
+    },
+    {
+      "tmdbId": 1662432,
+      "imdbId": "tt41368989",
+      "type": "movie",
+      "name": "Finding Harry - L'arte dietro la magia",
+      "overview": "Attraverso interviste ai membri dei team di casting, scenografia, costumi ed effetti speciali, segui il percorso dietro le quinte che ha portato i libri di Harry Potter sul piccolo schermo. Scopri come è stato scelto il nuovo Trio d'Oro e celebra la cura dei dettagli di artisti, artigiani e tecnici che si sono uniti per dare vita al mondo magico.",
+      "poster": "/ulq8sNdatLV6AdwMR8cydF21k92.jpg",
+      "year": 2026,
+      "releaseDate": "2026-04-05",
+      "rating": 7.576,
+      "popularity": 3.5736,
+      "genreKeys": [
+        "documentary"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/finding-harry-l-arte-dietro-la-magia-2026"
+    },
+    {
+      "tmdbId": 579400,
+      "imdbId": "tt9694312",
+      "type": "movie",
+      "name": "Stardust - David prima di Bowie",
+      "overview": "David Bowie, nel 1971 a 21 anni, è andato in America per la prima volta per promuovere il suo terzo album, The Man Who Sold the World. Lì si imbarcò in un tour pubblicitario da costa a costa. Durante questo tour Bowie ebbe l'idea del suo iconico personaggio 'Ziggy Stardust' ispirato ad artisti come Iggy Pop e Lou Reed.",
+      "poster": "/4auKoOWYVbLwmVBv0fdZUwTyiwk.jpg",
+      "year": 2020,
+      "releaseDate": "2020-11-25",
+      "rating": 3.88,
+      "popularity": 1.5837,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/stardust-david-prima-di-bowie-2020"
+    },
+    {
+      "tmdbId": 41801,
+      "imdbId": "tt0116293",
+      "type": "movie",
+      "name": "Perversioni femminili",
+      "overview": "Eve Stephens è una donna in carriera, che aspira a ricoprire il prestigioso ruolo di giudice. La sua libidine deve fare i conti con la passione per il cioccolato, per un uomo volgare e per uno psicanalista abbordato in ascensore. Ma la cosa che la fa soffrire di più sono sogni inquietanti (vedersi la faccia coperta di fango, trovarsi in bilico su una corda) che la perseguitano.",
+      "poster": "/jnCQCkMTepNSm2kw1KQEUKEoPqU.jpg",
+      "year": 1996,
+      "releaseDate": "1996-11-21",
+      "rating": 5.151,
+      "popularity": 2.8698,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/perversioni-femminili"
+    },
+    {
+      "tmdbId": 1003494,
+      "imdbId": "tt35494574",
+      "type": "movie",
+      "name": "Il caso Marie-Claire",
+      "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+      "poster": "/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
+      "year": 2026,
+      "releaseDate": "2026-11-04",
+      "rating": 7.5,
+      "popularity": 2.332,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-caso-marie-claire-2026"
+    },
+    {
+      "tmdbId": 877004,
+      "imdbId": "tt15412176",
+      "type": "movie",
+      "name": "Prossima fermata: Natale",
+      "overview": "Angie è determinata a trascorrere il Natale da sola, ma il suo solito tragitto da pendolare si trasforma in un treno di Natale che la lascia nella sua città natale nel 2011.",
+      "poster": "/pU5qroDv5riIdQNfRPDFPi0hwGX.jpg",
+      "year": 2021,
+      "releaseDate": "2021-11-06",
+      "rating": 6.4,
+      "popularity": 2.3307,
+      "genreKeys": [
+        "fantasy",
+        "drama",
+        "romance",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/prossima-fermata-natale-2021"
+    },
+    {
+      "tmdbId": 550017,
+      "imdbId": "tt8732914",
+      "type": "movie",
+      "name": "Tutti insieme per Natale",
+      "overview": "Maggie Baker, una produttrice televisiva di Los Angeles, sta lavorando al nuovo speciale natalizio per Julia Wise Lifestyle. Per migliorare gli ascolti, servono idee nuove come l'ipotesi di andare in onda in diretta ma Maggie non sa che Julia ha chiesto all'ex produttore, l'affascinante figlio Danny, di inserire nel programma alcuni estratti già pre-registrati. Ancora più sorprendentemente, Maggie finirà con l'innamorarsi di Danny...",
+      "poster": "/a75Tlb36eaOswLp9W9raPQvAAqj.jpg",
+      "year": 2018,
+      "releaseDate": "2018-11-04",
+      "rating": 6.3,
+      "popularity": 1.5268,
+      "genreKeys": [
+        "family",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/tutti-insieme-per-natale-2018"
+    },
+    {
+      "tmdbId": 38720,
+      "imdbId": "tt0061170",
+      "type": "movie",
+      "name": "Cammina, non correre",
+      "overview": "Sir William Rutland, un ricco industriale inglese, giunto a Tokio per affari cerca inutilmente una stanza libera e finisce ospite indesiderato di una ragazza inglese, Christine Easton. Il giorno dopo sir William incontra un giovane atleta americano, Steve Davis, al quale, senza interpellare la padrona, subaffitta metà della sua parte di domicilio. Nei giorni successivi, sotto gli occhi compiaciuti di sir William, ed anche in conseguenza di qualche sua manovra, Steve e Christine si innamorano, benchè la ragazza sia già fidanzata con Julius Haversack, uno strampalato idealista addetto all'ambasciata inglese. Rutland continua imperterrito nelle sue manovre e riesce a far apparire come indispensabile un matrimonio \"formale\" tra Steve e Christine onde evitare i pettegolezzi della stampa. Steve e la ragazza accettano, ma il matrimonio, pero', sempre per le furbe manovre di sir William, sarà tutt'altro che formale.",
+      "poster": "/i8S344BZxfJbZ0rqDEEZ2mSUQPr.jpg",
+      "year": 1966,
+      "releaseDate": "1966-06-29",
+      "rating": 6.472,
+      "popularity": 1.5542,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/cammina-non-correre-1966"
+    },
+    {
+      "tmdbId": 12708,
+      "imdbId": "tt0056575",
+      "type": "movie",
+      "name": "Il visone sulla pelle",
+      "overview": "Signora non più giovane ma ancora illibata è corteggiata da ricco industriale. Il magnate capisce che non otterrà nulla se non si deciderà prima al passo supremo: il matrimonio. Più rilassante che brillante, con una D.D. che cinguetta e salta senza sosta. Da notare Astin nella parte di un suo viscido corteggiatore. Nel 1962 passava per una sex comedy.",
+      "poster": "/7vL6RDSONwMq4cg3uxrXVoBThvc.jpg",
+      "year": 1962,
+      "releaseDate": "1962-06-14",
+      "rating": 6.469,
+      "popularity": 1.6232,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-visone-sulla-pelle-1962"
+    },
+    {
+      "tmdbId": 25767,
+      "imdbId": "tt0053877",
+      "type": "movie",
+      "name": "L'erba del vicino è sempre più verde",
+      "overview": "Nobile inglese decaduto ama la moglie ma la trascura. Quando ricco americano la corteggia corre ai ripari: dura la riconquista. Dialoghi spiritosi per una commedia troppo parlata, ma elegantemente giocata con la tecnica dei quattro cantoni. Tratta da una pièce teatrale di Hugh e Margaret Williams, fu apprezzata soprattutto nei Paesi non anglosassoni. Ammirevole J. Simmons. Canzoni di Noël Coward.",
+      "poster": "/yUWOtwTZHRdclCxen99a4hebUtd.jpg",
+      "year": 1960,
+      "releaseDate": "1960-12-23",
+      "rating": 6.4,
+      "popularity": 1.639,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-erba-del-vicino-e-sempre-piu-verde-1960"
+    },
+    {
+      "tmdbId": 6610,
+      "imdbId": "tt0053453",
+      "type": "movie",
+      "name": "Il meraviglioso paese",
+      "overview": "Un pistolero yankee torna nel Texas per una missione al servizio di un caudillo messicano. Riabilitato per l'omicidio dell'assassino di suo padre, decide di cambiare vita e rinuncia alle pistole.",
+      "poster": "/wFYI5f329LAeK8g755HU8VGFiN6.jpg",
+      "year": 1959,
+      "releaseDate": "1959-10-21",
+      "rating": 6.054,
+      "popularity": 1.399,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-meraviglioso-paese-1959"
+    },
+    {
+      "tmdbId": 19368,
+      "imdbId": "tt0052293",
+      "type": "movie",
+      "name": "Il contrabbandiere",
+      "overview": "Dopo anni di beffe alla polizia, un contrabbandiere si mette contro un potente boss di Chicago. La situazione diventa difficile quando il delinquente si trova braccato dai poliziotti e dagli uomini del gangster.",
+      "poster": "/zLvETidTYiTWR6XtWE4A6myQ3lD.jpg",
+      "year": 1958,
+      "releaseDate": "1958-05-10",
+      "rating": 6.039,
+      "popularity": 1.8222,
+      "genreKeys": [
+        "crime",
+        "action",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-contrabbandiere-1958"
+    },
+    {
+      "tmdbId": 22874,
+      "imdbId": "tt0051773",
+      "type": "movie",
+      "name": "Indiscreto",
+      "overview": "Anna Kalman, una celebre attrice teatrale, delusa da tutti gli spasimanti, incontra Philip Adams, un affascinante diplomatico della NATO. Tra i due si sviluppa una intensa relazione sentimentale, nonostante Adams riveli alla Kalman di essere già sposato ed impossibilitato ad ottenere il divorzio. Tutto sembra andare per il meglio se non fosse che Anna viene informata dalla sorella che Philip in realtà non ha moglie e che - malgrado sia sinceramente innamorato di lei - ha finto di essere sposato perché contrario al matrimonio: non potendo dichiararlo apertamente egli adotta questo sotterfugio. Anna, offesa dall'inganno, organizza un finto incontro con uno spasimante allo scopo di essere scoperta da Philip e chiudere la relazione con una vendetta. Ma le cose non vanno come ha immaginato.",
+      "poster": "/nnPjYwhsgApwhGsmloZjNpkQnKj.jpg",
+      "year": 1958,
+      "releaseDate": "1958-07-16",
+      "rating": 6.6,
+      "popularity": 1.6005,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/indiscreto-1958"
+    },
+    {
+      "tmdbId": 1377,
+      "imdbId": "tt0051745",
+      "type": "movie",
+      "name": "Un marito per Cinzia",
+      "overview": "Dopo la morte della moglie, dalla quale da qualche anno viveva separato, Tom Winters, va a riprendersi i suoi tre bambini. Ma i piccoli, che vivevano con i nonni, lo considerano quasi un estraneo, e si trovano a disagio nella grande città. Una sera il più grande scappa ed incontra Cinzia, una ragazza italiana, figlia di un celebre direttore d'orchestra in tournè negli Stati Uniti, a sua volta scappata dal padre. Il bambino s'affeziona a lei, ed insieme ai fratellini convince Tom a prenderla come loro governante. Cinzia si trasferisce quindi sul barcone sul fiume dove vive adesso la famigliola: non è pratica di faccende domestiche, ma riesce a conquistarsi l'affetto di tutti. A poco, a poco Tom e Cinzia si innamorano suscitando la ribellione da parte dei bambini, che non vogliono che Cinzia prenda il posto della mamma...",
+      "poster": "/idNOuMoW8fo9pOKpVQXqooLA8Dk.jpg",
+      "year": 1958,
+      "releaseDate": "1958-11-19",
+      "rating": 6.424,
+      "popularity": 2.6002,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-marito-per-cinzia-1958"
+    },
+    {
+      "tmdbId": 52367,
+      "imdbId": "tt0050599",
+      "type": "movie",
+      "name": "Baciala per me",
+      "overview": "Durante la 2ª guerra mondiale tre aviatori in licenza a San Francisco si danno alla pazza gioia. Commedia scorrevole che, pur con un conformismo di fondo pronto a correggere le punte satiriche con risvolti patriottici, affronta temi e stati d'animo con spregiudicatezza briosa. Dal romanzo di Frederick Wakeman che servì da base per il musical Hit the Deck.",
+      "poster": "/gqtAXlzRhiQMHlmRbYvEQmcE6gv.jpg",
+      "year": 1957,
+      "releaseDate": "1957-12-10",
+      "rating": 5.7,
+      "popularity": 1.4705,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/baciala-per-me-1957"
+    },
+    {
+      "tmdbId": 44022,
+      "imdbId": "tt0048983",
+      "type": "movie",
+      "name": "Bandito",
+      "overview": "In viaggio in Messico, nel 1916, avventuriero americano aiuta capo ribelle a difendersi da un suo compatriota che sta per fornire un carico di armi alle truppe regolari.",
+      "poster": "/rHwBVEK7HxurPkBuVJaeAE5ixqO.jpg",
+      "year": 1956,
+      "releaseDate": "1956-09-01",
+      "rating": 5.587,
+      "popularity": 1.1796,
+      "genreKeys": [
+        "action",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/bandito-1956"
+    },
+    {
+      "tmdbId": 76117,
+      "imdbId": "tt0048432",
+      "type": "movie",
+      "name": "Nessuno resta solo",
+      "overview": "La carriera medica è l'unica ragione di vita dello studente Lucas, che ad essa ha subordinato tutto, anche il matrimonio con Cristina. Affermatosi come medico, tradisce però Cristina, che lo lascia. Un giorno compie un irreparabile errore nel corso di un'operazione. Quando il mondo sembra crollargli addosso, si ritrova accanto la fedele Cristina.",
+      "poster": "/25KjSbr97lBI3pMdDZI3y5OJ9HK.jpg",
+      "year": 1955,
+      "releaseDate": "1955-07-01",
+      "rating": 6.173,
+      "popularity": 1.3558,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/nessuno-resta-solo-1955"
+    },
+    {
+      "tmdbId": 151207,
+      "imdbId": "tt0047476",
+      "type": "movie",
+      "name": "Bella ma pericolosa",
+      "overview": "Cynthia Lane ha un debito morale nei confronti dei cittadini di Progress, una piccola città dell’Arkansas: quando era piccola, infatti, la loro solidarietà permise ai suoi genitori di sottoporla a un’operazione che le salvò la vita. Oggi, divenuta una ricca ereditiera, ha deciso di sdebitarsi inviando a ciascun abitante della cittadina una busta contenente mille dollari. Ma tanta improvvisa ricchezza genera più inconvenienti che benefici...",
+      "poster": "/rYrrS329xaTqLzvnWs9vsFZEGZj.jpg",
+      "year": 1954,
+      "releaseDate": "1954-02-15",
+      "rating": 5.7,
+      "popularity": 0.8256,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/bella-ma-pericolosa-1954"
+    },
+    {
+      "tmdbId": 20621,
+      "imdbId": "tt0046288",
+      "type": "movie",
+      "name": "Duello sulla Sierra Madre",
+      "overview": "Testimone di primaria importanza ad un processo contro un gangster, Claire si rifugia in una cittadina messicana raggiungibile solo per mezzo di una teleferica. Uno degli uomini assoldati dal gangster incriminato tenta in tutti i modi di impedire alla ragazza di partecipare al processo, ma Claire arriva sana e salva in tribunale",
+      "poster": "/p7l2B8t481x7nvO4oyXKhutCvuF.jpg",
+      "year": 1953,
+      "releaseDate": "1953-07-18",
+      "rating": 5.966,
+      "popularity": 1.3691,
+      "genreKeys": [
+        "thriller",
+        "drama",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/duello-sulla-sierra-madre-1953"
+    },
+    {
+      "tmdbId": 132269,
+      "imdbId": "tt0046547",
+      "type": "movie",
+      "name": "Tempeste sul Congo",
+      "overview": "Elena è vedova di un medico specializzato in malattie equatoriali. Quasi per continuarne l'opera, si reca in Congo come infermiera. Nel viaggio viene scortata da una guida, Loney Douglas, che si innamora di lei.",
+      "poster": "/bGz48kVSQ4OLKVGe7dglfVSnUI1.jpg",
+      "year": 1953,
+      "releaseDate": "1953-07-01",
+      "rating": 6.5,
+      "popularity": 0.9739,
+      "genreKeys": [
+        "adventure",
+        "horror"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/tempeste-sul-congo"
+    },
+    {
+      "tmdbId": 52365,
+      "imdbId": "tt0045706",
+      "type": "movie",
+      "name": "La sposa sognata",
+      "overview": "Clemson Reade, un magnate che pensa al matrimonio, ed Effie, un diplomatico degli Stati Uniti, sono una coppia moderna. Purtroppo sembra che Effie.sia troppo dedita al  lavoro e non abbastanza al piacere.",
+      "poster": "/98QQyrb7tZxvizDkeMPEMzpbBSm.jpg",
+      "year": 1953,
+      "releaseDate": "1953-06-19",
+      "rating": 5.383,
+      "popularity": 1.0018,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-sposa-sognata-1953"
+    },
+    {
+      "tmdbId": 26282,
+      "imdbId": "tt0044863",
+      "type": "movie",
+      "name": "L'avventuriero di Macao",
+      "overview": "Il gangster Halleran si è rifugiato a Macao e si è messo a capo di una banda di malviventi che, con l'appoggio di Sebastian, poliziotto portoghese, controlla le case da gioco. La polizia americana nel tentativo di farlo cadere in trappola manda sul posto un agente che, però, viene ucciso. Sullo stesso piroscafo dove ha preso posto Trumble, il nuovo agente di polizia, l'avventuriero Nick incontra la sedicente cantante Julia. Sebastian che lo scambia per il nuovo agente mandato dalla centrale avverte Halleran...",
+      "poster": "/oJabQp97apQwvuCyFsWMW0PrTbv.jpg",
+      "year": 1952,
+      "releaseDate": "1952-04-11",
+      "rating": 6.304,
+      "popularity": 1.6195,
+      "genreKeys": [
+        "adventure",
+        "drama",
+        "romance",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-avventuriero-di-macao-1952"
+    },
+    {
+      "tmdbId": 205463,
+      "imdbId": "tt0044997",
+      "type": "movie",
+      "name": "Operazione 'Z'",
+      "overview": "Durante la guerra di Corea, una funzionaria idealista delle Nazioni Unite si innamora di un ufficiale americano incaricato di evacuare i civili. Con l'aggravarsi del conflitto, il militare e il suo piccolo reparto devono difendere una posizione in attesa dell'arrivo delle forze alleate, mentre la donna scopre la dura realtà della guerra.",
+      "poster": "/rQSsALLFJKZR1BXiy9QFuovUIXr.jpg",
+      "year": 1952,
+      "releaseDate": "1952-09-19",
+      "rating": 5.8,
+      "popularity": 1.3528,
+      "genreKeys": [
+        "war",
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/operazione-z-1952"
+    },
+    {
+      "tmdbId": 18698,
+      "imdbId": "tt0044762",
+      "type": "movie",
+      "name": "Il giardino incantato",
+      "overview": "Gianni e Pinotto sono impegnati ad accudire il fratellino di un'attrice. Nel leggergli la fiaba dal titolo La leggenda del fagiolo magico, Pinotto si addormenta e nel sogno i due simpatici fannulloni si trovano a vivere le vicende narrate nella favola. L'idillio s'interrompe bruscamente col ritorno al mondo reale e il povero Pinotto è costretto, a suon di schiaffoni, a pagare per l'errore di aver aperto la porta della fantasia...",
+      "poster": "/xHmwvTpJqGD77REhcVeMiyeIRth.jpg",
+      "year": 1952,
+      "releaseDate": "1952-04-07",
+      "rating": 5.672,
+      "popularity": 1.5734,
+      "genreKeys": [
+        "comedy",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-giardino-incantato-1952"
+    },
+    {
+      "tmdbId": 48627,
+      "imdbId": "tt0045102",
+      "type": "movie",
+      "name": "C'è posto per tutti",
+      "overview": "Anna e Poppy Rose (Batsy Drake e Cary Grant) hanno tre figlioletti. Se Poppy si preoccupa per un bilancio familiare non certo faraonico, la generosissima Anna accetta di farsi carico anche di un'altra ragazzina e, più tardi, addirittura di un piccolo storpio. Ne nascono parecchie difficoltà, ma, col tempo, anche le gioie di una convivenza serena e felice. Più che la struttura della vicenda, abbastanza scontata nella sua marcia verso un esito di generale soddisfazione, vale la presenza di protagonisti di grosso mestiere che cavano il meglio da ogni situazione. Il film ha comunque dato origine, in Usa, a un fortunato \"serial\" televisivo.",
+      "poster": "/zOeBkG5xpyR0XKSNrvTEeM9smxI.jpg",
+      "year": 1952,
+      "releaseDate": "1952-01-10",
+      "rating": 6.6,
+      "popularity": 1.2405,
+      "genreKeys": [
+        "comedy",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/c-e-posto-per-tutti-1952"
+    },
+    {
+      "tmdbId": 25876,
+      "imdbId": "tt0043955",
+      "type": "movie",
+      "name": "La gang",
+      "overview": "Il bandito Nick Taylor si dimostra crudele e aggressivo come tutti i membri della sua gang. Il capitano Martin riesce a fare arrestare i suoi complici, ma questi vengono regolarmente prosciolti da giudici corrotti. Quando finalmente riesce a coglierli con le mani sul fatto, un poliziotto pagato dai complici del bandito viene incaricato di sopprimere Taylor prima che possa fare ammissioni.",
+      "poster": "/p8cHKnZpxTFke2b5K4d1NukmO8X.jpg",
+      "year": 1951,
+      "releaseDate": "1951-10-25",
+      "rating": 6.3,
+      "popularity": 1.4163,
+      "genreKeys": [
+        "crime",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-gang-1951"
+    },
+    {
+      "tmdbId": 34474,
+      "imdbId": "tt0022698",
+      "type": "movie",
+      "name": "Venere bionda",
+      "overview": "Uno scienziato americano nel corso di un viaggio di lavoro in Germania conosce e si innamora di una bellissima donna. Dopo un breve periodo di fidanzamento lo scienziato la sposa e la porta negli Stati Uniti. Ma un brutto giorno l'uomo viene contaminato dalle radiazioni e così la moglie, per pagargli le costosissime cure, è costretta a tornare a lavorare in un night club. Una sera conosce un playboy da cui si sente terribilmente attratta.",
+      "poster": "/9NmLmU32lJ2aFTuzlhrpd5Kodml.jpg",
+      "year": 1932,
+      "releaseDate": "1932-09-23",
+      "rating": 6.779,
+      "popularity": 1.9886,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/venere-bionda-1932"
+    },
+    {
+      "tmdbId": 106016,
+      "imdbId": "tt0043828",
+      "type": "movie",
+      "name": "Voglio essere tua",
+      "overview": "Barbara Beaurevels è la bella discendente di una famiglia nobile decaduta e ama da tempo il medico Lukas. Costui, durante un viaggio in Sudamerica, sposa Cora. Barbara nel frattempo ha ricevuto una ricca eredità da una lontana parente e usa i soldi per ingaggiare un uomo che seduca Cora, la quale non ama il marito. L'uomo, durante una lite, uccide Cora e Lukas viene accusato dell'omicidio: sarà Barbara a salvarlo dall'accusa, riuscendo così a dimostrargli il suo amore.",
+      "poster": "/uvx6OWpQ6d6MO2IowGFVQD7BSlK.jpg",
+      "year": 1951,
+      "releaseDate": "1951-04-25",
+      "rating": 5.524,
+      "popularity": 0.7513,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/voglio-essere-tua-1951"
+    },
+    {
+      "tmdbId": 20153,
+      "imdbId": "tt0043131",
+      "type": "movie",
+      "name": "Una rosa bianca per Giulia",
+      "overview": "Una notte, in ospedale, il giovane dottor Jeff Cameron incontra Margo, ricoverata dopo un tentativo di suicidio, e se ne innamora troncando per lei la relazione con l'infermiera Giulia.",
+      "poster": "/oWQLTGTja0XMkkH9fnlNedLNmlh.jpg",
+      "year": 1950,
+      "releaseDate": "1950-11-16",
+      "rating": 6.4,
+      "popularity": 1.0674,
+      "genreKeys": [
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/una-rosa-bianca-per-giulia-1950"
+    },
+    {
+      "tmdbId": 55472,
+      "imdbId": "tt0042338",
+      "type": "movie",
+      "name": "Colt .45",
+      "overview": "Due delle nuove Colt. 45 del pistolero Steve Farrell vengono rubate dallo spietato assassino Jason Brett. Farrell giura di recuperarle quando Brett e i suoi uomini si lasciano dietro una lunga scia di rapine e omicidi.",
+      "poster": "/578vsxAy4aZQ8i2WeYWIKffvZOd.jpg",
+      "year": 1950,
+      "releaseDate": "1950-05-27",
+      "rating": 6.519,
+      "popularity": 1.337,
+      "genreKeys": [
+        "action",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/colt-45-1950"
+    },
+    {
+      "tmdbId": 111732,
+      "imdbId": "tt0042610",
+      "type": "movie",
+      "name": "La fortuna si diverte",
+      "overview": "Un impiegato di grande magazzino vince 24 mila dollari messi in palio da un quiz radiofonico. Purtroppo il premio non viene assegnato in denaro, ma consiste in un'enorme quantità di oggetti il cui valore corrisponde all'ammontare della vincita. Il fisco però non vuole sentire ragioni e il poveretto si vede costretto a pagare le tasse sul montepremi con denaro liquido. Ma procurarsi settemila dollari in pochi giorni non è facile. E l'uomo finisce addirittura in carcere.",
+      "poster": "/kfxp1sXbXnDUrCxCHiarrPj09WP.jpg",
+      "year": 1950,
+      "releaseDate": "1950-11-01",
+      "rating": 7,
+      "popularity": 0.9217,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-fortuna-si-diverte-1950"
+    },
+    {
+      "tmdbId": 43440,
+      "imdbId": "tt0041928",
+      "type": "movie",
+      "name": "Il ritorno del campione",
+      "overview": "Il lanciatore di baseball Monty Stratton perde una gamba in un incidente di caccia. Sostenuto dalla famiglia, affronta la riabilitazione e lotta con determinazione per tornare a giocare nonostante la menomazione.",
+      "poster": "/bdVqYFUQQnkFGv1VhSeRRIqmKf2.jpg",
+      "year": 1949,
+      "releaseDate": "1949-05-12",
+      "rating": 6.645,
+      "popularity": 1.1159,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-ritorno-del-campione-1949"
+    },
+    {
+      "tmdbId": 43962,
+      "imdbId": "tt0041622",
+      "type": "movie",
+      "name": "Malesia",
+      "overview": "",
+      "poster": "/ux3vUiB4lXhDhQq5AuPnMyjDkLM.jpg",
+      "year": 1949,
+      "releaseDate": "1949-12-27",
+      "rating": 6.9,
+      "popularity": 1.6615,
+      "genreKeys": [
+        "war",
+        "adventure",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/malesia-1949"
+    },
+    {
+      "tmdbId": 29966,
+      "imdbId": "tt0040175",
+      "type": "movie",
+      "name": "Sangue sulla Luna",
+      "overview": "Dopo aver ricevuto un'offerta di lavoro attraverso una suadente lettera Tate Riling (Preston), Garry cavalca in una riserva indiana e si ritrova nel bel mezzo di una faida tra allevatori e coloni. Ciò di cui Garry non si rende conto è che Riling, l'uomo che ora lavora per, è malvagio.",
+      "poster": "/beGLzL4H2ZTLmByUhIFkxmwgZsf.jpg",
+      "year": 1948,
+      "releaseDate": "1948-11-11",
+      "rating": 6.27,
+      "popularity": 1.7876,
+      "genreKeys": [
+        "western",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/sangue-sulla-luna-1948"
+    },
+    {
+      "tmdbId": 43441,
+      "imdbId": "tt0040331",
+      "type": "movie",
+      "name": "Ogni ragazza vuol marito",
+      "overview": "Anabel Sims è determinata a trovare il marito perfetto. Pensa di aver trovato il suo uomo in Madison Brown, un bel pediatra. Poi prepara un elaborato schema per intrappolarlo nel matrimonio",
+      "poster": "/fX3VptXhygTvd4BXLWMEUuICeyu.jpg",
+      "year": 1948,
+      "releaseDate": "1948-12-25",
+      "rating": 5.9,
+      "popularity": 1.4969,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ogni-ragazza-vuol-marito-1948"
+    },
+    {
+      "tmdbId": 90980,
+      "imdbId": "tt0040664",
+      "type": "movie",
+      "name": "La strada della felicità",
+      "overview": "La moglie suggerisce a Oliver, redattore spiantato, un giro di interviste sul tema \"Quale decisiva influenza ha avuto un bambino sulla vostra vita?\". Lui strappa l'incarico a un giornale e raccoglie diverse storie, ma la più bella la sentirà quando torna a casa.",
+      "poster": "/y0oHQJ4Io8wMg5WVBhpnm7DOoA4.jpg",
+      "year": 1948,
+      "releaseDate": "1948-02-03",
+      "rating": 5.7,
+      "popularity": 1.4537,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-strada-della-felicita-1948"
+    },
+    {
+      "tmdbId": 33122,
+      "imdbId": "tt0040982",
+      "type": "movie",
+      "name": "Devi essere felice",
+      "overview": "Durante la prima notte di nozze una ricca ereditiera fugge col pilota della stanza accanto e trova l'amore.",
+      "poster": "/hJuBNXXHyoJT5rXsFH7D2mGirOc.jpg",
+      "year": 1948,
+      "releaseDate": "1948-10-28",
+      "rating": 6.8,
+      "popularity": 1.1717,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/devi-essere-felice-1948"
+    },
+    {
+      "tmdbId": 90966,
+      "imdbId": "tt0039595",
+      "type": "movie",
+      "name": "La città magica",
+      "overview": "Rip Smith è un brillante studioso di statistica con una sua teoria: deve esistere una cittadina, quella che lui chiama la \"città magica\", che rispecchi in modo fedele l'opinione degli abitanti di tutti gli Stati Uniti. Un giorno crede di averla trovata e i primi sondaggi gli danno ragione.",
+      "poster": "/wcHnKTaYM4MD04pUt3AjC41atqQ.jpg",
+      "year": 1947,
+      "releaseDate": "1947-10-07",
+      "rating": 6.75,
+      "popularity": 1.6083,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-citta-magica-1947"
+    },
+    {
+      "tmdbId": 38042,
+      "imdbId": "tt0038700",
+      "type": "movie",
+      "name": "Il segreto del medaglione",
+      "overview": "Una bambina viene ingiustamente accusata del furto di un medaglione e la sua psiche ne è segnata irrimediabilmente. La sua vita sarà tristemente scandita dalle manie nevrotiche, poi un caso riporta a galla all'improvviso tutto il rimosso.",
+      "poster": "/cXLu24UbSyD3YMNXGRG5DGRXiXM.jpg",
+      "year": 1946,
+      "releaseDate": "1946-12-20",
+      "rating": 6.344,
+      "popularity": 1.3783,
+      "genreKeys": [
+        "drama",
+        "crime",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-segreto-del-medaglione-1946"
+    },
+    {
+      "tmdbId": 43485,
+      "imdbId": "tt0038776",
+      "type": "movie",
+      "name": "Notte e dì",
+      "overview": "Quando il suo primo spettacolo teatrale fallisce, il cantautore Cole Porter parte per combattere nella prima guerra mondiale finché, ferito, finisce in ospedale. Impressiona l'infermiera Linda Lee con la sua creatività, ma la loro storia d'amore sbocciante deve aspettare perché Cole torna a casa. Tornato a New York, mette in scena una serie di spettacoli popolari e quando il suo lavoro lo riporta in Europa, alla fine sposa Linda. Ma il successo non lo risparmia dalle complicazioni coniugali o dalle cattive notizie su un caro parente.",
+      "poster": "/pnVMFf1ESWQYi222AwDf0O0pojz.jpg",
+      "year": 1946,
+      "releaseDate": "1946-07-02",
+      "rating": 6,
+      "popularity": 1.7137,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/notte-e-di-1946"
+    },
+    {
+      "tmdbId": 43488,
+      "imdbId": "tt0038235",
+      "type": "movie",
+      "name": "Salerno ora X",
+      "overview": "Italia, settembre 1943. Un plotone americano effettua uno sbarco sulla costa salentina. L'obiettivo designato è una fattoria isolata. Il reparto si scontra in una cruenta battaglia dall'esito incerto.",
+      "poster": "/yqbfn6GfGD6LIdwbPCQL9LZOvae.jpg",
+      "year": 1945,
+      "releaseDate": "1945-12-25",
+      "rating": 5.905,
+      "popularity": 1.5617,
+      "genreKeys": [
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/salerno-ora-x-1945"
+    },
+    {
+      "tmdbId": 67896,
+      "imdbId": "tt0037150",
+      "type": "movie",
+      "name": "L'ottava meraviglia",
+      "overview": "L'ottava meraviglia (Once Upon a Time) è un film fantasy del 1944 che coinvolge un bruco danzante che vive in una piccola scatola. Cary Grant interpreta uno showman connivente che ha un disperato bisogno di soldi per salvare il suo teatro.",
+      "poster": "/AgMT5HyMcEmDfnw1NAHRsNw0tjW.jpg",
+      "year": 1944,
+      "releaseDate": "1944-06-29",
+      "rating": 6,
+      "popularity": 1.1997,
+      "genreKeys": [
+        "family",
+        "fantasy",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-ottava-meraviglia-1944"
+    },
+    {
+      "tmdbId": 47352,
+      "imdbId": "tt0036174",
+      "type": "movie",
+      "name": "La dama e l'avventuriero",
+      "overview": "Joe Adams, un accanito giocatore d'azzardo, assume l'identità di un gangster morto per evitare la chiamata alle armi e pianifica di usare una raccolta di fondi per le vittime della guerra per finanziare una operazione illecita. Sarà l'amore a indurlo ad agire diversamente.",
+      "poster": "/dbpSszRsKkRXeFUNvVpU0a3uFnj.jpg",
+      "year": 1943,
+      "releaseDate": "1943-07-01",
+      "rating": 7.135,
+      "popularity": 1.9352,
+      "genreKeys": [
+        "comedy",
+        "romance",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-dama-e-l-avventuriero-1943"
+    },
+    {
+      "tmdbId": 23159,
+      "imdbId": "tt0035417",
+      "type": "movie",
+      "name": "Un evaso ha bussato alla porta",
+      "overview": "Condannato a morte con l'accusa di aver assassinato il caporeparto di una fabbrica e di aver appiccato l'incendio che ha distrutto lo stabilimento, Leopold Dil G compie una fuga spettacolare dalla prigione in cui è rinchiuso e si rifugia nella casa di una maestra.",
+      "poster": "/gztFvv998Qgt3w5N4RTJ1vAgQlb.jpg",
+      "year": 1942,
+      "releaseDate": "1942-08-20",
+      "rating": 7.365,
+      "popularity": 1.7479,
+      "genreKeys": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-evaso-ha-bussato-alla-porta-1942"
+    },
+    {
+      "tmdbId": 43779,
+      "imdbId": "tt0035151",
+      "type": "movie",
+      "name": "Fuggiamo insieme",
+      "overview": "Nell'Europa prima della Seconda Guerra Mondiale, una donna si accorge che i nazisti sembrano seguire il marito ovunque vada. Nel frattempo un affascinante  giornalista sta seguendo loro ...",
+      "poster": "/7whgwberJ2MtRHQ71sCedSDgALN.jpg",
+      "year": 1942,
+      "releaseDate": "1942-11-27",
+      "rating": 6.327,
+      "popularity": 1.4556,
+      "genreKeys": [
+        "comedy",
+        "romance",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/fuggiamo-insieme-1942"
+    },
+    {
+      "tmdbId": 43795,
+      "imdbId": "tt0034012",
+      "type": "movie",
+      "name": "Ho sognato un angelo",
+      "overview": "Il matrimonio di Julie e Roger Adams (Irene Dunne e Cary Grant) sembra ormai volgere al termine, ma la donna decide di ripercorrere la propria vicenda di coppia riascoltando vecchi dischi. Sul filo della memoria finirà per rievocare le tappe fondamentali della sua storia d'amore, dalla perdita dell'amata figlioletta alla possibilità di adottare un altro bambino... Il film del veterano George Stevens (Primo amore, Gunga Din, Il cavaliere della valle solitaria, Il gigante...), che qui viene presentato nella sua interezza con alcune sequenze che nella versione italiana erano state tagliate, riesce nella difficile impresa di conservare un miracoloso equilibrio tra le tante tonalità toccate con garbo e delicatezza, ben supportato da una coppia di attori di prim'ordine, tanto che Cary Grant ottenne per Ho sognato un angelo una delle sue due nomination agli Oscar.",
+      "poster": "/7ulGTVdIXlNkBhuxYQs0x88O82H.jpg",
+      "year": 1941,
+      "releaseDate": "1941-04-24",
+      "rating": 6.605,
+      "popularity": 1.3518,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ho-sognato-un-angelo-1941"
+    },
+    {
+      "tmdbId": 33031,
+      "imdbId": "tt0033477",
+      "type": "movie",
+      "name": "Vieni a vivere con me",
+      "overview": "Una rifugiata ha una relazione con un editore già impegnato. Quando scopre che, se non dovesse sposarsi entro una settimana, verrà espulsa dal Paese, la donna decide di convolare a nozze con un altro uomo, pagandolo profumatamente per il favore.",
+      "poster": "/gzDwHWX9x2uB8m8Npa0FLi7KmRY.jpg",
+      "year": 1941,
+      "releaseDate": "1941-01-31",
+      "rating": 6.821,
+      "popularity": 1.2074,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/vieni-a-vivere-con-me-1941"
+    },
+    {
+      "tmdbId": 989,
+      "imdbId": "tt0032811",
+      "type": "movie",
+      "name": "Bufera mortale",
+      "overview": "E' questa una pellicola di propaganda antinazista realizzata da un regista notevole e interpretata da attori di rilievo. Il film raggiunge i suoi scopi attraverso la narrazione delle vicissitudini di una famiglia tedesca travolta dal nazismo intorno al 1933, anno in cui Hitler fu nominato cancelliere.  Il professor Victor Roth, di origine ebrea, sta festeggiando con i propri familiari il suo sessantesimo compleanno. Improvvisamente la radio annuncia che Hitler è stato nominato cancelliere. È l'inizio della fine: il professore, arrestato, morirà in un campo di concentramento e la figlia, mentre tenta di riparare in Austria, verrà uccisa dall'ex fidanzato, passato nelle file delle Ss.",
+      "poster": "/cvL8m20XHzxggkR5NZznahbFK5a.jpg",
+      "year": 1940,
+      "releaseDate": "1940-06-20",
+      "rating": 7.365,
+      "popularity": 1.6346,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/bufera-mortale-1940"
+    },
+    {
+      "tmdbId": 132928,
+      "imdbId": "tt0032846",
+      "type": "movie",
+      "name": "Non è tempo da commedia",
+      "overview": "Grazie a Rosalind Russell che fa l'attrice a Broadway, James Stewart diventa commediografo di successo. I due si sposano, ma dopo qualche anno tutto sembra andare in crisi.",
+      "poster": "/ovaAAdww9ht6DXqXIkQSAv3qDpM.jpg",
+      "year": 1940,
+      "releaseDate": "1940-09-14",
+      "rating": 5.4,
+      "popularity": 1.0229,
+      "genreKeys": [
+        "romance",
+        "comedy",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/non-e-tempo-da-commedia-1940"
+    },
+    {
+      "tmdbId": 47156,
+      "imdbId": "tt0031500",
+      "type": "movie",
+      "name": "Questo mondo è meraviglioso",
+      "overview": "Il detective privato Johnson giunge prima della polizia sul luogo dove è stata assassinata una donna e trova una mezza moneta, di cui si impadronisce. Del delitto viene accusato un cliente del detective e lo stesso Johnson viene arrestato. Fuggito, incontra Edwine e con lei, attraverso mille peripezie, giunge alla soluzione del \"caso\"",
+      "poster": "/qNbqbDG6wC6kWn2623bhj1meIP8.jpg",
+      "year": 1939,
+      "releaseDate": "1939-05-19",
+      "rating": 6.558,
+      "popularity": 1.4825,
+      "genreKeys": [
+        "comedy",
+        "romance",
+        "crime",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/questo-mondo-e-meraviglioso-1939"
+    },
+    {
+      "tmdbId": 18569,
+      "imdbId": "tt0031602",
+      "type": "movie",
+      "name": "Ritorna l'amore",
+      "overview": "John e Jane si sono appena sposati ma lui è costretto a rientrare al lavoro nello studio del giudice Doolittle. Con la speranza di diventar suo socio, John non ha intenzione di contraddirlo, soprattutto dopo non averne sposato la figlia Eunice. Quando Eunice va in sposa a Carter, un altro avvocato che lavora per Doolittle, John e Jane decidono di organizzare una cena invitando il giudice e i neosposi. La serata si rivela un disastro e come conseguenza Doolittle nomina Carter suo socio, costringendo Jane e John a una vita di debiti e miseria. La loro situazione peggiora quando una grave malattia colpisce il loro primo figlio e necessitano di un costosissimo rimedio.",
+      "poster": "/AlDPcquWW9VETofGsb6KlA4AoGZ.jpg",
+      "year": 1939,
+      "releaseDate": "1939-02-10",
+      "rating": 6.2,
+      "popularity": 1.4976,
+      "genreKeys": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ritorna-l-amore-1939"
+    },
+    {
+      "tmdbId": 34106,
+      "imdbId": "tt0030993",
+      "type": "movie",
+      "name": "L'eterna illusione",
+      "overview": "Alice, l'unico membro relativamente normale della eccentrica famiglia Sycamore, si innamora di Tony Kirby. Il suo ricco padre, un banchiere, e la madre snob disapprovano l'unione. Quando i Kirby sono invitati a cena per conoscere i futuri suoceri, le cose non vanno come Alice avrebbe sperato...",
+      "poster": "/dxZlIL9GQI3oECkCKNHJdNpkJtn.jpg",
+      "year": 1938,
+      "releaseDate": "1938-09-01",
+      "rating": 7.482,
+      "popularity": 2.8122,
+      "genreKeys": [
+        "comedy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-eterna-illusione-1938"
+    },
+    {
+      "tmdbId": 23101,
+      "imdbId": "tt0029682",
+      "type": "movie",
+      "name": "La via dell'impossibile",
+      "overview": "La coppia di pazzi George e Marion Kerby rimane uccisa in un incidente automobilistico. Tornano sotto forma di fantasmi per cercare di ravvivare lo stile di vita irreggimentato del loro amico e presidente di banca, Cosmo Topper. Quando Topper inizia a vivere la sua vita, i rapporti con la sua soffocante moglie si incrinano",
+      "poster": "/9ZXAS2y2PYRPBQh8itVHlt1VGDI.jpg",
+      "year": 1937,
+      "releaseDate": "1937-07-16",
+      "rating": 6.745,
+      "popularity": 1.553,
+      "genreKeys": [
+        "comedy",
+        "fantasy",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-via-dell-impossibile-1937"
+    },
+    {
+      "tmdbId": 182771,
+      "imdbId": "tt0024150",
+      "type": "movie",
+      "name": "Susanna",
+      "overview": "",
+      "poster": "/wat3pMbLeHy7f8sdor4OcJxARlu.jpg",
+      "year": 1933,
+      "releaseDate": "1933-12-25",
+      "rating": 6.7,
+      "popularity": 0.495,
+      "genreKeys": [
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/susanna-1932"
+    },
+    {
+      "tmdbId": 1317149,
+      "imdbId": "tt31514146",
+      "type": "movie",
+      "name": "I Swear - È più forte di me",
+      "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+      "poster": "/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
+      "year": 2025,
+      "releaseDate": "2025-09-22",
+      "rating": 8.275,
+      "popularity": 15.7599,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-swear-e-piu-forte-di-me-2025"
+    },
+    {
+      "tmdbId": 1514026,
+      "imdbId": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "overview": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
+      "poster": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "year": 2026,
+      "releaseDate": "2026-08-27",
+      "rating": 6.677,
+      "popularity": 18.49,
+      "genreKeys": [
+        "horror",
+        "comedy",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/buddy-2026"
+    },
+    {
+      "tmdbId": 88893,
+      "imdbId": "tt0102855",
+      "type": "movie",
+      "name": "Grido di pietra",
+      "overview": "Roccia Hinerkofler (Vittorio Mezzogiorno), alpinista che sta preparando una spedizione al Cerro Torre, commentando una gara di arrampicata sportiva sostiene che gli atleti di tale disciplina non sarebbero mai in grado di realizzare un'impresa di tipo alpinistico. Il vincitore della gara, Martin (Stefan Glowacz), prende il commento come una sfida, ed il giornalista che seguiva l'evento, Ivan (Donald Sutherland) ne approfitta. Martin si aggrega quindi alla spedizione di Roccia al Cerro Torre. Al campo base, Roccia sembra titubante; approfittando di una sua assenza dal campo per curare i rifornimenti, Martin ed il compagno di Roccia (Hans Kammerlander) partono all'assalto della vetta.",
+      "poster": "/cGchFqpf6mpgcToBO0Nm9uter0x.jpg",
+      "year": 1991,
+      "releaseDate": "1991-10-03",
+      "rating": 6.3,
+      "popularity": 1.4813,
+      "genreKeys": [
+        "adventure",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/grido-di-pietra-1991"
+    },
+    {
+      "tmdbId": 80605,
+      "imdbId": "tt0094208",
+      "type": "movie",
+      "name": "Un uomo innamorato",
+      "overview": "",
+      "poster": "/uz2aOxd36NBAG0JCXVsf8cgko6q.jpg",
+      "year": 1987,
+      "releaseDate": "1987-05-07",
+      "rating": 4.5,
+      "popularity": 1.0512,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-uomo-innamorato-1987"
+    },
+    {
+      "tmdbId": 452,
+      "imdbId": "tt0154421",
+      "type": "movie",
+      "name": "Idioti",
+      "overview": "Karen, una ragazza molto timida, incontra in un ristorante un piccolo gruppo formato da alcuni giovani con ritardo mentale insieme ai loro accompagnatori. Al momento di andar via, uno dei ragazzi ritardati prende per mano Karen e non vuole più lasciarla, tanto che questa è costretta a salire con loro su un taxi per non essere scortese. Una volta a bordo, scopre che il ritardo mentale era simulato, e viene così a conoscenza di una decina di ragazzi e ragazze che vivono insieme in una villa di Copenaghen...",
+      "poster": "/c14lNKB2FBsjFQbotSdbCQDqjKo.jpg",
+      "year": 1998,
+      "releaseDate": "1998-05-20",
+      "rating": 6.47,
+      "popularity": 3.7713,
+      "genreKeys": [
+        "comedy",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/idioti-1998"
+    },
+    {
+      "tmdbId": 1585239,
+      "imdbId": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "overview": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e dissoluto con una responsabilità che non aveva mai avuto.",
+      "poster": "/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
+      "year": 2026,
+      "releaseDate": "2026-11-04",
+      "rating": 7.9,
+      "popularity": 26.7897,
+      "genreKeys": [
+        "comedy",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/club-kid-2026"
+    },
+    {
+      "tmdbId": 1214314,
+      "imdbId": "tt27110516",
+      "type": "movie",
+      "name": "Ancora una possibilità",
+      "overview": "In seguito all'attacco al sito nero in Polonia, al Navy SEAL Jake Harris viene ordinato di scortare il sospetto terrorista Amin Mansur a Washington DC per l'interrogatorio. Prima che il processo di trasferimento dei prigionieri sia completato, però, l'aeroporto viene attaccato da un gruppo di mercenari pesantemente armati e ben addestrati.",
+      "poster": "/zws2wQ6E81hp0649YXjCJ3cFoTI.jpg",
+      "year": 2024,
+      "releaseDate": "2024-01-09",
+      "rating": 6.57,
+      "popularity": 3.328,
+      "genreKeys": [
+        "action",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ancora-una-possibilita-2024"
+    },
+    {
+      "tmdbId": 1452168,
+      "imdbId": "tt36415529",
+      "type": "movie",
+      "name": "Behemoth! - Una vita. Da ricomporre.",
+      "overview": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+      "poster": "/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "rating": 7,
+      "popularity": 20.7191,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/behemoth-una-vita-da-ricomporre-2026"
+    },
+    {
+      "tmdbId": 1124142,
+      "imdbId": "tt27706593",
+      "type": "movie",
+      "name": "La ballata del re delle api",
+      "overview": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
+      "poster": "/bsUZIWpF5ZvU9oZTBL9pHw1DTP9.jpg",
+      "year": 2026,
+      "releaseDate": "2026-08-13",
+      "rating": 6.628,
+      "popularity": 6.0697,
+      "genreKeys": [
+        "drama",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-ballata-del-re-delle-api-2026"
+    },
+    {
+      "tmdbId": 587370,
+      "imdbId": "tt10312938",
+      "type": "movie",
+      "name": "I racconti del giardino incantato",
+      "overview": "Quando Tom (4 anni), Susan (8 anni) e Derek (10 anni) fanno visita al nonno per la prima volta dopo la perdita dell’amatissima nonna, non trovano la stessa allegria che ricordavano. Ispirandosi alla nonna, Susan assume il ruolo di narratrice e crea racconti con elementi di mistero e magia per riportare la vitalità in famiglia.",
+      "poster": "/9Tljj2L4fEWeEfNXUFVMC7mOY90.jpg",
+      "year": 2025,
+      "releaseDate": "2025-05-18",
+      "rating": 5.5,
+      "popularity": 0.8417,
+      "genreKeys": [
+        "animation",
+        "family",
+        "fantasy",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-racconti-del-giardino-incantato-2025"
+    },
+    {
+      "tmdbId": 940009,
+      "imdbId": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "overview": "A Metropia, una gigantesca città in un futuro alternativo vista dal 1939, l'investigatore privato Raymond Gunn viene coinvolto in un caso che coinvolge alieni, omicidio e una star multimediale di nome Venus Nova.",
+      "poster": "/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "rating": 8.5,
+      "popularity": 22.6616,
+      "genreKeys": [
+        "animation",
+        "scifi",
+        "crime",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ray-gunn-2026"
+    },
+    {
+      "tmdbId": 920647,
+      "imdbId": "tt15005870",
+      "type": "movie",
+      "name": "Butterfly Jam",
+      "overview": "",
+      "poster": "/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
+      "year": 2026,
+      "releaseDate": "2026-10-07",
+      "rating": 4.667,
+      "popularity": 1.3916,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/butterfly-jam-2026"
+    },
+    {
+      "tmdbId": 1181107,
+      "imdbId": "tt7967302",
+      "type": "movie",
+      "name": "Il re dei re - La più grande storia mai raccontata",
+      "overview": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
+      "poster": "/7DHrQ1Ad8ozibrc8kdboruclHey.jpg",
+      "year": 2025,
+      "releaseDate": "2025-04-07",
+      "rating": 8.3,
+      "popularity": 5.0393,
+      "genreKeys": [
+        "adventure",
+        "animation",
+        "family",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-re-dei-re-la-piu-grande-storia-mai-raccontata-2025"
+    },
+    {
+      "tmdbId": 479614,
+      "imdbId": "tt5944496",
+      "type": "movie",
+      "name": "Un Natale per ricominciare",
+      "overview": "Appuntamento con l'amore Christmas - La vedova di un soldato collabora con un capitano dell'esercito per organizzare una raccolta fondi e finisce per infatuarsi di lui.",
+      "poster": "/isHMMkm5QqxzZClnyE7S2j7jvFH.jpg",
+      "year": 2017,
+      "releaseDate": "2017-11-18",
+      "rating": 6.7,
+      "popularity": 1.2744,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-natale-per-ricominciare-2017"
+    },
+    {
+      "tmdbId": 58028,
+      "imdbId": "tt0113313",
+      "type": "movie",
+      "name": "Hollow Point - Impatto devastante",
+      "overview": "A Boston, mafia, malviventi comuni e forze dell'ordine sono in gara tra loro per tentare di accaparrarsi 31 milioni di dollari sporchi da riciclare. Tra le forze dell'ordine si distinguono, in particolare, un'agente speciale donna dell'FBI, un ex agente della Dea (che, espulso dal corpo, mira adesso a recuperare il denaro per tentare di essere reintegrato). Sulle loro tracce, e su quelle del denaro, c'è anche un killer che lavora per conto proprio. Tutti e tre, però, devono fare i conti con un misterioso megalomane che fa di tutto per mettere le mani sul denaro.",
+      "poster": "/1fb03z1y3Ruz6HLgh7OS35A5CCw.jpg",
+      "year": 1996,
+      "releaseDate": "1996-10-21",
+      "rating": 5.3,
+      "popularity": 1.0283,
+      "genreKeys": [
+        "action",
+        "comedy",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/hollow-point-impatto-devastante-1996"
+    },
+    {
+      "tmdbId": 947493,
+      "imdbId": "tt36639956",
+      "type": "movie",
+      "name": "Il corsetto",
+      "overview": "Christophe ha 11 anni e si affaccia all'adolescenza alla fine degli anni ottanta, nella regione francese della Beauce dove sorge la fattoria di famiglia. I tempi sono duri e la raccolta del grano richiede l'aiuto di tutti, con il fratello maggiore che sta già seguendo le orme del padre, un uomo d'altri tempi che ha difficoltà a esprimere le sue emozioni. Le difficoltà per Christophe sono invece fisiche, visto che ha problemi a rimanere \"dritto\" e dovrà indossare un corsetto metallico che lo tenga in piedi. Sarà l'incontro con Michel, l'organista della chiesa, a farlo appassionare all'arte e a un nuovo strumento, e l'arrivo di Clara sul pullman della scuola a farlo invaghire per la prima volta.",
+      "poster": "/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
+      "year": 2026,
+      "releaseDate": "2026-10-14",
+      "rating": 8.116,
+      "popularity": 4.5061,
+      "genreKeys": [
+        "animation",
+        "drama",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-corsetto-2026"
+    },
+    {
+      "tmdbId": 88203,
+      "imdbId": "tt0077890",
+      "type": "movie",
+      "name": "La più bella avventura di Lassie",
+      "overview": "Due fratelli (lui dieci anni, lei venti) vivono con il nonno e con Lassie. Arriva uno sconosciuto che dimostra di essere il padrone del cane e se lo porta via. La tristezza di tutti è grande, ma nel \"Giorno del Ringraziamento\", mentre tutti sono a tavola, Lassie arriva esausta a riprendere il posto in famiglia.",
+      "poster": "/qyvYVGBBqfhP9RqESYsvRQYHDPK.jpg",
+      "year": 1978,
+      "releaseDate": "1978-08-02",
+      "rating": 5.6,
+      "popularity": 0.8249,
+      "genreKeys": [
+        "drama",
+        "adventure",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-piu-bella-avventura-di-lassie-1978"
+    },
+    {
+      "tmdbId": 33357,
+      "imdbId": "tt0068341",
+      "type": "movie",
+      "name": "Joe Valachi - I segreti di Cosa Nostra",
+      "overview": "E' la storia vera del mafioso che percorse la sua carriera all'ombra dei grandi capi dell'organizzazione. Valachi diventa grande nemico di Vito Genovese, capo supremo, e quando viene arrestato dall'Fbi vuota il sacco.",
+      "poster": "/otJFmVYq4QGRrzegbvU71PFGM2n.jpg",
+      "year": 1972,
+      "releaseDate": "1972-01-06",
+      "rating": 6.516,
+      "popularity": 2.3716,
+      "genreKeys": [
+        "crime",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/joe-valachi-i-segreti-di-cosa-nostra-1972"
+    },
+    {
+      "tmdbId": 1718,
+      "imdbId": "tt0033021",
+      "type": "movie",
+      "name": "I pascoli dell'odio",
+      "overview": "Nel 1854, Jeb Stuart e George Armstrong Custer partono per Fort Leavenworth, in Kansas, per unirsi alla Seconda Unità di Cavalleria. Tuttavia, la regione è turbata da un certo John Brown, un sostenitore dell'abolizione della schiavitù.",
+      "poster": "/s6uHqAMo6gLxD38B3WJa0BvR3fU.jpg",
+      "year": 1940,
+      "releaseDate": "1940-12-20",
+      "rating": 5.7,
+      "popularity": 1.7067,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-pascoli-dell-odio-1940"
+    },
+    {
+      "tmdbId": 1308618,
+      "imdbId": "tt33322174",
+      "type": "movie",
+      "name": "Lei che brilla nella battaglia",
+      "overview": "Una famiglia è alle prese con una malattia non diagnosticata della tredicenne Bertille. Suor Marion trova conforto in una relazione. Una nuova diagnosi rimodella il loro futuro, offrendo a Bertille e alla sua famiglia speranza e possibilità di andare avanti.",
+      "poster": "/1UwkSLVlF3V977Ic7vMivYfWPHG.jpg",
+      "year": 2025,
+      "releaseDate": "2025-12-31",
+      "rating": 6.75,
+      "popularity": 1.3791,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/lei-che-brilla-nella-battaglia-2025"
+    },
+    {
+      "tmdbId": 18771,
+      "imdbId": "tt0038160",
+      "type": "movie",
+      "name": "I sacrificati",
+      "overview": "Azioni di due ufficiali americani a bordo delle loro motosiluranti appena dopo Pearl Harbour.",
+      "poster": "/qmlnPxJDj5SjBssjgY74sFHtW13.jpg",
+      "year": 1945,
+      "releaseDate": "1945-12-07",
+      "rating": 6.504,
+      "popularity": 2.2071,
+      "genreKeys": [
+        "drama",
+        "war",
+        "action"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-sacrificati-1945"
+    },
+    {
+      "tmdbId": 28286,
+      "imdbId": "tt0035250",
+      "type": "movie",
+      "name": "La grande fiamma",
+      "overview": "A Parigi, occupata dai tedeschi, una disegnatrice di moda, egoista e un po' snob si rende conto che intorno a lei il mondo è cambiato. Lascia il fidanzato filonazista e aiuta a fuggire un pilota americano.",
+      "poster": "/yLC2cY3AfDBMImwUw4khHkKpN8o.jpg",
+      "year": 1942,
+      "releaseDate": "1942-12-25",
+      "rating": 6.413,
+      "popularity": 1.2836,
+      "genreKeys": [
+        "drama",
+        "romance",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-grande-fiamma-1942"
+    },
+    {
+      "tmdbId": 1319478,
+      "imdbId": "tt33061404",
+      "type": "movie",
+      "name": "La bicicletta di Bartali",
+      "overview": "Il leggendario ciclista italiano Gino Bartali ha ispirato il film, che è ambientato in Medio Oriente e segue due giovani ragazzi appartenenti a comunità rivali che sono uniti dal loro comune amore per il ciclismo. Il tema del film è intessuto attorno all’eccezionale attività di Bartali per le vittime dell'Olocausto durante la seconda guerra mondiale, quando l'atleta salvò molte vite di ebrei durante l'occupazione nazista in Italia nascondendo i loro documenti nella sua bicicletta. La storia inizia sessant'anni dopo, quando la bicicletta di Bartali diventa lo strumento e il simbolo della vittoria di David, un ragazzo ebreo intelligente e sensibile. David accetta la sfida di vincere un campionato di ciclismo insieme al suo amico arabo Ibrahim, violando le regole ma facendo trionfare la pace e la tolleranza tra le loro comunità.",
+      "poster": "/njnD2lo01KYRWvMeaw9q2eKaSlF.jpg",
+      "year": 2024,
+      "releaseDate": "2024-08-01",
+      "rating": 4.7,
+      "popularity": 0.5638,
+      "genreKeys": [
+        "animation",
+        "drama",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-bicicletta-di-bartali"
+    },
+    {
+      "tmdbId": 1309373,
+      "imdbId": "tt32368068",
+      "type": "movie",
+      "name": "Il canto della foresta",
+      "overview": "Un nonno, suo figlio e il figlio del figlio: Michel, Vincent (il regista) e Simon. Tre maschi di età diverse che condividono l'esperienza, più che consapevoli della sua rarità, di osservare da vicinissimo la natura. Rispettandola. Nelle foreste di conifere del dipartimento francese dei Vosgi, come a una base sicura dopo le loro esplorazioni, tornano in una baita di legno illuminata solo da candele. Tra i tre si compie la trasmissione della passione per animali e ambiente, in uno scambio continuo di saperi e curiosità. Un patrimonio di storie tramandate per via orale e di esperienze, rilevazione sul campo. Per Michel la scintilla è scattata, tanti anni prima, con l'avvistamento di un gallo cedrone, razza ormai scomparsa da quei territori.",
+      "poster": "/1Ty8uGoVEc4g4W7AFPdcOzXktG3.jpg",
+      "year": 2025,
+      "releaseDate": "2025-12-17",
+      "rating": 7.9,
+      "popularity": 2.7399,
+      "genreKeys": [
+        "documentary"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-canto-della-foresta-2025"
+    },
+    {
+      "tmdbId": 65506,
+      "imdbId": "tt0033808",
+      "type": "movie",
+      "name": "La riva dei peccatori",
+      "overview": "L'avvocato John Reynolds arriva a New Orleans deciso a combattere una lotteria clandestina controllata dalla malavita. Si innamora di Julie Mirbeau, ma scopre che il padre di lei dirige proprio l'organizzazione contro cui sta indagando.",
+      "poster": "/7iK1OgJxdH91Nx8QycJkfNCAuAM.jpg",
+      "year": 1941,
+      "releaseDate": "1941-04-22",
+      "rating": 5.4,
+      "popularity": 0.877,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-riva-dei-peccatori-1941"
     }
   ],
   "series": [
@@ -298694,6 +300108,45 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/l-artista-2025"
+    },
+    {
+      "tmdbId": 228878,
+      "imdbId": "tt28093628",
+      "type": "series",
+      "name": "Common Side Effects",
+      "overview": "Marshall e Frances, ex compagni di laboratorio al liceo, iniziano a svelare una cospirazione che coinvolge le grandi aziende farmaceutiche e il governo federale per sopprimere la conoscenza di un raro fungo che potrebbe contenere la chiave per curare tutte le malattie del mondo.",
+      "poster": "/a8X5XXP49DHrySTXJMUIN5HI1Wz.jpg",
+      "year": 2025,
+      "releaseDate": "2025-02-02",
+      "rating": 8.467,
+      "popularity": 14.7281,
+      "genreKeys": [
+        "animation",
+        "drama",
+        "comedy",
+        "scifi"
+      ],
+      "extraGenreKeys": [
+        "thriller"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/common-side-effects-tv-2025"
+    },
+    {
+      "tmdbId": 262969,
+      "imdbId": "tt31852761",
+      "type": "series",
+      "name": "Ritorno a Las Sabinas",
+      "overview": "Gracia e Paloma ritornano a Las Sabinas per prendersi cura del padre Emilio. Gracia si riavvicina a Miguel, il suo primo amore che ora è fidanzato con Esther; Paloma prende in mano le redini della tenuta e si scontra con Paca Utrera, una ricca possidente legata a Emilio da un terribile segreto. Mentre la donna ordisce un piano ai danni di Manterana, il giovane Óscar muore in condizioni misteriose. Manuela indagherà sull'accaduto contando sull'aiuto di padre Álex, il fratello del defunto.",
+      "poster": "/6O8PBNAr9U6wcgzbYihmQRXsf4j.jpg",
+      "year": 2024,
+      "releaseDate": "2024-10-11",
+      "rating": 7,
+      "popularity": 12.103,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ritorno-a-las-sabinas-2024"
     }
   ]
 }
