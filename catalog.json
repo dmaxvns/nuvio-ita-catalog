@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T19:13:10.628Z",
+  "updatedAt": "2026-12-21T10:48:25.608Z",
   "source": "Vix Vocal + TMDB",
   "movies": [
     {
@@ -247811,6 +247811,790 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/la-riva-dei-peccatori-1941"
+    },
+    {
+      "tmdbId": 1003596,
+      "imdbId": "tt21357150",
+      "type": "movie",
+      "name": "Avengers: Doomsday",
+      "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+      "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-15",
+      "rating": 6.7,
+      "popularity": 1801.8071,
+      "genreKeys": [
+        "scifi",
+        "action",
+        "adventure"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/avengers-doomsday-2026"
+    },
+    {
+      "tmdbId": 1261825,
+      "imdbId": "tt31998881",
+      "type": "movie",
+      "name": "Oh. What. Fun.",
+      "overview": "Claire Clauster è il collante della sua caotica e adorabile famiglia durante le feste, ma quest'anno, dopo aver pianificato un evento speciale per loro, i suoi cari, per errore, la lasciano a casa da sola. Stufa di sentirsi poco apprezzata, si lancia in un'avventura improvvisata. Mentre la famiglia si affanna per trovarla, Claire scopre la magia inaspettata di un Natale fuori dagli schemi.",
+      "poster": "/qynCyBKCJUUcj4wo4PE2aQVvote.jpg",
+      "year": 2025,
+      "releaseDate": "2025-12-02",
+      "rating": 5.7,
+      "popularity": 5.5183,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/oh-what-fun"
+    },
+    {
+      "tmdbId": 947520,
+      "imdbId": "tt36639995",
+      "type": "movie",
+      "name": "Mary Anning - Cacciatrice di fossili",
+      "overview": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
+      "poster": "/9WR9LP4EH4AS5HidnnVdeP6SAal.jpg",
+      "year": 2025,
+      "releaseDate": "2025-09-17",
+      "rating": 7.5,
+      "popularity": 0.8985,
+      "genreKeys": [
+        "animation",
+        "family",
+        "adventure"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/mary-anning-cacciatrice-di-fossili-2025"
+    },
+    {
+      "tmdbId": 1170608,
+      "imdbId": "tt31378509",
+      "type": "movie",
+      "name": "Dune - Parte tre",
+      "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-15",
+      "rating": 7.4,
+      "popularity": 429.7261,
+      "genreKeys": [
+        "scifi",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/dune-parte-tre-2026"
+    },
+    {
+      "tmdbId": 670439,
+      "imdbId": "tt5114840",
+      "type": "movie",
+      "name": "Sei minuti a mezzanotte",
+      "overview": "Estate 1939. Le famiglie più influenti della Germania nazista hanno mandato le loro figlie e finire le scuole in una città inglese sul mare. Lo scopo è quello di imparare bene l'inglese e prepararsi a essere ambasciatrici del nazionalsocialismo e della sua visione del futuro. Un insegnante si rende conto del pericolo che si profila all'orizzonte ma nessuno crede alle sue parole: le stesse autorità si convincono che abbia egli un grosso problema.",
+      "poster": "/2zULmTRe6jG3ClbZvhuslZnLLKp.jpg",
+      "year": 2020,
+      "releaseDate": "2020-10-15",
+      "rating": 6.154,
+      "popularity": 1.5427,
+      "genreKeys": [
+        "thriller",
+        "drama",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/sei-minuti-a-mezzanotte-2026"
+    },
+    {
+      "tmdbId": 822653,
+      "imdbId": "tt14523706",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
+      "overview": "Ultimamente, una certa voce ha iniziato a circolare — sussurrata piano tra le ragazze di Mitakihara. Il “Telefono Lucertola” esaudisce i desideri — in cambio si deve combattere le maledizioni che affliggono questo mondo. Nel frattempo, una serie di anomalie aveva iniziato a manifestarsi: una “ragazza senza Soul Gem” stava dando la caccia ai Wraith. Homura osservava la scena con serena compostezza; regnando come un Demone di questo mondo, deteneva il dominio assoluto su ogni cosa. — O almeno, così avrebbe dovuto essere…",
+      "poster": "/fvlFTJlLT6kGbl5bGSbNYRA2iYu.jpg",
+      "year": 2026,
+      "releaseDate": "2026-08-28",
+      "rating": 7.786,
+      "popularity": 7.5297,
+      "genreKeys": [
+        "animation",
+        "drama",
+        "mystery",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/puella-magi-madoka-magica-the-movie-il-risveglio-di-walpurgis-2026"
+    },
+    {
+      "tmdbId": 65502,
+      "imdbId": "tt0067109",
+      "type": "movie",
+      "name": "L'uomo dinamite",
+      "overview": "Matt, dopo aver scontato quarant'anni di lavori forzati, si trova libero e con una discreta somma di denaro. In compagnia di amici, anch'essi ex detenuti, vorrebbe intraprendere un'attività commerciale per riscattare la  vita precedente. Il suo tesoro fa gola a un banchiere disonesto che, con la complicità di un poliziotto corrotto, cercherà di impossessarsene.",
+      "poster": "/vRUw5nt617AKMw1ZlS8H0Edh2As.jpg",
+      "year": 1971,
+      "releaseDate": "1971-08-18",
+      "rating": 6.6,
+      "popularity": 2.2402,
+      "genreKeys": [
+        "comedy",
+        "drama",
+        "thriller",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-uomo-dinamite-1971"
+    },
+    {
+      "tmdbId": 28303,
+      "imdbId": "tt0065542",
+      "type": "movie",
+      "name": "Non stuzzicate i cowboys che dormono",
+      "overview": "Due anziani cowboy fanno i mandriani accontentandosi di una paga non troppo alta quando apprendono che il fratello di uno dei due gli ha lasciato un locale nella cittadina di Cheyenne. Immediatamente partono per vedere in cosa consiste l'eredità e trovano che il Cheyenne è un bordello di lusso.  I due vorrebbero tramutarlo in un più rispettabile albergo, ma la popolazione e le lavoratrici protestano vivacemente.",
+      "poster": "/87wbySGtc82dt5DncbIPzH2LpO0.jpg",
+      "year": 1970,
+      "releaseDate": "1970-06-12",
+      "rating": 6.341,
+      "popularity": 2.0732,
+      "genreKeys": [
+        "western",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/non-stuzzicate-i-cowboys-che-dormono-1970"
+    },
+    {
+      "tmdbId": 38800,
+      "imdbId": "tt0060884",
+      "type": "movie",
+      "name": "Rancho bravo",
+      "overview": "Martha (O'Hara), una vedova irlandese, si reca in Texas con la figlia decisa ad accoppiare uno strano toro della razza Hereford a una vacca americana, convinta di poter produrre una razza di bovini più resistente. Nelle peripezie verso la realizzazione del suo progetto, la donna è aiutata dal rude cowboy Sam Burnett (Stewart).",
+      "poster": "/wXAe04BVRtp10XAj94QWGqlMUsZ.jpg",
+      "year": 1966,
+      "releaseDate": "1966-02-02",
+      "rating": 6.2,
+      "popularity": 2.0292,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/rancho-bravo-1966"
+    },
+    {
+      "tmdbId": 21027,
+      "imdbId": "tt0059711",
+      "type": "movie",
+      "name": "Shenandoah - La valle dell'onore",
+      "overview": "Charlie Anderson, vive felice in Virginia nel suo ranch con i sette figli, ma la guerra di Secessione che imperversa, colpirà anche loro.",
+      "poster": "/phk3i3iAu4PAL9PYf7fNiX449S.jpg",
+      "year": 1965,
+      "releaseDate": "1965-06-03",
+      "rating": 6.968,
+      "popularity": 2.1208,
+      "genreKeys": [
+        "western",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/shenandoah-la-valle-dell-onore-1965"
+    },
+    {
+      "tmdbId": 10243,
+      "imdbId": "tt0059183",
+      "type": "movie",
+      "name": "Il volo della fenice",
+      "overview": "In seguito a un atterraggio di fortuna, un gruppo di persone, tra cui un ferito, attende i soccorsi in pieno deserto. Il ferito muore, ma dei soccorsi nessuna traccia. Uno dei superstiti è progettista aeronautico e propone di costruire un velivolo di fortuna con i pezzi del relitto; l'impresa sembra pazzesca, ma viene portata a termine, nonostante altre morti.",
+      "poster": "/shyVFc3Cs0VJ9Oh69CEsLUY4GDl.jpg",
+      "year": 1965,
+      "releaseDate": "1965-12-15",
+      "rating": 7.233,
+      "popularity": 2.8372,
+      "genreKeys": [
+        "adventure",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-volo-della-fenice-1965"
+    },
+    {
+      "tmdbId": 41521,
+      "imdbId": "tt0056255",
+      "type": "movie",
+      "name": "Mr. Hobbs va in vacanza",
+      "overview": "Hobbs, un uomo d'affari di discreto successo, aspira da tempo a una serena vacanza marinara in compagnia della moglie Peggy. Quest’ultima invece ha ben pensato di radunare sulla spiaggia l'intera famiglia: una caterva di figli, generi e nipoti. Così per il povero Hobbs il sogno si trasforma in un incubo. Ne vedrà delle belle, ahilui...",
+      "poster": "/84fFvRMwBz2OUqNcA0t9gRchyUs.jpg",
+      "year": 1962,
+      "releaseDate": "1962-06-15",
+      "rating": 6.5,
+      "popularity": 2.0294,
+      "genreKeys": [
+        "family",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/mr-hobbs-va-in-vacanza-1962"
+    },
+    {
+      "tmdbId": 32634,
+      "imdbId": "tt0055558",
+      "type": "movie",
+      "name": "Cavalcarono insieme",
+      "overview": "Lo sceriffo di Tascosa Guthrie McCabe, prossimo alla rielezione, si sta godendo la quiete della sua città, quando arriva un gruppo di soldati al comando del Capitano Gary, con l'incarico di condurlo a Fort Grant. Mc Cabe preferirebbe sapere prima di che si tratta, ma l'idea di allontanarsi un po' da Bella, proprietaria del saloon e sua 'fidanzata' lo attira: lei gli ha chiesto di sposarlo e questa cosa lo turba moltissimo. Arrivati al forte, McCabe apprende il contenuto della richiesta: andare dal capo dei ComancheQuanah Parker, con cui in passato aveva avuto dei rapporti di commercio, per richiedere la liberazione di numerosi bianchi, catturati negli anni precedenti. I loro parenti, tutti coloni, sono accampati attorno al forte e vogliono giustizia.",
+      "poster": "/hKW3AsEkJKOxrtuV7l95v7tGqFD.jpg",
+      "year": 1961,
+      "releaseDate": "1961-05-24",
+      "rating": 6.4,
+      "popularity": 2.4157,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/cavalcarono-insieme-1961"
+    },
+    {
+      "tmdbId": 102165,
+      "imdbId": "tt0054095",
+      "type": "movie",
+      "name": "Tempesta sulla Cina",
+      "overview": "Nel 1944, un manipolo di guastatori americani, con a capo il maggiore Baldwin, ha il compito di arrestare l'avanzata giapponese in Cina. Durante un'azione, due suoi soldati vengono uccisi da un gruppo di disertori. Per vendicarsi, il maggiore scova la pattuglia nemica in un villaggio e la massacra, nonostante l'opposizione di una donna che è al suo seguito.",
+      "poster": "/fC5c33aNFCcaJLxMegXHGBd7n7W.jpg",
+      "year": 1960,
+      "releaseDate": "1960-06-15",
+      "rating": 6.462,
+      "popularity": 1.0586,
+      "genreKeys": [
+        "drama",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/tempesta-sulla-cina-1960"
+    },
+    {
+      "tmdbId": 50231,
+      "imdbId": "tt0052792",
+      "type": "movie",
+      "name": "Sono un agente FBI",
+      "overview": "Chip Hardesty assume la gestione di un nuovo gruppo di agenti FBI che hanno come scopo di eradicare dalla Louisiana il Ku Klux Klan. Si tratta della prima volta che alla polizia investigativa federale statunitense viene data la facoltà di indagare liberamente e senza condizionamenti da parte politica su una così nota associazione a base nazionale. Anno dopo anno l'FBI intensifica la propria attività organizzando la caccia ai più pericolosi banditi che si sono macchiati di crimini federali. Ben presto l'FBI diviene l'apparato investigativo più grande del mondo agendo anche al di fuori dei confini nazionali.",
+      "poster": "/poV6xQElyeuxMxclWUUvVHBy7Ks.jpg",
+      "year": 1959,
+      "releaseDate": "1959-10-01",
+      "rating": 6.191,
+      "popularity": 0.9354,
+      "genreKeys": [
+        "drama",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/sono-un-agente-fbi-1959"
+    },
+    {
+      "tmdbId": 18776,
+      "imdbId": "tt0051003",
+      "type": "movie",
+      "name": "L'aquila solitaria",
+      "overview": "Charles A. Lindbergh è un giovane aviatore che sogna di compiere la grande impresa: la traversata dell'Atlantico su un aereo monoposto. Il 20 maggio 1927, dopo vari fallimenti di eroici ma sfortunati piloti, parte da New York con pochi viveri e senza radio, ma con il carburante sufficiente per arrivare alla sua destinazione: Parigi. Sarà un viaggio lungo e rischioso, durante il quale la fatica lo porterà sul punto di crollare: ma alla fine...",
+      "poster": "/uElwlSLanI0o0E3p3JfKwwVw8Lk.jpg",
+      "year": 1957,
+      "releaseDate": "1957-04-01",
+      "rating": 6.703,
+      "popularity": 1.4013,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-aquila-solitaria-1957"
+    },
+    {
+      "tmdbId": 25381,
+      "imdbId": "tt0050763",
+      "type": "movie",
+      "name": "Passaggio di notte",
+      "overview": "Grant MacLaine, un ex risolutore di problemi ferroviari, ha perso il lavoro dopo aver lasciato scappare suo fratello fuorilegge, Utica Kid. Dopo aver trascorso cinque anni vagando per l'ovest e guadagnandosi da vivere suonando la fisarmonica, gli viene data una seconda possibilità dal suo ex capo.",
+      "poster": "/wMvbEEQNvZOHyPNKfl1mv0LKyGK.jpg",
+      "year": 1957,
+      "releaseDate": "1957-07-24",
+      "rating": 6.4,
+      "popularity": 1.6621,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/passaggio-di-notte-1957"
+    },
+    {
+      "tmdbId": 18264,
+      "imdbId": "tt0048342",
+      "type": "movie",
+      "name": "L'uomo di Laramie",
+      "overview": "Un ex ufficiale vuol vendicare la morte del fratello ucciso in un'imboscata degli indiani. Non se la prende con i pellirosse, ma con il rinnegato bianco che fornì le armi.",
+      "poster": "/vv0aLHK8p9devS6iF0ZxPskCxy5.jpg",
+      "year": 1955,
+      "releaseDate": "1955-08-19",
+      "rating": 7.108,
+      "popularity": 1.9233,
+      "genreKeys": [
+        "drama",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-uomo-di-laramie-1955"
+    },
+    {
+      "tmdbId": 17729,
+      "imdbId": "tt0047030",
+      "type": "movie",
+      "name": "La storia di Glenn Miller",
+      "overview": "La vita e le opere del grande trombonista, compositore e direttore d'orchestra, del suo amore per la donna che diverrà sua moglie, della sua tragica fine in un volo transatlantico abbattuto per errore durante la II guerra mondiale.",
+      "poster": "/oQTEJdY7ZFg1yXvwx3ly29O6XGG.jpg",
+      "year": 1954,
+      "releaseDate": "1954-01-04",
+      "rating": 7.003,
+      "popularity": 2.0655,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-storia-di-glenn-miller-1954"
+    },
+    {
+      "tmdbId": 567,
+      "imdbId": "tt0047396",
+      "type": "movie",
+      "name": "La finestra sul cortile",
+      "overview": "Costretto sulla sedia a rotelle da un incidente sul lavoro che gli ha procurato la frattura della gamba sinistra, un fotoreporter d'azione passa il tempo spiando col teleobiettivo i suoi vicini di casa, e con l'aiuto della fidanzata e dell'infermiera scopre che é stato commesso un omicidio...",
+      "poster": "/92VbMKvjFvy1EZbdukMJft8iMXV.jpg",
+      "year": 1954,
+      "releaseDate": "1954-08-01",
+      "rating": 8.333,
+      "popularity": 11.239,
+      "genreKeys": [
+        "thriller",
+        "mystery",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-finestra-sul-cortile-1954"
+    },
+    {
+      "tmdbId": 43961,
+      "imdbId": "tt0044480",
+      "type": "movie",
+      "name": "Carabina Williams",
+      "overview": "David Marshall Williams finisce in prigione per aver distillato alcol illecitamente. Giunto nel penitenziario gestito dal Capitano Peoples, crea un'arma automatica usata poi dagli Stati Uniti nel corso della Seconda Guerra Mondiale.",
+      "poster": "/pjuJx7z5kbfGArItGwUYOh9xH0E.jpg",
+      "year": 1952,
+      "releaseDate": "1952-05-01",
+      "rating": 6.5,
+      "popularity": 0.8419,
+      "genreKeys": [
+        "crime",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/carabina-williams-1952"
+    },
+    {
+      "tmdbId": 43882,
+      "imdbId": "tt0043859",
+      "type": "movie",
+      "name": "Il viaggio indimenticabile",
+      "overview": "Il professor Honcy (Stewart) è uno dei massimi esponenti nel campo della ricerca sui materiali da costruzione aeronautici. Dopo essere rimasto vedovo, si è buttato ancora di più nel suo lavoro. Scopre così che la causa dei cedimenti strutturali della coda degli aerei è la fatica che deve sopportare il materiale: questa si manifesta dopo 1440 ore di volo. Inviato sul luogo di un incidente il professore scopre che l'aereo sul quale sta viaggiando è alla sua 1440esima ora di volo... A tratti divertente, soprattuto grazie al tono di seriosa leggerezza che Stewart riesce a imprimere al suo personaggio. Al suo fianco Marlene Dietrich.",
+      "poster": "/8VdYhfr8NMSUdD0OGpVjBDYGEeF.jpg",
+      "year": 1951,
+      "releaseDate": "1951-06-28",
+      "rating": 6.979,
+      "popularity": 2.0186,
+      "genreKeys": [
+        "drama",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-viaggio-indimenticabile-1951"
+    },
+    {
+      "tmdbId": 1408208,
+      "imdbId": "tt35222590",
+      "type": "movie",
+      "name": "Exit 8",
+      "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+      "poster": "/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
+      "year": 2025,
+      "releaseDate": "2025-08-03",
+      "rating": 6.977,
+      "popularity": 11.3286,
+      "genreKeys": [
+        "horror",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/exit-8-2025"
+    },
+    {
+      "tmdbId": 506281,
+      "imdbId": "tt9738716",
+      "type": "movie",
+      "name": "Il mondo che verrà",
+      "overview": "Abigail vive col marito nello Stato di New York. Insieme conducono una fattoria e sopportano il lutto di una figlia morta prematuramente. Abitata dal dolore, Abigail si risveglia con Tallie, una giovane donna infelicemente sposata. Trasferitasi da poco nella fattoria accanto, la prossimità e il carattere estroverso di Tallie nutrono un’amicizia che volge presto in passione. Abigail e Tallie sognano di giorno e combattono di notte coi consorti, compagni estranei e aspri come la natura fuori. Chiuse in gabbia, coltivano il loro amore e un’immaginazione terapeutica in attesa del ‘mondo a venire’.",
+      "poster": "/yqldwzQDSLWADLaVeSQfBpGO2aC.jpg",
+      "year": 2021,
+      "releaseDate": "2021-02-12",
+      "rating": 6.983,
+      "popularity": 3.8595,
+      "genreKeys": [
+        "romance",
+        "drama",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-mondo-che-verra-2020"
+    },
+    {
+      "tmdbId": 1084409,
+      "imdbId": "tt14129116",
+      "type": "movie",
+      "name": "Un talento per il crimine",
+      "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
+      "poster": "/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
+      "year": 2026,
+      "releaseDate": "2026-10-23",
+      "rating": 7.086,
+      "popularity": 10.873,
+      "genreKeys": [
+        "thriller",
+        "drama",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-talento-per-il-crimine-2026"
+    },
+    {
+      "tmdbId": 384099,
+      "imdbId": "tt4060030",
+      "type": "movie",
+      "name": "Rivoglio mia figlia",
+      "overview": "Infermiera e madre single, Sarah lotta tutti i giorni per conciliare lavoro e vita domestica. Spesso però il primo prevale sulla seconda e Lauren, la figlia di sette anni, soffre sempre più la sua assenza. La più grande paura di Sarah si materializza quando Lauren, mentre torna a casa da scuola da sola, viene rapita. Per salvare sua figlia, Sarah costretta a fare l'impensabile confrontandosi con uno sconcertante dilemma.",
+      "poster": "/ajC2ifYderNvkgzy9zqIs69vGkk.jpg",
+      "year": 2015,
+      "releaseDate": "2015-02-22",
+      "rating": 5.6,
+      "popularity": 0.7915,
+      "genreKeys": [
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/taken-away-2014"
+    },
+    {
+      "tmdbId": 1379537,
+      "imdbId": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "overview": "Una gallerista opportunista tenta disperatamente di salvarsi la carriera spacciando un cadavere per arte all'Art Basel Miami, attirando l'attenzione di influencer e polizia.",
+      "poster": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-04",
+      "rating": 6.075,
+      "popularity": 17.0962,
+      "genreKeys": [
+        "comedy",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/the-gallerist-2026"
+    },
+    {
+      "tmdbId": 1591961,
+      "imdbId": "tt39107065",
+      "type": "movie",
+      "name": "My Crazy Feminist Girlfriend",
+      "overview": "In questa commedia romantica, un uomo si scontra su amore e diritti con l'ex di cui è ancora innamorato e che ora è una femminista convinta. Tratto dal romanzo coreano di successo.",
+      "poster": "/Aa08gl7N8EtgQvKU589NAKunVsb.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-03",
+      "rating": 6.4,
+      "popularity": 9.0543,
+      "genreKeys": [
+        "romance",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/my-crazy-feminist-girlfriend-2026"
+    },
+    {
+      "tmdbId": 1588626,
+      "imdbId": "tt34691287",
+      "type": "movie",
+      "name": "In a Holidaze - Un Natale tutto da rifare",
+      "overview": "Dopo aver commesso un errore romantico di proporzioni epiche, una ventenne sconclusionata si ritrova intrappolata in un loop temporale festivo ed è costretta a rivivere lo stesso Natale nella baita di famiglia finché non scopre cosa la rende davvero felice.",
+      "poster": "/9RxHuUiCCpBll6fUgjK92hJlfyY.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "rating": 6.053,
+      "popularity": 19.871,
+      "genreKeys": [
+        "romance",
+        "comedy",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/in-a-holidaze-un-natale-tutto-da-rifare-2026"
+    },
+    {
+      "tmdbId": 1069905,
+      "imdbId": "tt30446847",
+      "type": "movie",
+      "name": "Jay Kelly",
+      "overview": "Durante un viaggio in Europa assieme al fedele manager, la star del cinema Jay Kelly affronta il proprio passato e presente in questo film dal candidato agli Oscar® Noah Baumbach.",
+      "poster": "/lEXYpY9X17pGC7xYYy17Guv0L3J.jpg",
+      "year": 2025,
+      "releaseDate": "2025-11-14",
+      "rating": 6.1,
+      "popularity": 3.7918,
+      "genreKeys": [
+        "drama",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/jay-kelly-2025"
+    },
+    {
+      "tmdbId": 1435092,
+      "imdbId": "tt35766629",
+      "type": "movie",
+      "name": "Goodbye June",
+      "overview": "Helen Mirren interpreta una madre malata ma dalla battuta pronta che organizza un ultimo addio secondo le proprie regole nel toccante esordio alla regia di Kate Winslet.",
+      "poster": "/9Vk4ewSJeqmO3RT5X6kFqWAVEGu.jpg",
+      "year": 2025,
+      "releaseDate": "2025-12-12",
+      "rating": 6.555,
+      "popularity": 2.3236,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/goodbye-june-2025"
+    },
+    {
+      "tmdbId": 10199,
+      "imdbId": "tt0420238",
+      "type": "movie",
+      "name": "Le avventure del topino Despereaux",
+      "overview": "C'era una volta, nel lontano regno di Dor, una straordinaria magia nell'aria, risate in abbondanza e pinte di zuppa appetitosa. Ma, un giorno, accadde qualcosa che spezzò il cuore del Re, lasciando la principessa anelante e la cittadinanza senza zuppa. La luce del sole era sparita e il mondo era diventato grigio. Ogni speranza era svanita… fino al giorno in cui nacque Despereaux Tilling. Piccolo, aggraziato e con due orecchie fuori dalla norma, Despereaux è troppo grande per vivere in un mondo tanto piccolo. Rifiutandosi di abbassarsi al volere degli altri, va in aiuto a una principessa di nome Pea grazie alla quale impara a leggere (più che a mangiare) libri, divertendosi con storie di cavalieri, dragoni e dolci pulzelle.",
+      "poster": "/ccFhNZLWVmbUf7xOI1Qyr8IgFhJ.jpg",
+      "year": 2008,
+      "releaseDate": "2008-12-18",
+      "rating": 6.154,
+      "popularity": 2.9206,
+      "genreKeys": [
+        "adventure",
+        "animation",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/le-avventure-del-topino-despereaux-2008"
+    },
+    {
+      "tmdbId": 250535,
+      "imdbId": "tt1935940",
+      "type": "movie",
+      "name": "S.O.S. Natale",
+      "overview": "Steve Anderson non è sempre stato il padre perfetto. Del resto, è impossibile esserlo quando si è in carcere per aver guidato la macchina che è servita per un tentativo di furto di gioielli. Dopo aver finito di scontare la condanna, Steve ritorna in libertà poco prima del Natale e ha così la possibilità di ristabilire un legame con il figlio Tom dopo tre anni di lontananza. Una sera, Steve riceve la chiamata di Tom: un vecchio uomo che sostiene di essere Babbo Natale è nel suo garage e dice di essersi schiantato con la slitta, di aver perso le renne e di aver dunque bisogno di un aiuto per tornare a casa. Come se non bastasse, poco dopo lo stesso Babbo Natale viene arrestato per un tentativo fallito di riappropriarsi dei suoi animali. Seppur riluttante, Steve decide allora di correre in suo soccorso e di partire con il figlio alla ricerca di una soluzione per salvare in tempo le festività incombenti.",
+      "poster": "/kNjEO7kIe0qrzUUfoess7pcJHbD.jpg",
+      "year": 2014,
+      "releaseDate": "2014-12-05",
+      "rating": 6.1,
+      "popularity": 1.6836,
+      "genreKeys": [
+        "comedy",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/s-o-s-natale-2014"
+    },
+    {
+      "tmdbId": 10957,
+      "imdbId": "tt0088814",
+      "type": "movie",
+      "name": "Taron e la pentola magica",
+      "overview": "Il giovane Taron vive con il saggio Dalven con il compito di accudire Evy, una maialina molto speciale. Evy è in grado di trovare la pentola magica che dona. il potere sul mondo intero. Il crudele re Cornelius per trovare la pentola magica fa rapire la maialina Evy. Taron farà di tutto per liberare la maialina preziosa e impedire al re Cornelius di impossessarsi del mondo.",
+      "poster": "/v9FXWQ9UErkYLOqEXKiFYuHmDUg.jpg",
+      "year": 1985,
+      "releaseDate": "1985-07-24",
+      "rating": 6.44,
+      "popularity": 5.6402,
+      "genreKeys": [
+        "animation",
+        "adventure",
+        "family",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/taron-e-la-pentola-magica"
+    },
+    {
+      "tmdbId": 362886,
+      "imdbId": "tt5056034",
+      "type": "movie",
+      "name": "Il Natale di Beth",
+      "overview": "Una ragazza di provincia, che si è trasferita a New York per inseguire i propri sogni, torna a casa per Natale e scopre che tutto ciò che ha desiderato è lì.",
+      "poster": "/cpWLQw59uTsrz27bDyPMrxn0Y.jpg",
+      "year": 2015,
+      "releaseDate": "2015-11-01",
+      "rating": 5.8,
+      "popularity": 1.1154,
+      "genreKeys": [
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/il-natale-di-beth-2015"
+    },
+    {
+      "tmdbId": 1545621,
+      "imdbId": "tt39123115",
+      "type": "movie",
+      "name": "Detective Conan: L'angelo ribelle dell'autostrada",
+      "overview": "Quando si verifica una serie di incidenti stradali mortali, le indagini di Conan Edogawa suggeriscono che non si tratti di semplici fatalità, bensì di un piano orchestrato. Man mano che svela una cospirazione che coinvolge identità celate e tecnologie avanzate, il caso si trasforma in una frenetica corsa contro il tempo: Conan deve fermare una mente criminale calcolatrice prima che altre vite vadano perdute.",
+      "poster": "/qMzhkivbO2zgUohZCBDND7vrCHP.jpg",
+      "year": 2026,
+      "releaseDate": "2026-04-10",
+      "rating": 6.887,
+      "popularity": 10.484,
+      "genreKeys": [
+        "action",
+        "animation",
+        "mystery",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/detective-conan-l-angelo-ribelle-dell-autostrada-2026"
+    },
+    {
+      "tmdbId": 11787,
+      "imdbId": "tt0042546",
+      "type": "movie",
+      "name": "Harvey",
+      "overview": "Stravagante scapolone, un po' beone, ha per amico _ visibile solo a lui _ un coniglio alto due metri. La vecchia sorella lo fa ricoverare. Perché? Sta tanto bene così. Da un grande successo di Mary Chase a Broadway (1944), una commedia deliziosa che procurò alla Hull (1884-1957), già ammirata in Arsenico e vecchi merletti, un premio Oscar.",
+      "poster": "/aEsym9xGxsnWXqBIuzqGJpQEZOb.jpg",
+      "year": 1950,
+      "releaseDate": "1950-12-04",
+      "rating": 7.7,
+      "popularity": 3.714,
+      "genreKeys": [
+        "comedy",
+        "fantasy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/harvey-1950"
+    },
+    {
+      "tmdbId": 22349,
+      "imdbId": "tt0038284",
+      "type": "movie",
+      "name": "I predoni della città",
+      "overview": "",
+      "poster": "/56wUpULMCeytbqgdNDCRksNjMkz.jpg",
+      "year": 1946,
+      "releaseDate": "1946-01-11",
+      "rating": 5.4,
+      "popularity": 1.0903,
+      "genreKeys": [
+        "western",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-predoni-della-citta-1946"
+    },
+    {
+      "tmdbId": 45241,
+      "imdbId": "tt0057556",
+      "type": "movie",
+      "name": "Prendila è mia",
+      "overview": "Frank Michaelson è uno stimato professore e ha una sola preoccupazione, sua figlia Molly. La ragazza ha un carattere forte e rifiuta di essere privata di una qualsiasi delle libertà che ritiene fondamentali. Quando il consiglio scolastico mette al bando alcuni libri, giudicati troppo licenziosi ed inadatti agli studenti, Molly guida la rivolta e Frank dapprima cerca di intervenire poi si fa coinvolgere nella battaglia. Quando Molly viene invitata a Parigi per frequentare un corso di pittura, il padre, preoccupato, decide di seguirla finendo così in un guaio dopo l'altro. Prima cade in una retata della polizia poi, mentre è ad una festa in maschera, per scampare ai fotografi si getta mezzo nudo nella Senna. Il Consiglio Scolastico di cui è uno dei componenti lo richiama all'ordine e a Frank non resterà che spiegare a suo modo il bisogno di proteggere Molly, conquistando così la simpatia dei colleghi.",
+      "poster": "/rkAuX2mw1e8HXJaDdyec4UkI07F.jpg",
+      "year": 1963,
+      "releaseDate": "1963-11-13",
+      "rating": 5.591,
+      "popularity": 1.2397,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/prendila-e-mia-1963"
+    },
+    {
+      "tmdbId": 387426,
+      "imdbId": "tt3967856",
+      "type": "movie",
+      "name": "Okja",
+      "overview": "Mija è una giovane ragazza che deve rischiare il tutto per tutto per evitare che una potente multinazionale la separi per sempre dal suo migliore amico, un enorme animale di nome Okja.",
+      "poster": "/zdAx3pxJi2EaStpWjN1ZbMFdl15.jpg",
+      "year": 2017,
+      "releaseDate": "2017-06-28",
+      "rating": 7.313,
+      "popularity": 4.4116,
+      "genreKeys": [
+        "adventure",
+        "drama",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/okja-2017"
+    },
+    {
+      "tmdbId": 457041,
+      "imdbId": "tt6852872",
+      "type": "movie",
+      "name": "Elizabeth Harvest",
+      "overview": "Elizabeth, appena sposata con lo scienziato Henry, si trasferisce nella splendida e isolata dimora del marito. Lui le concede ogni libertà, imponendole però di non entrare in una stanza chiusa. La curiosità della giovane la porterà a scoprire inquietanti segreti.",
+      "poster": "/oiwY0z17ZqCPVSK1plvL11rSKuK.jpg",
+      "year": 2018,
+      "releaseDate": "2018-08-10",
+      "rating": 6.136,
+      "popularity": 1.9349,
+      "genreKeys": [
+        "scifi",
+        "thriller",
+        "horror",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/elizabeth-harvest-2018"
+    },
+    {
+      "tmdbId": 245685,
+      "imdbId": "tt2062622",
+      "type": "movie",
+      "name": "Postino Pat - Il film",
+      "overview": "Pat Clifton, conosciuto da tutti come Postino Pat, vive in un delizioso paesino di nome Greendale, lo stesso in cui ha vissuto per la maggior parte della sua vita. Pat vive a Forge Cottage con la sua amata moglie Sara, il figlio di sei anni Julian e con Jess, il suo fedele gatto bianco e nero. Ma che cosa accade quando la bontà incontra l’egoismo? Quando la buona reputazione incontra la fama mondiale? Se un'ottima tazza di tè viene surclassata da un frappuccino? Postino Pat si troverà faccia a faccia con il lato oscuro della celebrità quando verrà scelto per partecipare ad un talent show televisivo. I demoni del denaro, del prestigio e dei vestiti luccicanti complottano per strappare via Pat dal piccolo paese che tanto lo apprezza.",
+      "poster": "/28xQFvOtTwnqIOGSoiZqsgZNQXM.jpg",
+      "year": 2014,
+      "releaseDate": "2014-05-23",
+      "rating": 5.107,
+      "popularity": 1.596,
+      "genreKeys": [
+        "animation",
+        "comedy",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/postino-pat-il-film-2014"
+    },
+    {
+      "tmdbId": 36561,
+      "imdbId": "tt0281924",
+      "type": "movie",
+      "name": "I am Dina - Questa è la mia storia",
+      "overview": "Nella Norvegia dell'Ottocento, la piccola Dina provoca accidentalmente la morte della madre. Respinta dal padre e cresciuta senza affetto, diventa una ragazza ribelle, ossessionata dalla morte ma animata da un intenso desiderio di vivere.",
+      "poster": "/hXNkYhRm1JjxYNRylGwhHKqICmY.jpg",
+      "year": 2002,
+      "releaseDate": "2002-03-08",
+      "rating": 5.589,
+      "popularity": 1.4784,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-am-dina-2002"
     }
   ],
   "series": [
@@ -300147,6 +300931,177 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/ritorno-a-las-sabinas-2024"
+    },
+    {
+      "tmdbId": 68848,
+      "imdbId": "tt6162588",
+      "type": "series",
+      "name": "BRAVE AND BEAUTIFUL",
+      "overview": "Dopo una lunga assenza, Cesur Alemdaroglu, ritorna al suo piccolo paese d'origine non lontano da Istanbul per vendicarsi di Tahsin Korludag, nemico giurato della sua famiglia. Ma il piano di vendetta di Cesur, benché congegnato nei minimi dettagli, ha tralasciato una variabile tanto pericolosa quanto imprevedibile: l'amore. Cesur infatti si innamorerà della bella Suhan, ma il loro legame sarà tanto forte quanto contrastato. Con Tuba Buyukustun (\"Rosso Istanbul\" di Ferzan Ozpetek).",
+      "poster": "/fm62PMeJDGsyciBd24UXXms7kjg.jpg",
+      "year": 2016,
+      "releaseDate": "2016-11-10",
+      "rating": 8.4,
+      "popularity": 7.7682,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/brave-and-beautiful-2016"
+    },
+    {
+      "tmdbId": 70391,
+      "imdbId": "tt5711280",
+      "type": "series",
+      "name": "Philip K. Dick's Electric Dreams",
+      "overview": "Una variegata antologia di storie ambiziose ed emozionanti ispirata dai racconti dello scrittore Philip K. Dick. Un viaggio audace ed elettrizzante attraverso i meandri dell'immaginazione, raccontato dai punti di vista di Vera, il cui marito fa ritorno da una pericolosa missione forse cambiato per sempre; di Sarah, una poliziotta del futuro; di Ed, che s'imbatte in un essere sintetico tanto bello quanto letale; di Norton, guida turistica di una nave da crociera nello spazio; e di molti altri...",
+      "poster": "/tyaNrGepu4HbkjLFkK6vgua1vgn.jpg",
+      "year": 2017,
+      "releaseDate": "2017-09-17",
+      "rating": 7.031,
+      "popularity": 8.6305,
+      "genreKeys": [
+        "scifi",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/philip-k-dick-s-electric-dreams-2017"
+    },
+    {
+      "tmdbId": 258165,
+      "imdbId": "tt21097264",
+      "type": "series",
+      "name": "La valle dell'Eden",
+      "overview": "All'inizio del Novecento una donna fieramente indipendente divide due fratelli, dando vita a una saga che attraversa due generazioni.",
+      "poster": "/4Iqca4DNsyhG9dpHiKSejiNyJez.jpg",
+      "year": 2026,
+      "releaseDate": "2026-10-01",
+      "rating": 7.7,
+      "popularity": 16.4367,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-valle-dell-eden-2026"
+    },
+    {
+      "tmdbId": 326247,
+      "imdbId": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "overview": "In un futuro senza sole in cui gli esseri umani diventano piante per produrre ossigeno, un giovane disperato inizia a trasformarsi e scopre un profondo complotto.",
+      "poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+      "year": 2026,
+      "releaseDate": "2026-11-26",
+      "rating": 8.246,
+      "popularity": 31.7806,
+      "genreKeys": [
+        "animation",
+        "drama",
+        "scifi",
+        "mystery"
+      ],
+      "extraGenreKeys": [
+        "thriller"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/fool-night-2026"
+    },
+    {
+      "tmdbId": 110344,
+      "imdbId": "tt8001136",
+      "type": "series",
+      "name": "Narciso nero",
+      "overview": "Durante gli ultimi anni del dominio britannico in India, l'ambiziosa giovane suora sorella Clodagh è a capo di una missione in una parte remota dell'Himalaya. Il palazzo di Mopu è stato donato dal generale Toda Rai, che spera che le Suore di Santa Fede liberino la \"Casa delle Donne\" dai ricordi infelici legati alla sua defunta sorella...",
+      "poster": "/f0jUEfzvx3UjPCZQngwklHsZxk1.jpg",
+      "year": 2020,
+      "releaseDate": "2020-11-23",
+      "rating": 6.6,
+      "popularity": 5.334,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [
+        "romance"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/narciso-nero-2020"
+    },
+    {
+      "tmdbId": 232402,
+      "imdbId": "tt36056620",
+      "type": "series",
+      "name": "S Line",
+      "overview": "Un giorno, un \"filo rosso\" appare visibile sopra la testa di una persona, collegandola alla persona con cui ha una relazione fisica.\n\nQuesta storia descrive in modo realistico le varie situazioni sociali che si verificano quando i propri difetti vengono improvvisamente rivelati.",
+      "poster": "/rEOg99kyCy8u2ZlDfgkBv8KeHLH.jpg",
+      "year": 2025,
+      "releaseDate": "2025-07-11",
+      "rating": 7.5,
+      "popularity": 7.5375,
+      "genreKeys": [
+        "scifi",
+        "drama",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/s-line-2025"
+    },
+    {
+      "tmdbId": 157080,
+      "imdbId": "tt16450274",
+      "type": "series",
+      "name": "Treason",
+      "overview": "Il brillante futuro di un vice capo dell'MI6 subisce una brusca svolta quando il ricongiungimento con una spia russa lo costringe a mettere in discussione la sua vita.",
+      "poster": "/qOitarv5B5ydsScN3dkJPipYPg3.jpg",
+      "year": 2022,
+      "releaseDate": "2022-12-26",
+      "rating": 6.837,
+      "popularity": 4.841,
+      "genreKeys": [
+        "drama",
+        "action"
+      ],
+      "extraGenreKeys": [
+        "thriller"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/treason-2022"
+    },
+    {
+      "tmdbId": 3266,
+      "imdbId": "tt0088583",
+      "type": "series",
+      "name": "Nord e sud",
+      "overview": "Due amici, uno del nord e uno del sud, lottano per mantenere la loro amicizia mentre gli eventi evolvono verso la guerra civile americana.",
+      "poster": "/yd6Gtg8GntTsOqPf27gGIkS9vIe.jpg",
+      "year": 1985,
+      "releaseDate": "1985-11-03",
+      "rating": 7.5,
+      "popularity": 15.9333,
+      "genreKeys": [
+        "drama",
+        "war"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/nord-e-sud-1985"
+    },
+    {
+      "tmdbId": 35339,
+      "imdbId": "tt1728102",
+      "type": "series",
+      "name": "Alcatraz",
+      "overview": "Rebecca Madsen è una detective del San Francisco Police Department che sta indagando su un atroce caso d'omicidio, quando si ritrova con un'impronta appartenente a Jack Sylvane, un criminale che era rinchiuso nella vecchia prigione di Alcatraz e che era dato per morto da decenni. Quando tenta di approfondire il mistero, l'agente federale Emerson Hauser tenta inizialmente di ostacolarla, per poi affiancarla nelle indagini con il suo fidato tecnico di laboratorio Lucy. Rebecca, che nel frattempo si era rivolta all'esperto della prigione Diego Soto, scopre che non solo Sylvane è ancora vivo, ma non è invecchiato di un giorno dai tempi in cui era rinchiuso ed è tornato a seminare vittime. Inoltre, presto la detective Madsen si renderà conto che Sylvane è solo una piccola parte di un mistero molto più grande: altri prigionieri stanno infatti per riapparire dal passato.",
+      "poster": "/yES1yqjp6Jl2CEVKHdfwKrIsnqd.jpg",
+      "year": 2012,
+      "releaseDate": "2012-01-16",
+      "rating": 6.329,
+      "popularity": 9.3622,
+      "genreKeys": [
+        "mystery",
+        "action",
+        "drama"
+      ],
+      "extraGenreKeys": [
+        "crime_investigation"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/alcatraz"
     }
   ]
 }
