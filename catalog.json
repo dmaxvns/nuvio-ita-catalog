@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:48:25.608Z",
+  "updatedAt": "2026-12-28T11:28:01.036Z",
   "source": "Vix Vocal + TMDB",
   "movies": [
     {
@@ -248595,6 +248595,412 @@
       ],
       "extraGenreKeys": [],
       "sourceUrl": "https://vixvocal.it/opere/i-am-dina-2002"
+    },
+    {
+      "tmdbId": 16605,
+      "imdbId": "tt0381429",
+      "type": "movie",
+      "name": "Somersault",
+      "overview": "",
+      "poster": "/hN6GnyLhamDrz2xAOqVZ4Fv6Lyo.jpg",
+      "year": 2004,
+      "releaseDate": "2004-06-19",
+      "rating": 6.288,
+      "popularity": 1.2732,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/somersault-2004"
+    },
+    {
+      "tmdbId": 1625106,
+      "imdbId": "tt39396318",
+      "type": "movie",
+      "name": "Permafrost",
+      "overview": "Un virus letale finisce nelle mani sbagliate e due poliziotti molto diversi tra loro devono unire le forze per sventare un attentato durante la cerimonia dei Nobel a Stoccolma.",
+      "poster": "/fR77wa1CY29tC4OjoLfhdI8LqcM.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-10",
+      "rating": 6.219,
+      "popularity": 13.3466,
+      "genreKeys": [
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/permafrost-2026"
+    },
+    {
+      "tmdbId": 1515392,
+      "imdbId": "tt37593192",
+      "type": "movie",
+      "name": "Bad Day",
+      "overview": "In questa commedia interpretata da Cameron Diaz, la madre single Joy lotta per mantenere una piccola promessa fatta alla figlia nella giornata più folle e difficile della sua vita.",
+      "poster": "/6uqrNcUBoSBUInK2c9K1TyToSCt.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "rating": 6.304,
+      "popularity": 46.8345,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/bad-day-2026"
+    },
+    {
+      "tmdbId": 1260649,
+      "imdbId": "tt26735127",
+      "type": "movie",
+      "name": "Jumanji: Open World",
+      "overview": "",
+      "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-23",
+      "rating": 6.911,
+      "popularity": 190.3464,
+      "genreKeys": [
+        "adventure",
+        "comedy",
+        "fantasy",
+        "action"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/jumanji-open-world-2026"
+    },
+    {
+      "tmdbId": 11707,
+      "imdbId": "tt0088272",
+      "type": "movie",
+      "name": "Corda tesa",
+      "overview": "C'è un maniaco strangolatore che uccide giovani donne, meglio se prostitute, e Wess Block (Eastwood), investigatore della Omicidi di New Orleans, non sa da che parte cominciare. Comincia a frequentare locali equivoci, bar gay, bordelli, ma del maniaco nessun indizio. Wess è divorziato e vive con le sue due figlie. La sua collega Beryl (Bujold) lo aiuta nelle indagini e sembra pure pronta a ricoprire il ruolo di moglie e madre che in famiglia manca. Una prostituta viene uccisa poco dopo aver parlato con Wess e a quel punto è chiaro che c'è qualcuno che sta tentando d'incastrarlo.",
+      "poster": "/aOXIiJksSdlhNOiLNTMhegBIkdM.jpg",
+      "year": 1984,
+      "releaseDate": "1984-08-17",
+      "rating": 6.2,
+      "popularity": 5.4393,
+      "genreKeys": [
+        "mystery",
+        "thriller",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/corda-tesa-1984"
+    },
+    {
+      "tmdbId": 36730,
+      "imdbId": "tt0323332",
+      "type": "movie",
+      "name": "La mia casa in Umbria",
+      "overview": "",
+      "poster": "/2Qa8b99kco74Kk4UNWKUHc0VX8K.jpg",
+      "year": 2003,
+      "releaseDate": "2003-05-25",
+      "rating": 6.1,
+      "popularity": 0.8709,
+      "genreKeys": [
+        "drama",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-mia-casa-in-umbria-2003"
+    },
+    {
+      "tmdbId": 10380,
+      "imdbId": "tt0101329",
+      "type": "movie",
+      "name": "Fievel conquista il West",
+      "overview": "La famiglia di topi Mousekewitz, si trasferisce nel West. Con loro parte anche Tigre, il gatto amico di Fievel, che lavora nel saloon di Crudelio. Quest'ultimo però sta preparando una trappola per catturare tutti i topi...",
+      "poster": "/quucxoK91yJz0oEw0V1YZ6gJ3Iu.jpg",
+      "year": 1991,
+      "releaseDate": "1991-11-21",
+      "rating": 6.329,
+      "popularity": 3.7672,
+      "genreKeys": [
+        "animation",
+        "family",
+        "western",
+        "adventure",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/fievel-conquista-il-west-1993"
+    },
+    {
+      "tmdbId": 206630,
+      "imdbId": "tt0070657",
+      "type": "movie",
+      "name": "L'ombra di Jennifer",
+      "overview": "",
+      "poster": "/cEJiTS1jbPMe683u9ggCnDpTrsu.jpg",
+      "year": 1973,
+      "releaseDate": "1973-11-24",
+      "rating": 6.214,
+      "popularity": 0.6581,
+      "genreKeys": [
+        "drama",
+        "horror",
+        "mystery",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/lombra-di-jennifer-1973"
+    },
+    {
+      "tmdbId": 40374,
+      "imdbId": "tt0069822",
+      "type": "movie",
+      "name": "Breezy",
+      "overview": "Frank Harmon è un agente immobiliare non più giovane,divorziato e legato in maniera superficiale con Betty.Questo rapporto è ormai giunto al termine dopo la decisione della donna di cambiare radicalmente la propria vita sposandosi con un altro uomo. Un giorno Frank incontra per sbaglio una giovane orfana: Edith Alicia Breezerman (Breezy) e, grazie alla curiosità e all'invadenza della ragazza,tra i due si instaura un legame che ben presto sarà minacciato dallo stato sociale dell'uomo.",
+      "poster": "/5wZT5l2Ys4pAzxkZg6f8lMHREJK.jpg",
+      "year": 1973,
+      "releaseDate": "1973-11-18",
+      "rating": 6.8,
+      "popularity": 4.4461,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/breezy-1973"
+    },
+    {
+      "tmdbId": 111942,
+      "imdbId": "tt0049793",
+      "type": "movie",
+      "name": "Esecuzione al tramonto",
+      "overview": "Lo sceriffo di Gunlock ha deciso di impiccare al tramonto Sam Hall, che ha sparato a tre allevatori. Ma al casino puntano tutti contro di lui. I compagni di Sam cercano di salvarlo dalla forca, mentre gli allevatori vogliono linciare l'omicida, mentre quest'ultimo ha in programma una fuga con l'amata Nellie. Ma lo sceriffo deve anche fare i conti con il sospetto mandante di Sam Hall: il suo futuro cognato.",
+      "poster": "/lO8HgbrPEk8Qq1oFTePm84NuKbL.jpg",
+      "year": 1956,
+      "releaseDate": "1956-06-13",
+      "rating": 5.1,
+      "popularity": 1.6631,
+      "genreKeys": [
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/esecuzione-al-tramonto-1956"
+    },
+    {
+      "tmdbId": 187533,
+      "imdbId": "tt0049547",
+      "type": "movie",
+      "name": "Come prima... meglio di prima",
+      "overview": "Negli Stati Uniti di oggi, il dottor Michael Parker, un importante chirurgo, si imbatte inaspettatamente nella moglie di origine tedesca che credeva morta. Victor, artista e fidanzato della moglie \"morta\", rimprovera al dottor Parker di averla \"uccisa\". La maggior parte della storia si svolge in Austria durante la Seconda Guerra Mondiale e ci racconta come il dottor Parker ha conosciuto e sposato sua moglie e l'unico errore che potrebbe essergli costato la sua famiglia.",
+      "poster": "/ckacCljdBV6wbOy4otC0fGclLN7.jpg",
+      "year": 1956,
+      "releaseDate": "1956-03-10",
+      "rating": 6.2,
+      "popularity": 1.4129,
+      "genreKeys": [
+        "drama",
+        "romance"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/come-prima-meglio-di-prima-1956"
+    },
+    {
+      "tmdbId": 187534,
+      "imdbId": "tt0049212",
+      "type": "movie",
+      "name": "Vita di una commessa viaggiatrice",
+      "overview": "Un industriale è in difficoltà: ha fabbricato grandi quantità di filo spinato destinato a recintare le proprietà terriere del West, ma gli allevatori non ne vogliono sapere, perché temono che il bestiame possa rimanere ferito. Una giovane intraprendente si offre come piazzista e parte per il West. Un grande allevatore le propone il matrimonio, ma di filo spinato non ne vuol sentir parlare. La donna riuscirà a piazzare la merce persuadendo le mogli dei suoi clienti. Poi sposerà un giovane pioniere dell'automobilismo, che l'ha aiutata nell'impresa.",
+      "poster": "/99Pj7pYwo1CsQpT0y9v6QaKLbtx.jpg",
+      "year": 1956,
+      "releaseDate": "1956-08-01",
+      "rating": 5.6,
+      "popularity": 1.1735,
+      "genreKeys": [
+        "comedy",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/vita-di-una-commessa-viaggiatrice-1956"
+    },
+    {
+      "tmdbId": 40761,
+      "imdbId": "tt0048554",
+      "type": "movie",
+      "name": "La vendetta del mostro",
+      "overview": "Un gruppo di scienziati ritorna nella laguna per catturare il mostro. Nella prima immersione viene aggredito uno studioso che si riesce a salvare. Per catturare la creatura decidono di utilizzare la dinamite; l'operazione riesce e il corpo della creatura viene a galla privo di sensi ma ancora in vita. Il mostro viene portato in un parco marino dove verrà studiato e usato come attrazione turistica. Quando si sveglia diventa un pericolo troppo grande e viene condotto in un'altra vasca e questa volta viene legato. Vengono effettuati dei test su di lui per capire quanto sia sviluppato il suo cervello, ma durante uno di questi si riesce a liberare dalla catena e a scappare. La sua furia provocherà alcune vittime.",
+      "poster": "/c6uxau2ojMyumaTHLJZGL36uccc.jpg",
+      "year": 1955,
+      "releaseDate": "1955-01-17",
+      "rating": 5.6,
+      "popularity": 3.1958,
+      "genreKeys": [
+        "horror",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-vendetta-del-mostro-1955"
+    },
+    {
+      "tmdbId": 9077,
+      "imdbId": "tt0048696",
+      "type": "movie",
+      "name": "Tarantola",
+      "overview": "Tre scienziati, nel tentativo di risolvere il problema della fame nel mondo attraverso la sintetizzazione di un alimento dalle proprietà rivoluzionarie, hanno la pessima trovata di fissarne le componenti tramite un isotopo radioattivo. Il prodotto è piuttosto instabile: le conseguenze mortifere sono dunque garantite.",
+      "poster": "/Gke4tqYQcl4e3t9POqYpv55un6.jpg",
+      "year": 1955,
+      "releaseDate": "1955-10-29",
+      "rating": 6.466,
+      "popularity": 3.2163,
+      "genreKeys": [
+        "scifi",
+        "horror"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/tarantola-1955"
+    },
+    {
+      "tmdbId": 453201,
+      "imdbId": "tt6802308",
+      "type": "movie",
+      "name": "Ore 15:17 - Attacco al treno",
+      "overview": "Nelle prime ore della sera del 21 agosto 2015, il mondo ha assistito stupefatto alla notizia divulgata dai media, di un tentato attacco terroristico sul treno Thalys n. 9364 diretto a Parigi, sventato da tre coraggiosi giovani americani in viaggio attraverso l'Europa. Il film ripercorre le vite di questi tre amici, dai problemi dell'infanzia alla ricerca del loro posto nel mondo, fino alla serie di sfortunati eventi che hanno preceduto l'attacco. Durante quell’esperienza che li ha messi a dura prova, la loro amicizia non ha mai vacillato, diventando la loro arma più potente che ha consentito loro di salvare le vite di oltre 500 passeggeri presenti a bordo.",
+      "poster": "/rGZq7jtoWoYfXZfZZcho0BSeZJT.jpg",
+      "year": 2018,
+      "releaseDate": "2018-02-07",
+      "rating": 5.403,
+      "popularity": 6.2977,
+      "genreKeys": [
+        "drama",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/ore-15-17-attacco-al-treno-2018"
+    },
+    {
+      "tmdbId": 112672,
+      "imdbId": "tt0051349",
+      "type": "movie",
+      "name": "L'urlo di guerra degli apaches",
+      "overview": "Un piccolo reparto di cavalleria e alcuni ex soldati confederati vengono attaccati durante una traversata nel West. Pur diffidando gli uni degli altri, sono costretti a collaborare per sopravvivere.",
+      "poster": "/6i4L5yEmG7rS4fXTEgTMrMbdcOA.jpg",
+      "year": 1958,
+      "releaseDate": "1958-03-01",
+      "rating": 5.6,
+      "popularity": 1.5953,
+      "genreKeys": [
+        "action",
+        "war",
+        "western"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/l-urlo-di-guerra-degli-apaches-1958"
+    },
+    {
+      "tmdbId": 1659155,
+      "imdbId": "tt41111628",
+      "type": "movie",
+      "name": "Los Creyentes - Oltre la verità",
+      "overview": "Dopo l’improvvisa morte della madre, Ruth torna nella sua città natale e si ricongiunge con il padre, il cui strano comportamento la porta a dubitare di ciò che è realmente accaduto.",
+      "poster": "/pUvs1iFFMDy3sNp5dNmkRak1oxD.jpg",
+      "year": 2026,
+      "releaseDate": "2026-07-24",
+      "rating": 5.709,
+      "popularity": 3.0659,
+      "genreKeys": [
+        "thriller",
+        "drama",
+        "mystery"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/los-creyentes-oltre-la-verita-2026"
+    },
+    {
+      "tmdbId": 1623160,
+      "imdbId": "tt38973703",
+      "type": "movie",
+      "name": "In nome di altri",
+      "overview": "La mattina del 24 dicembre, un uomo si presenta alla polizia e confessa di avere ucciso due o tre persone. Ma dietro la sua confessione si cela una domanda ben più difficile: perché ha deciso di costituirsi proprio in quel momento e cosa spera di ottenere? Ben presto la sua storia si intreccia con un altro caso archiviato, che sfida ogni logica.",
+      "poster": "/q2brRu8MGb9YuRzMhJ7Dj0vMHbB.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "rating": 7.781,
+      "popularity": 136.7878,
+      "genreKeys": [
+        "mystery",
+        "thriller",
+        "crime"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/in-nome-di-altri-2026"
+    },
+    {
+      "tmdbId": 1619544,
+      "imdbId": "tt39379537",
+      "type": "movie",
+      "name": "Un compleanno disastroso",
+      "overview": "Un marito cerca di scongiurare una crisi matrimoniale organizzando una festa di compleanno speciale per la moglie. Quella che dovrebbe essere una serata perfetta si trasforma in puro caos con l'arrivo di una sensitiva. Gli ospiti si ritrovano invischiati nelle proprie bugie all'interno di una casa che sembra avere vita propria.",
+      "poster": "/zl40CxDu889Ivvo6PyBfdZb5ytS.jpg",
+      "year": 2026,
+      "releaseDate": "2026-12-18",
+      "rating": 5.3,
+      "popularity": 16.1859,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/un-compleanno-disastroso-2026"
+    },
+    {
+      "tmdbId": 10724,
+      "imdbId": "tt0083943",
+      "type": "movie",
+      "name": "Firefox - Volpe di fuoco",
+      "overview": "Un pilota di jet in congedo viene scelto dai servizi segreti per rubare un aereo da guerra sovietico invisibile ai radar, con uno scudo quasi inaccessibile ai missili nemici e che funziona solo con un pilota che pensa in russo.",
+      "poster": "/7LsJPnSmgapYPdLdR2ZuSb5TVWP.jpg",
+      "year": 1982,
+      "releaseDate": "1982-06-18",
+      "rating": 6.059,
+      "popularity": 8.3757,
+      "genreKeys": [
+        "scifi",
+        "action",
+        "thriller"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/firefox-volpe-di-fuoco-1982"
+    },
+    {
+      "tmdbId": 740937,
+      "imdbId": "tt13389730",
+      "type": "movie",
+      "name": "Simone Veil - La donna del secolo",
+      "overview": "Il destino di Simone Veil, la sua infanzia, le sue battaglie politiche, le sue tragedie. Da Auschwitz ai vertici della politica europea, il ritratto epico e intimo di una donna dal percorso straordinario che ha attraversato e plasmato la sua epoca diffondendo un messaggio umanista che rimane ancora oggi di un'attualità ardente. Magistrata e prima presidente donna del Consiglio Superiore della Magistratura Simone Veil diventa una statista negli anni Settanta, prima come Ministro della salute, fautrice della depenalizzazione dell’aborto in Francia, e in seguito come europarlamentare e prima donna presidente del Parlamento europeo dal 1978 al 1982. La sua vita privata e la sua grande eredità ideale e civile sono uno specchio emblematico della nostra storia europea.",
+      "poster": "/8ZTFM7gCU53Iea1Crld1C1r0EdU.jpg",
+      "year": 2022,
+      "releaseDate": "2022-10-12",
+      "rating": 7.888,
+      "popularity": 1.979,
+      "genreKeys": [
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/simone-veil-la-donna-del-secolo-2022"
+    },
+    {
+      "tmdbId": 1094556,
+      "imdbId": "tt26943420",
+      "type": "movie",
+      "name": "I Thunderman - Il ritorno",
+      "overview": "I Thunderman, famiglia con superpoteri, vive spensieratamente combattendo il crimine. I giovani gemelli Phoebe e Max, in particolare, si godono il loro stile di vita da supereroi e si rilassano troppo, mandando a rotoli una missione di salvataggio. I Thunderman vengono costretti a tornare a Hiddenville. Mentre i genitori Hank e Barb sono felici di essere tornati nella loro vecchia casa e i primogeniti Billy e Nora sperano di poter avere una normale vita da liceali, Max e Phoebe sono determinati a riconquistare il loro status di supereroi…",
+      "poster": "/eVPjaqqUlReYGfdZeqzLmNTvkeE.jpg",
+      "year": 2024,
+      "releaseDate": "2024-03-07",
+      "rating": 6.933,
+      "popularity": 2.2023,
+      "genreKeys": [
+        "family",
+        "scifi",
+        "action",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-thunderman-il-ritorno-2024"
     }
   ],
   "series": [
@@ -301102,6 +301508,244 @@
         "crime_investigation"
       ],
       "sourceUrl": "https://vixvocal.it/opere/alcatraz"
+    },
+    {
+      "tmdbId": 6550,
+      "imdbId": "tt0092484",
+      "type": "series",
+      "name": "Oltre la legge - L'informatore",
+      "overview": "Serie drammatica incentrata sulle vicende di Vincent \"Vinnie\" Terranova, un agente di origine italiana dell'OCB (Organized Crime Bureau), una divisione fittizia dell'FBI infiltrato all'interno delle organizzazioni criminali mafiose del New Jersey",
+      "poster": "/pDKRxvfp5vB3FrHZ0g3oHvnHQKG.jpg",
+      "year": 1987,
+      "releaseDate": "1987-09-16",
+      "rating": 6.5,
+      "popularity": 24.2158,
+      "genreKeys": [
+        "crime",
+        "drama",
+        "action"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/oltre-la-legge-l-informatore"
+    },
+    {
+      "tmdbId": 119284,
+      "imdbId": "tt13879466",
+      "type": "series",
+      "name": "La coppia quasi perfetta",
+      "overview": "L'amore, e anche le bugie, prendono il volo quando un ricercatore che lavora sul DNA scopre come trovare il partner perfetto e crea un audace servizio di abbinamento.",
+      "poster": "/gvgfGmi9UDz7m21yLOexcc14gY.jpg",
+      "year": 2021,
+      "releaseDate": "2021-03-12",
+      "rating": 6.5,
+      "popularity": 5.2104,
+      "genreKeys": [
+        "crime",
+        "drama",
+        "scifi"
+      ],
+      "extraGenreKeys": [
+        "thriller",
+        "romance"
+      ],
+      "sourceUrl": "https://vixvocal.it/opere/the-one"
+    },
+    {
+      "tmdbId": 10496,
+      "imdbId": "tt0062572",
+      "type": "series",
+      "name": "Operazione ladro",
+      "overview": "",
+      "poster": "/17OV310dMUvJXN0YAgwtDUwYM5b.jpg",
+      "year": 1968,
+      "releaseDate": "1968-01-09",
+      "rating": 7.222,
+      "popularity": 13.254,
+      "genreKeys": [
+        "action",
+        "drama"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/operazione-ladro"
+    },
+    {
+      "tmdbId": 5352,
+      "imdbId": "tt0081869",
+      "type": "series",
+      "name": "La piccola grande Nell",
+      "overview": "",
+      "poster": "/uiTirUoEoBAJeOtfh2xFpaV3io4.jpg",
+      "year": 1981,
+      "releaseDate": "1981-10-29",
+      "rating": 6.576,
+      "popularity": 14.4506,
+      "genreKeys": [
+        "comedy",
+        "family"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/la-piccola-grande-nell"
+    },
+    {
+      "tmdbId": 712,
+      "imdbId": "tt0090418",
+      "type": "series",
+      "name": "Quattro donne in carriera",
+      "overview": "Atlanta. Le sorelle Julia e Suzanne Sugarbaker sono due donne dal carattere molto diverso: Julia è un'elegante, schietta intellettuale liberale, Suzanne è una ricca, appariscente, spesso egocentrica ex reginetta di bellezza. Sono costantemente in disaccordo ma insieme hanno creato la Sugarbaker Designs, una società di architettura d'interni. Julia gestisce l'azienda, mentre Suzanne è soprattutto la finanziatrice. La pragmatica stilista Mary Jo Shively, una donna divorziata con due figli, e la office manager Charlene Frazier Stillfield, una donna un po' ingenua ma dal carattere dolce, sono tra le investitrici iniziali e collaboratrici delle due sorelle. Bouvier Anthony, un ex carcerato ingiustamente condannato per una rapina, è l'unico uomo del cast principale e in seguito diventa un partner della società. La serie cambia dalla sesta stagione quando il personaggio di Suzanne si trasferisce in Giappone e vende la sua parte alla ricca cugina Allison Sugarbaker.",
+      "poster": "/pqhes4TGTDj9zMg9agrADKo8RnL.jpg",
+      "year": 1986,
+      "releaseDate": "1986-09-29",
+      "rating": 6.805,
+      "popularity": 22.4624,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/quattro-donne-in-carriera"
+    },
+    {
+      "tmdbId": 14717,
+      "imdbId": "tt0108929",
+      "type": "series",
+      "name": "Sky Trackers",
+      "overview": "",
+      "poster": "/9ick6VI7GkiDwtFTnyVX7Gy1rnu.jpg",
+      "year": 1995,
+      "releaseDate": "1995-03-25",
+      "rating": 7.5,
+      "popularity": 3.6201,
+      "genreKeys": [
+        "drama",
+        "action",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/sky-trackers"
+    },
+    {
+      "tmdbId": 2152,
+      "imdbId": "tt0112225",
+      "type": "series",
+      "name": "Wishbone",
+      "overview": "",
+      "poster": "/1cheNK4CBKopFScmgKP7bYjV3xs.jpg",
+      "year": 1995,
+      "releaseDate": "1995-09-10",
+      "rating": 8,
+      "popularity": 7.9064,
+      "genreKeys": [
+        "action",
+        "comedy",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/wishbone"
+    },
+    {
+      "tmdbId": 229685,
+      "imdbId": "tt28719186",
+      "type": "series",
+      "name": "Boomer",
+      "overview": "",
+      "poster": "/6k2BEkrqA9rwMJhvAXCTtuBtqqY.jpg",
+      "year": 2023,
+      "releaseDate": "2023-08-18",
+      "rating": 10,
+      "popularity": 3.8517,
+      "genreKeys": [
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/boomer"
+    },
+    {
+      "tmdbId": 136300,
+      "imdbId": "tt12882128",
+      "type": "series",
+      "name": "Professione spia",
+      "overview": "Schietta e perennemente curiosa. Questa è in sintesi l'undicenne Harriet. Ma per diventare la futura scrittrice Harriet M.Welsh, è necessario che sappia ogni cosa. E per sapere ogni cosa avrà bisogno di spiare... chiunque.",
+      "poster": "/wX3GPecZGXlVSaiz2gLWzCuuGbA.jpg",
+      "year": 2021,
+      "releaseDate": "2021-11-18",
+      "rating": 7.2,
+      "popularity": 6.3746,
+      "genreKeys": [
+        "animation"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/professione-spia-2021"
+    },
+    {
+      "tmdbId": 254653,
+      "imdbId": "tt33060942",
+      "type": "series",
+      "name": "I Thunderman: in missione",
+      "overview": "Phoebe e Max vengono mandati sotto copertura per gestire una nuova minaccia a Secret Shores e portano con sé Chloe per sviluppare il suo talento da supereroe.",
+      "poster": "/cj2RFkCpQEoW8gHokDdHTWM3qRb.jpg",
+      "year": 2025,
+      "releaseDate": "2025-01-22",
+      "rating": 8.238,
+      "popularity": 9.7189,
+      "genreKeys": [
+        "action",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/i-thunderman-in-missione-tv-2025"
+    },
+    {
+      "tmdbId": 136342,
+      "imdbId": "tt28306749",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: La serie animata",
+      "overview": "Yūken, uno studente delle scuole superiori, viene trasportato su Twisted Wonderland, un mondo di magia e di meraviglia. Ora deve affrontare mostri, apprendisti maghi stravaganti ed eventi misteriosi senza saper usare la magia. Riuscirà Yū a trovare un modo per tornare nel suo mondo?",
+      "poster": "/1eH5gRexK9S8da8ZMTFHzQCfqC6.jpg",
+      "year": 2025,
+      "releaseDate": "2025-10-29",
+      "rating": 8.178,
+      "popularity": 22.5332,
+      "genreKeys": [
+        "animation",
+        "action",
+        "scifi"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/disney-twisted-wonderland-la-serie-animata-2025"
+    },
+    {
+      "tmdbId": 6162,
+      "imdbId": "tt0828274",
+      "type": "series",
+      "name": "Papà castoro",
+      "overview": "I tre castorini Caline, Grignotte e Benjamin sono vivaci ed allegri, e a volte il papà, noto con il semplice nome di Papà castoro, li calma raccontando loro favole tradizionali (come quelle di Esopo e di tanti altri autori classici). L'ambientazione è provenzale, tra flauti e fisarmoniche inseriti in una florida natura.",
+      "poster": "/3D2gt3HOEJc975dBRqFhHQjixrY.jpg",
+      "year": 1993,
+      "releaseDate": "1993-04-22",
+      "rating": 5.2,
+      "popularity": 4.8307,
+      "genreKeys": [
+        "animation"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/papa-castoro"
+    },
+    {
+      "tmdbId": 5914,
+      "imdbId": "tt0103542",
+      "type": "series",
+      "name": "Sharky & George",
+      "overview": "",
+      "poster": "/bJDr1VsudSMGlXDPCx6t3iKOuJ8.jpg",
+      "year": 1990,
+      "releaseDate": "1990-01-01",
+      "rating": 7,
+      "popularity": 2.104,
+      "genreKeys": [
+        "animation",
+        "comedy"
+      ],
+      "extraGenreKeys": [],
+      "sourceUrl": "https://vixvocal.it/opere/sharky-george"
     }
   ]
 }
